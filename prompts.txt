@@ -1,0 +1,8 @@
+<text>
+{input_text}
+<\text>
+Write a non-technical summary of the provided text.
+You may explain technical terms and concepts in plain language, but do not add findings, claims, or numbers from outside the text.
+This summary will be read by an average person with no scientific training.
+The length of the summary should be about [target_words] words.
+Return only the summary.
