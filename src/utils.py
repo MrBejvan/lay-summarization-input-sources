@@ -1,3 +1,5 @@
+import json
+
 # helper functions
 def stats(counts):
     counts = sorted(counts)
@@ -10,3 +12,9 @@ def stats(counts):
         "token_avg_estimate": (sum(counts)/len(counts)) * TOKENS_PER_WORD
     }
 
+def read_jsonl(path):
+    read_list = []
+    with open(path, "r", encoding="utf-8") as file:
+        for line in file:
+            read_list.append(json.loads(line))
+    return read_list

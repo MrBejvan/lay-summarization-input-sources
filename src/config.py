@@ -9,8 +9,9 @@ SEED = 42
 N = 50
 
 SAMPLE_PATH = "data/sample.jsonl"
+PROMPT_PATH = "prompts.txt"
 
-TARGET_WORDS = [{
-    "plos": 272,
-    "elife": 166
-}]
+TARGET_WORDS = {
+    "plos": 195,
+    "elife": 390
+}
