@@ -3,29 +3,8 @@ import random
 import json
 import os
 from pathlib import Path
-
-# constants
-# used to calculate 90th percentile; applied to equation for context window size
-P90 = 0.9
-# used to estimate the cost for Calude API calls
-TOKENS_PER_WORD = 1.5
-# seed for repeatability
-SEED = 42
-# number of total papers sampled
-N = 50
-
-
-# helper functions
-def stats(counts):
-    counts = sorted(counts)
-    return {
-        "min": counts[0],
-        "max": counts[-1],
-        "avg": sum(counts)/len(counts),
-        "p90": counts[int(P90 * len(counts))],
-        "token_max_estimate": counts[-1] * TOKENS_PER_WORD,
-        "token_avg_estimate": (sum(counts)/len(counts)) * TOKENS_PER_WORD
-    }
+from config import P90, TOKENS_PER_WORD, SEED, N, SAMPLE_PATH
+from utils import stats
 
 # load in datasets
 plos_dataset = load_dataset("BioLaySumm/BioLaySumm2025-PLOS")
@@ -104,7 +83,7 @@ for r in manual_check_set:
 print(sum(r["manual_check"] for r in sample_set))
 
 # output sample_set to json file to freeze the samples for future analysis
-output_path = Path("data/sample.jsonl")
+output_path = Path(SAMPLE_PATH)
 output_path.parent.mkdir(parents=True, exist_ok=True)
 with output_path.open ("w", encoding="utf-8") as file:
     for r in sample_set:
