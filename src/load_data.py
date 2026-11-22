@@ -1,10 +1,9 @@
 from datasets import load_dataset
 import random
 import json
-import os
 from pathlib import Path
-from config import P90, TOKENS_PER_WORD, SEED, N, SAMPLE_PATH
-from utils import stats
+from config import SEED, N, SAMPLE_PATH, PILOT_SEED, PILOT_PATH
+from utils import stats, read_jsonl
 
 # load in datasets
 plos_dataset = load_dataset("BioLaySumm/BioLaySumm2025-PLOS")
@@ -87,4 +86,28 @@ output_path = Path(SAMPLE_PATH)
 output_path.parent.mkdir(parents=True, exist_ok=True)
 with output_path.open ("w", encoding="utf-8") as file:
     for r in sample_set:
+        file.write(json.dumps(r) + "\n")
+
+
+# pilot sample for prompt engineering
+not_for_pilot = read_jsonl(SAMPLE_PATH)
+not_for_pilot_ids = {r["id"] for r in not_for_pilot}
+
+pilot_rng = random.Random(PILOT_SEED)
+
+pilot_set = []
+for source in ["plos", "elife"]:
+    pilot_records = [r for r in records if r["source"] == source and r["id"] not in not_for_pilot_ids]
+    pilot_pool = pilot_rng.sample(pilot_records, 5)
+    pilot_set.extend(pilot_pool)
+
+print(len(pilot_set))
+
+pilot_ids = [r["id"] for r in pilot_set]
+print(pilot_ids)
+print(not_for_pilot_ids.intersection(pilot_ids))
+
+output_path = Path(PILOT_PATH)
+with output_path.open("w", encoding="utf-8") as file:
+    for r in pilot_set:
         file.write(json.dumps(r) + "\n")

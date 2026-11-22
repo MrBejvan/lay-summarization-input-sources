@@ -1,4 +1,5 @@
 import json
+from config import P90, TOKENS_PER_WORD
 
 # helper functions
 def stats(counts):
