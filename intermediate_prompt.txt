@@ -1,0 +1,8 @@
+<text>
+{input_text}
+</text>
+Write a technical summary for the text above in the style of a scientific abstract.
+Do not add findings, claims, or numbers from outside the text.
+The summary will be read by people with technical knowledge and scientific training.
+The length of the summary should be about {pilot_target_words} words.
+Return only the summary.

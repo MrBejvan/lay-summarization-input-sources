@@ -18,3 +18,8 @@ TARGET_WORDS = {
     "plos": 195,
     "elife": 390
 }
+
+PILOT_TARGET_WORDS = {
+    "plos": 270,
+    "elife": 165
+}
