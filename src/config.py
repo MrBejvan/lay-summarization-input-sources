@@ -1,6 +1,6 @@
 # constants
 GEMMA_MODEL = "gemma3:4b"
-CLAUDE_MODEL = "x"
+CLAUDE_MODEL = "claude-sonnet-5-5"
 # used to calculate 90th percentile; applied to equation for context window size
 P90 = 0.9
 # used to estimate the cost for Calude API calls

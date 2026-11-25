@@ -1,13 +1,15 @@
-from config import TARGET_WORDS, SAMPLE_PATH, PROMPT_PATH, PILOT_PATH, GEMMA_MODEL, TECH_TARGET_WORDS, TECH_PROMPT_PATH
+from config import TARGET_WORDS, SAMPLE_PATH, PROMPT_PATH, PILOT_PATH, GEMMA_MODEL, TECH_TARGET_WORDS, TECH_PROMPT_PATH, CLAUDE_MODEL
 from utils import read_jsonl
 import ollama
 import json
 from pathlib import Path
-
+from anthropic import Anthropic
+from dotenv import load_dotenv
+import os
 
 
 # start with PILOT_PATH then switch to SAMPLE_PATH
-records = read_jsonl(PILOT_PATH)
+records = read_jsonl(SAMPLE_PATH)
 print(len(records))
 
 with open(TECH_PROMPT_PATH, "r", encoding="utf-8") as file:
@@ -19,8 +21,8 @@ with open(PROMPT_PATH, "r", encoding="utf-8") as file:
 # setup file for outputs to be recorded
 out_dir = Path("outputs")
 out_dir.mkdir(parents=True, exist_ok=True)
-with open(out_dir / "pilot_gemma.jsonl", "a", encoding="utf-8") as jf, \
-    open(out_dir / "pilot_gemma.txt", "a", encoding="utf-8") as tf:
+with open(out_dir / "sample_gemma.jsonl", "a", encoding="utf-8") as jf, \
+    open(out_dir / "sample_gemma.txt", "a", encoding="utf-8") as tf:
     for r in records:
         # absract-only method
         # define the prompt
@@ -51,7 +53,7 @@ with open(out_dir / "pilot_gemma.jsonl", "a", encoding="utf-8") as jf, \
         
         # truncation warning
         if response.prompt_eval_count >= record["num_ctx"] - 500:
-            print(f"WARNING: possilbe trunctation on {record["id"]} ({record["condition"]}): "
+            print(f"WARNING: possilbe truncation on {record["id"]} ({record["condition"]}): "
                   f"{response.prompt_eval_count} tokens read, num_ctx = {record["num_ctx"]}")
             
         jf.write(json.dumps(record) + "\n")
@@ -85,7 +87,7 @@ with open(out_dir / "pilot_gemma.jsonl", "a", encoding="utf-8") as jf, \
 
         # truncation warning
         if response.prompt_eval_count >= record["num_ctx"] - 500:
-            print(f"WARNING: possilbe trunctation on {record["id"]} ({record["condition"]}): "
+            print(f"WARNING: possilbe truncation on {record["id"]} ({record["condition"]}): "
                   f"{response.prompt_eval_count} tokens read, num_ctx = {record["num_ctx"]}")
             
         jf.write(json.dumps(record) + "\n")
@@ -121,7 +123,7 @@ with open(out_dir / "pilot_gemma.jsonl", "a", encoding="utf-8") as jf, \
 
         # truncation warning
         if response.prompt_eval_count >= record["num_ctx"] - 500:
-            print(f"WARNING: possilbe trunctation on {record["id"]} ({record["condition"]}): "
+            print(f"WARNING: possilbe truncation on {record["id"]} ({record["condition"]}): "
                   f"{response.prompt_eval_count} tokens read, num_ctx = {record["num_ctx"]}")
             
         jf.write(json.dumps(record) + "\n")
@@ -155,8 +157,51 @@ with open(out_dir / "pilot_gemma.jsonl", "a", encoding="utf-8") as jf, \
         
         # truncation warning
         if response.prompt_eval_count >= record["num_ctx"] - 500:
-            print(f"WARNING: possilbe trunctation on {record["id"]} ({record["condition"]}): "
+            print(f"WARNING: possilbe truncation on {record["id"]} ({record["condition"]}): "
                   f"{response.prompt_eval_count} tokens read, num_ctx = {record["num_ctx"]}")
             
         jf.write(json.dumps(record) + "\n")
         tf.write(f"=== {record["id"]} | {record["condition"]} | {record["word_count"]} | {record["prompt_tokens"]} ===\n{summary}\n\n")
+
+# Claude api call
+
+# load_dotenv(override=True)
+# client = Anthropic()
+
+# out_dir = Path("outputs")
+# out_dir.mkdir(parents=True, exist_ok=True)
+# with open(out_dir / "pilot_claude.jsonl", "a", encoding="utf-8") as jf, \
+#     open(out_dir / "pilot_claude.txt", "a", encoding="utf-8") as tf:
+#     for r in records[:2]:
+
+#         prompt = template.format(
+#             input_text = r["abstract"],
+#             target_words = TARGET_WORDS[r["source"]]
+#         )
+
+#         response = client.messages.create(
+#             max_tokens= 1024,
+#             messages=[{"role": "user", "content": prompt}],
+#             model=CLAUDE_MODEL
+#         )
+
+#         summary = response.content[0].text
+#         # output
+#         record = {"id": r["id"],
+#                   "source": r["source"],
+#                   "model": CLAUDE_MODEL,
+#                   "condition": "abstract-only",
+#                   "summary": summary,
+#                   "word_count": len(summary.split()),
+#                   "prompt_tokens": response.usage.input_tokens,
+#                   "output_tokens": response.usage.output_tokens,
+#                   "max_tokens": 1024
+#                   }
+        
+#         # truncation warning
+#         if response.stop_reason == "max_tokens":
+#             print(f"WARNING: truncation on {record["id"]} ({record["condition"]}): "
+#                   f"{response.usage.output_tokens} output tokens , max_tokens = {record["max_tokens"]}")
+            
+#         jf.write(json.dumps(record) + "\n")
+#         tf.write(f"=== {record["id"]} | {record["condition"]} | {record["word_count"]} | {record["prompt_tokens"]} ===\n{summary}\n\n")

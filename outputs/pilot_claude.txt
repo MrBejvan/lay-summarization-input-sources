@@ -1,0 +1,14 @@
+=== plos_1214 | abstract-only | 222 | 697 ===
+Cells constantly rearrange their internal scaffolding, called actin, to move around, divide, and take in material from outside. A family of proteins known as Rho GTPases directs this work. Three main members, RhoA, Rac, and Cdc42, each affect actin differently. Still, they share a basic way of working: they must be brought to the cell's outer membrane and switched on by binding a molecule called GTP.
+
+The authors propose that the details of how these proteins shuttle between the membrane and the watery interior of the cell, the cytosol, are key to how outside signals control them. A helper protein called GDI plays a central role in this shuttling. To test the idea, they built a mathematical modeling framework for analyzing experimental data. It can show how GDI-driven cycling works and help tell it apart from other routes, such as transport in small vesicles or direct attachment and detachment from molecules on the membrane.
+
+Applying the model to Rac data, they found that GDI seems to bind the active form less tightly than the inactive form, and this can be fully explained by the inactive form leaving the membrane faster. They also analyzed Rac cycling in insulin-producing pancreatic β-cells stimulated by glucose. Finally, they present charts showing how various regulators affect membrane-bound GTPase, which may help guide treatments for diseases involving imbalances.
+
+=== plos_359 | abstract-only | 211 | 926 ===
+Tegumentary leishmaniasis is a disease caused by Leishmania parasites that affects the skin and sometimes the moist tissues lining the nose and mouth. People with this disease can also be infected with other germs at the same time, and these extra infections may change how the illness plays out. This review looked at how common such double infections are, how the germs interact in animal studies and in people, and what this means for doctors treating patients. The authors excluded HIV coinfection, bacterial infections of the skin, and skin signs of the organ-affecting form of leishmaniasis. They examined 73 studies, 21 in animals and 52 in humans.
+
+Double infections turned out to be common. In Argentina, about 41% of patients also carried the parasite that causes Chagas disease, and in Brazil between 15% and 88% had worm infections. Researchers still do not know exactly how the germs affect one another, though the immune system is probably involved.
+
+Coinfection can cause problems for care. Other diseases such as leprosy can produce similar skin sores, two germs can sit in the same sore, and blood tests may be confused by closely related parasites. Worm infections seem to make treatment work less well, and combining medicines may add side effects. More research is needed.
+
