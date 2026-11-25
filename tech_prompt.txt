@@ -4,5 +4,5 @@
 Write a technical summary for the text above in the style of a scientific abstract.
 Do not add findings, claims, or numbers from outside the text.
 The summary will be read by people with technical knowledge and scientific training.
-The length of the summary should be about {pilot_target_words} words.
-Return only the summary.
+The length of the summary should be about {tech_target_words} words.
+Begin with the first sentence of the summary with no preamble, such as 'Here’s a summary', and write in plain prose paragraphs avoiding titles, bold text, headings, and formatted lists.

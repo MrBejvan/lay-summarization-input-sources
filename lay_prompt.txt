@@ -1,8 +1,8 @@
 <text>
 {input_text}
 </text>
-Write a non-technical summary of the text above.
+Write a non-technical summary for the text above.
 You may explain technical terms and concepts in plain language, but do not add findings, claims, or numbers from outside the text.
 This summary will be read by an average person with no scientific training.
 The length of the summary should be about {target_words} words.
-Return only the summary.
+Begin with the first sentence of the summary with no preamble, such as 'Here’s a summary', and write in plain prose paragraphs avoiding titles, bold text, headings, and formatted lists.
