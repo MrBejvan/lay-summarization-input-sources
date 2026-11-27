@@ -9,7 +9,7 @@ import os
 
 
 # start with PILOT_PATH then switch to SAMPLE_PATH
-records = read_jsonl(PILOT_PATH)
+records = read_jsonl(SAMPLE_PATH)
 print(len(records))
 
 with open(TECH_PROMPT_PATH, "r", encoding="utf-8") as file:
@@ -170,22 +170,23 @@ client = Anthropic()
 
 out_dir = Path("outputs")
 out_dir.mkdir(parents=True, exist_ok=True)
-with open(out_dir / "pilot_claude.jsonl", "a", encoding="utf-8") as jf, \
-    open(out_dir / "pilot_claude.txt", "a", encoding="utf-8") as tf:
-    for r in records[:2]:
+with open(out_dir / "sample_claude.jsonl", "a", encoding="utf-8") as jf, \
+    open(out_dir / "sample_claude.txt", "a", encoding="utf-8") as tf:
+    for r in records:
 
+        # abstract-only method
         prompt = template.format(
             input_text = r["abstract"],
             target_words = TARGET_WORDS[r["source"]]
         )
 
         response = client.messages.create(
-            max_tokens= 1024,
+            max_tokens= 4096,
             messages=[{"role": "user", "content": prompt}],
             model=CLAUDE_MODEL
         )
 
-        summary = response.content[0].text
+        summary = "".join(b.text for b in response.content if b.type == "text")
         # output
         record = {"id": r["id"],
                   "source": r["source"],
@@ -195,7 +196,113 @@ with open(out_dir / "pilot_claude.jsonl", "a", encoding="utf-8") as jf, \
                   "word_count": len(summary.split()),
                   "prompt_tokens": response.usage.input_tokens,
                   "output_tokens": response.usage.output_tokens,
-                  "max_tokens": 1024
+                  "max_tokens": 4096
+                  }
+        
+        # truncation warning
+        if response.stop_reason == "max_tokens":
+            print(f"WARNING: truncation on {record["id"]} ({record["condition"]}): "
+                  f"{response.usage.output_tokens} output tokens , max_tokens = {record["max_tokens"]}")
+            
+        jf.write(json.dumps(record) + "\n")
+        tf.write(f"=== {record["id"]} | {record["condition"]} | {record["word_count"]} | {record["prompt_tokens"]} ===\n{summary}\n\n")
+
+    # full article method
+    for r in records:
+        prompt = template.format(
+            input_text = r["article"],
+            target_words = TARGET_WORDS[r["source"]]
+        )
+
+        ### Claude call; capture in response
+        response = client.messages.create(
+            max_tokens= 4096,
+            messages=[{"role": "user", "content": prompt}],
+            model=CLAUDE_MODEL
+        )
+
+        summary = "".join(b.text for b in response.content if b.type == "text")
+        # output
+        record = {"id": r["id"],
+                  "source": r["source"],
+                  "model": CLAUDE_MODEL,
+                  "condition": "full article",
+                  "summary": summary,
+                  "word_count": len(summary.split()),
+                  "prompt_tokens": response.usage.input_tokens,
+                  "output_tokens": response.usage.output_tokens,
+                  "max_tokens": 4096
+                  }
+
+        # truncation warning
+        if response.stop_reason == "max_tokens":
+            print(f"WARNING: truncation on {record["id"]} ({record["condition"]}): "
+                  f"{response.usage.output_tokens} output tokens , max_tokens = {record["max_tokens"]}")
+            
+        jf.write(json.dumps(record) + "\n")
+        tf.write(f"=== {record["id"]} | {record["condition"]} | {record["word_count"]} | {record["prompt_tokens"]} ===\n{summary}\n\n")
+
+
+    # intermediate generated abstract method
+    # generate technical summary and write
+    for r in records:
+        tech_prompt = tech_template.format(
+            input_text = r["article"],
+            tech_target_words = TECH_TARGET_WORDS[r["source"]]
+        )
+
+        ### Claude call; capture in response
+        response = client.messages.create(
+            max_tokens= 4096,
+            messages=[{"role": "user", "content": tech_prompt}],
+            model=CLAUDE_MODEL
+        )
+
+        summary = "".join(b.text for b in response.content if b.type == "text")
+        # output
+        record = {"id": r["id"],
+                  "source": r["source"],
+                  "model": CLAUDE_MODEL,
+                  "condition": "tech intermediate",
+                  "summary": summary,
+                  "word_count": len(summary.split()),
+                  "prompt_tokens": response.usage.input_tokens,
+                  "output_tokens": response.usage.output_tokens,
+                  "max_tokens": 4096
+                  }
+
+        # truncation warning
+        if response.stop_reason == "max_tokens":
+            print(f"WARNING: truncation on {record["id"]} ({record["condition"]}): "
+                  f"{response.usage.output_tokens} output tokens , max_tokens = {record["max_tokens"]}")
+            
+        jf.write(json.dumps(record) + "\n")
+        tf.write(f"=== {record["id"]} | {record["condition"]} | {record["word_count"]} | {record["prompt_tokens"]} ===\n{summary}\n\n")
+
+        # abstract-method using intermediate generated abstract 
+        prompt = template.format(
+            input_text = record["summary"],
+            target_words = TARGET_WORDS[r["source"]]
+        )
+        
+        ### Claude call; capture in response
+        response = client.messages.create(
+            max_tokens= 4096,
+            messages=[{"role": "user", "content": prompt}],
+            model=CLAUDE_MODEL
+        )
+
+        summary = "".join(b.text for b in response.content if b.type == "text")
+        # output
+        record = {"id": r["id"],
+                  "source": r["source"],
+                  "model": CLAUDE_MODEL,
+                  "condition": "from generated summary",
+                  "summary": summary,
+                  "word_count": len(summary.split()),
+                  "prompt_tokens": response.usage.input_tokens,
+                  "output_tokens": response.usage.output_tokens,
+                  "max_tokens": 4096
                   }
         
         # truncation warning
