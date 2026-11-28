@@ -19,6 +19,8 @@ PILOT_PATH = "data/pilot.jsonl"
 TECH_PROMPT_PATH = "tech_prompt.txt"
 CLAUDE_OUTPUT = "outputs/sample_claude.jsonl"
 GEMMA_OUTPUT = "outputs/sample_gemma.jsonl"
+SCORES = "outputs/scored_sample_run.jsonl"
+BASELINE = "outputs/scored_baseline.jsonl"
 
 
 TARGET_WORDS = {

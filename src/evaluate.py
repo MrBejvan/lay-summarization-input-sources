@@ -4,7 +4,6 @@ import json
 from rouge_score import rouge_scorer
 import re
 import textstat
-import pandas as pd
 from pathlib import Path
 
 
@@ -60,7 +59,7 @@ with open(out_dir / "scored_sample_run.jsonl", "w", encoding="utf-8") as jf, \
                 r["CLI"] = textstat.coleman_liau_index(r["summary"])
                 r["DCRS"] = textstat.dale_chall_readability_score(r["summary"])
                 
-                tf.write(f"=== {r["id"]} | {r["source"]} | {r["condition"]} | {r["rouge1"]:.3f} | {r["rouge2"]:.3f} | {r["rougeL"]:.3f} | {r["FKGL"]:.3f} | {r["CLI"]:.3f} | {r["DCRS"]:.3f} ===\n")
+                tf.write(f"=== {r["id"]} | {r["model"]} | {r["source"]} | {r["condition"]} | {r["rouge1"]:.3f} | {r["rouge2"]:.3f} | {r["rougeL"]:.3f} | {r["FKGL"]:.3f} | {r["CLI"]:.3f} | {r["DCRS"]:.3f} ===\n")
             # capture all conditions (tech int)
             jf.write(json.dumps(r) + "\n")
 
