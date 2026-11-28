@@ -12,10 +12,14 @@ PILOT_SEED = 33
 # number of total papers sampled
 N = 50
 
+# file paths
 SAMPLE_PATH = "data/sample.jsonl"
 PROMPT_PATH = "lay_prompt.txt"
 PILOT_PATH = "data/pilot.jsonl"
 TECH_PROMPT_PATH = "tech_prompt.txt"
+CLAUDE_OUTPUT = "outputs/sample_claude.jsonl"
+GEMMA_OUTPUT = "outputs/sample_gemma.jsonl"
+
 
 TARGET_WORDS = {
     "plos": 195,
