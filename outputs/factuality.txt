@@ -1,0 +1,900 @@
+=== elife_212, claude-sonnet-5-5, abstract-only, source_sent: 445, summary_sent: 22, -0.3081637295809659 ===
+=== elife_212, claude-sonnet-5-5, full article, source_sent: 445, summary_sent: 24, -0.4612420399983724 ===
+=== plos_1309, human, reference, source_sent: 239, summary_sent: 9, -0.004825168185763889 ===
+=== plos_1309, claude-sonnet-5-5, abstract-only, source_sent: 239, summary_sent: 11, -0.03944813121448864 ===
+=== plos_1309, claude-sonnet-5-5, full article, source_sent: 239, summary_sent: 11, -0.11656119606711647 ===
+=== plos_1309, claude-sonnet-5-5, from generated summary, source_sent: 239, summary_sent: 12, -0.5139973958333334 ===
+=== plos_1309, gemma3:4b, abstract-only, source_sent: 239, summary_sent: 9, 0.03948974609375 ===
+=== plos_1309, gemma3:4b, full article, source_sent: 239, summary_sent: 12, -0.23909918467203775 ===
+=== plos_1309, gemma3:4b, from generated summary, source_sent: 239, summary_sent: 11, -0.10345736416903409 ===
+=== elife_212, human, reference, source_sent: 445, summary_sent: 22, 0.035101457075639206 ===
+=== elife_212, claude-sonnet-5-5, from generated summary, source_sent: 445, summary_sent: 20, -0.26816673278808595 ===
+=== elife_212, gemma3:4b, abstract-only, source_sent: 445, summary_sent: 20, -0.34171066284179685 ===
+=== elife_212, gemma3:4b, full article, source_sent: 445, summary_sent: 21, -0.27889542352585567 ===
+=== elife_212, gemma3:4b, from generated summary, source_sent: 445, summary_sent: 21, -0.4126045590355283 ===
+=== plos_228, human, reference, source_sent: 529, summary_sent: 11, 0.020810213955965908 ===
+=== plos_228, claude-sonnet-5-5, abstract-only, source_sent: 529, summary_sent: 14, -0.12415858677455358 ===
+=== plos_228, claude-sonnet-5-5, full article, source_sent: 529, summary_sent: 12, -0.19647725423177084 ===
+=== plos_228, claude-sonnet-5-5, from generated summary, source_sent: 529, summary_sent: 13, -0.33367333045372594 ===
+=== plos_228, gemma3:4b, abstract-only, source_sent: 529, summary_sent: 11, -0.13802545720880682 ===
+=== plos_228, gemma3:4b, full article, source_sent: 529, summary_sent: 12, -0.2560081481933594 ===
+=== plos_228, gemma3:4b, from generated summary, source_sent: 529, summary_sent: 12, -0.2329584757486979 ===
+=== elife_160, human, reference, source_sent: 624, summary_sent: 21, 0.008748735700334822 ===
+=== elife_160, claude-sonnet-5-5, abstract-only, source_sent: 624, summary_sent: 21, -0.14881678989955358 ===
+=== elife_160, claude-sonnet-5-5, full article, source_sent: 624, summary_sent: 23, -0.24211452318274457 ===
+=== elife_160, claude-sonnet-5-5, from generated summary, source_sent: 624, summary_sent: 23, -0.18182970129925272 ===
+=== elife_160, gemma3:4b, abstract-only, source_sent: 624, summary_sent: 18, -0.22404607137044272 ===
+=== elife_160, gemma3:4b, full article, source_sent: 624, summary_sent: 21, -0.23772830054873512 ===
+=== elife_160, gemma3:4b, from generated summary, source_sent: 624, summary_sent: 21, -0.27215576171875 ===
+=== plos_51, human, reference, source_sent: 308, summary_sent: 10, -0.119903564453125 ===
+=== plos_51, claude-sonnet-5-5, abstract-only, source_sent: 308, summary_sent: 12, -0.37063852945963544 ===
+=== plos_51, claude-sonnet-5-5, full article, source_sent: 308, summary_sent: 13, -0.2788203312800481 ===
+=== plos_51, claude-sonnet-5-5, from generated summary, source_sent: 308, summary_sent: 12, -0.28352991739908856 ===
+=== plos_51, gemma3:4b, abstract-only, source_sent: 308, summary_sent: 10, -0.26290740966796877 ===
+=== plos_51, gemma3:4b, full article, source_sent: 308, summary_sent: 12, -0.34931691487630206 ===
+=== plos_51, gemma3:4b, from generated summary, source_sent: 308, summary_sent: 12, -0.31496556599934894 ===
+=== elife_158, human, reference, source_sent: 328, summary_sent: 17, 0.012041428509880514 ===
+=== elife_158, claude-sonnet-5-5, abstract-only, source_sent: 328, summary_sent: 21, -0.25728643508184523 ===
+=== elife_158, claude-sonnet-5-5, full article, source_sent: 328, summary_sent: 22, -0.10784391923384233 ===
+=== elife_158, claude-sonnet-5-5, from generated summary, source_sent: 328, summary_sent: 21, -0.2940710158575149 ===
+=== elife_158, gemma3:4b, abstract-only, source_sent: 328, summary_sent: 21, -0.12138584681919642 ===
+=== elife_158, gemma3:4b, full article, source_sent: 328, summary_sent: 20, -0.3083961486816406 ===
+=== elife_158, gemma3:4b, from generated summary, source_sent: 328, summary_sent: 17, -0.3066570057588465 ===
+=== plos_563, human, reference, source_sent: 252, summary_sent: 13, -0.0766460712139423 ===
+=== plos_563, claude-sonnet-5-5, abstract-only, source_sent: 252, summary_sent: 12, -0.15954971313476562 ===
+=== plos_563, claude-sonnet-5-5, full article, source_sent: 252, summary_sent: 12, -0.2813332875569661 ===
+=== plos_563, claude-sonnet-5-5, from generated summary, source_sent: 252, summary_sent: 12, -0.3442433675130208 ===
+=== plos_563, gemma3:4b, abstract-only, source_sent: 252, summary_sent: 11, -0.11506236683238637 ===
+=== plos_563, gemma3:4b, full article, source_sent: 252, summary_sent: 11, -0.38465395840731537 ===
+=== plos_563, gemma3:4b, from generated summary, source_sent: 252, summary_sent: 12, -0.16272989908854166 ===
+=== elife_226, human, reference, source_sent: 387, summary_sent: 13, -0.24621141873873198 ===
+=== elife_226, claude-sonnet-5-5, abstract-only, source_sent: 387, summary_sent: 21, -0.36487350463867185 ===
+=== elife_226, claude-sonnet-5-5, full article, source_sent: 387, summary_sent: 26, -0.2619212223933293 ===
+=== elife_226, claude-sonnet-5-5, from generated summary, source_sent: 387, summary_sent: 18, -0.41280831231011283 ===
+=== elife_226, gemma3:4b, abstract-only, source_sent: 387, summary_sent: 19, -0.09357537163628472 ===
+=== elife_226, gemma3:4b, full article, source_sent: 387, summary_sent: 19, -0.20113814504523025 ===
+=== elife_226, gemma3:4b, from generated summary, source_sent: 387, summary_sent: 18, -0.21393540326286764 ===
+=== plos_501, human, reference, source_sent: 422, summary_sent: 11, 0.04950783469460227 ===
+=== plos_501, claude-sonnet-5-5, abstract-only, source_sent: 422, summary_sent: 9, -0.043358696831597224 ===
+=== plos_501, claude-sonnet-5-5, full article, source_sent: 422, summary_sent: 11, -0.28745616566051135 ===
+=== plos_501, claude-sonnet-5-5, from generated summary, source_sent: 422, summary_sent: 11, -0.2145357998934659 ===
+=== plos_501, gemma3:4b, abstract-only, source_sent: 422, summary_sent: 11, -0.16760808771306818 ===
+=== plos_501, gemma3:4b, full article, source_sent: 422, summary_sent: 13, -0.1416473388671875 ===
+=== plos_501, gemma3:4b, from generated summary, source_sent: 422, summary_sent: 11, -0.2866488370028409 ===
+=== elife_220, human, reference, source_sent: 874, summary_sent: 17, -0.011769463034237133 ===
+=== elife_220, claude-sonnet-5-5, abstract-only, source_sent: 874, summary_sent: 19, -0.24104550010279605 ===
+=== elife_220, claude-sonnet-5-5, full article, source_sent: 874, summary_sent: 25, -0.23638763427734374 ===
+=== elife_220, claude-sonnet-5-5, from generated summary, source_sent: 874, summary_sent: 23, -0.24949513310971466 ===
+=== elife_220, gemma3:4b, abstract-only, source_sent: 874, summary_sent: 16, -0.3286867141723633 ===
+=== elife_220, gemma3:4b, full article, source_sent: 874, summary_sent: 21, -0.27966889880952384 ===
+=== elife_220, gemma3:4b, from generated summary, source_sent: 874, summary_sent: 17, -0.2930151995490579 ===
+=== plos_457, human, reference, source_sent: 319, summary_sent: 5, -0.060760498046875 ===
+=== plos_457, claude-sonnet-5-5, abstract-only, source_sent: 319, summary_sent: 11, -0.12460604580965909 ===
+=== plos_457, claude-sonnet-5-5, full article, source_sent: 319, summary_sent: 13, -0.07602398212139423 ===
+=== plos_457, claude-sonnet-5-5, from generated summary, source_sent: 319, summary_sent: 12, -0.29978179931640625 ===
+=== plos_457, gemma3:4b, abstract-only, source_sent: 319, summary_sent: 13, -0.09511037973257211 ===
+=== plos_457, gemma3:4b, full article, source_sent: 319, summary_sent: 13, -0.15340247521033654 ===
+=== plos_457, gemma3:4b, from generated summary, source_sent: 319, summary_sent: 11, -0.26779313520951703 ===
+=== elife_92, human, reference, source_sent: 558, summary_sent: 22, -0.0611145713112571 ===
+=== elife_92, claude-sonnet-5-5, abstract-only, source_sent: 558, summary_sent: 25, -0.242119140625 ===
+=== elife_92, claude-sonnet-5-5, full article, source_sent: 558, summary_sent: 22, -0.41790355335582385 ===
+=== elife_92, claude-sonnet-5-5, from generated summary, source_sent: 558, summary_sent: 21, -0.3981951758975074 ===
+=== elife_92, gemma3:4b, abstract-only, source_sent: 558, summary_sent: 17, -0.37332018683938417 ===
+=== elife_92, gemma3:4b, full article, source_sent: 558, summary_sent: 27, -0.24470689561631945 ===
+=== elife_92, gemma3:4b, from generated summary, source_sent: 558, summary_sent: 19, -0.32157536556846217 ===
+=== plos_285, human, reference, source_sent: 177, summary_sent: 6, 0.5829010009765625 ===
+=== plos_285, claude-sonnet-5-5, abstract-only, source_sent: 177, summary_sent: 12, 0.009051005045572916 ===
+=== plos_285, claude-sonnet-5-5, full article, source_sent: 177, summary_sent: 12, -0.27914905548095703 ===
+=== plos_285, claude-sonnet-5-5, from generated summary, source_sent: 177, summary_sent: 12, -0.37197113037109375 ===
+=== plos_285, gemma3:4b, abstract-only, source_sent: 177, summary_sent: 13, 0.19220909705528846 ===
+=== plos_285, gemma3:4b, full article, source_sent: 177, summary_sent: 12, -0.14515813191731772 ===
+=== plos_285, gemma3:4b, from generated summary, source_sent: 177, summary_sent: 11, -0.1655703457919034 ===
+=== elife_147, human, reference, source_sent: 806, summary_sent: 14, -0.14427947998046875 ===
+=== elife_147, claude-sonnet-5-5, abstract-only, source_sent: 806, summary_sent: 20, -0.11363754272460938 ===
+=== elife_147, claude-sonnet-5-5, full article, source_sent: 806, summary_sent: 22, -0.3277768221768466 ===
+=== elife_147, claude-sonnet-5-5, from generated summary, source_sent: 806, summary_sent: 22, -0.26230274547230115 ===
+=== elife_147, gemma3:4b, abstract-only, source_sent: 806, summary_sent: 18, -0.34054311116536456 ===
+=== elife_147, gemma3:4b, full article, source_sent: 806, summary_sent: 20, -0.26923389434814454 ===
+=== elife_147, gemma3:4b, from generated summary, source_sent: 806, summary_sent: 20, -0.490570068359375 ===
+=== plos_209, human, reference, source_sent: 267, summary_sent: 5, 0.012750244140625 ===
+=== plos_209, claude-sonnet-5-5, abstract-only, source_sent: 267, summary_sent: 12, -0.04034423828125 ===
+=== plos_209, claude-sonnet-5-5, full article, source_sent: 267, summary_sent: 13, -0.2491431603064904 ===
+=== plos_209, claude-sonnet-5-5, from generated summary, source_sent: 267, summary_sent: 11, -0.036031549627130684 ===
+=== plos_209, gemma3:4b, abstract-only, source_sent: 267, summary_sent: 11, -0.1545743075284091 ===
+=== plos_209, gemma3:4b, full article, source_sent: 267, summary_sent: 12, -0.2487055460611979 ===
+=== plos_209, gemma3:4b, from generated summary, source_sent: 267, summary_sent: 12, -0.1878204345703125 ===
+=== elife_49, human, reference, source_sent: 388, summary_sent: 17, -0.06554592356962316 ===
+=== elife_49, claude-sonnet-5-5, abstract-only, source_sent: 388, summary_sent: 23, -0.20581850798233695 ===
+=== elife_49, claude-sonnet-5-5, full article, source_sent: 388, summary_sent: 21, -0.19536590576171875 ===
+=== elife_49, claude-sonnet-5-5, from generated summary, source_sent: 388, summary_sent: 22, -0.4305170232599432 ===
+=== elife_49, gemma3:4b, abstract-only, source_sent: 388, summary_sent: 22, -0.19824981689453125 ===
+=== elife_49, gemma3:4b, full article, source_sent: 388, summary_sent: 22, -0.055303400213068184 ===
+=== elife_49, gemma3:4b, from generated summary, source_sent: 388, summary_sent: 23, -0.21859509011973505 ===
+=== plos_1116, human, reference, source_sent: 210, summary_sent: 8, 0.2102813720703125 ===
+=== plos_1116, claude-sonnet-5-5, abstract-only, source_sent: 210, summary_sent: 10, 0.0719268798828125 ===
+=== plos_1116, claude-sonnet-5-5, full article, source_sent: 210, summary_sent: 11, -0.0695738358931108 ===
+=== plos_1116, claude-sonnet-5-5, from generated summary, source_sent: 210, summary_sent: 14, -0.17570277622767858 ===
+=== plos_1116, gemma3:4b, abstract-only, source_sent: 210, summary_sent: 11, 0.12080868807705966 ===
+=== plos_1116, gemma3:4b, full article, source_sent: 210, summary_sent: 11, 0.12500554865056818 ===
+=== plos_1116, gemma3:4b, from generated summary, source_sent: 210, summary_sent: 12, -0.029301961263020832 ===
+=== elife_180, human, reference, source_sent: 660, summary_sent: 23, -0.03418665346891984 ===
+=== elife_180, claude-sonnet-5-5, abstract-only, source_sent: 660, summary_sent: 19, -0.23874704461348684 ===
+=== elife_180, claude-sonnet-5-5, full article, source_sent: 660, summary_sent: 21, -0.426894778297061 ===
+=== elife_180, claude-sonnet-5-5, from generated summary, source_sent: 660, summary_sent: 19, -0.2058454814710115 ===
+=== elife_180, gemma3:4b, abstract-only, source_sent: 660, summary_sent: 19, -0.24529788368626645 ===
+=== elife_180, gemma3:4b, full article, source_sent: 660, summary_sent: 17, -0.27280515782973347 ===
+=== elife_180, gemma3:4b, from generated summary, source_sent: 660, summary_sent: 22, -0.31113780628551135 ===
+=== plos_178, human, reference, source_sent: 143, summary_sent: 7, 0.2748805454799107 ===
+=== plos_178, claude-sonnet-5-5, abstract-only, source_sent: 143, summary_sent: 12, -0.048725128173828125 ===
+=== plos_178, claude-sonnet-5-5, full article, source_sent: 143, summary_sent: 12, 0.14562352498372397 ===
+=== plos_178, claude-sonnet-5-5, from generated summary, source_sent: 143, summary_sent: 13, 0.12358562762920673 ===
+=== plos_178, gemma3:4b, abstract-only, source_sent: 143, summary_sent: 13, 0.11876502403846154 ===
+=== plos_178, gemma3:4b, full article, source_sent: 143, summary_sent: 12, -0.18884595235188803 ===
+=== plos_178, gemma3:4b, from generated summary, source_sent: 143, summary_sent: 12, -0.12475649515787761 ===
+=== elife_17, human, reference, source_sent: 862, summary_sent: 21, -0.2311426798502604 ===
+=== elife_17, claude-sonnet-5-5, abstract-only, source_sent: 862, summary_sent: 21, -0.17450096493675596 ===
+=== elife_17, claude-sonnet-5-5, full article, source_sent: 862, summary_sent: 19, -0.18960330360814145 ===
+=== elife_17, claude-sonnet-5-5, from generated summary, source_sent: 862, summary_sent: 26, -0.3095667912409856 ===
+=== elife_17, gemma3:4b, abstract-only, source_sent: 862, summary_sent: 23, -0.00299072265625 ===
+=== elife_17, gemma3:4b, full article, source_sent: 862, summary_sent: 22, -0.30843006480823865 ===
+=== elife_17, gemma3:4b, from generated summary, source_sent: 862, summary_sent: 20, -0.214898681640625 ===
+=== plos_1209, human, reference, source_sent: 369, summary_sent: 7, -0.11358206612723214 ===
+=== plos_1209, claude-sonnet-5-5, abstract-only, source_sent: 369, summary_sent: 11, -0.07996715198863637 ===
+=== plos_1209, claude-sonnet-5-5, full article, source_sent: 369, summary_sent: 10, -0.161834716796875 ===
+=== plos_1209, claude-sonnet-5-5, from generated summary, source_sent: 369, summary_sent: 12, -0.36430613199869794 ===
+=== plos_1209, gemma3:4b, abstract-only, source_sent: 369, summary_sent: 11, 0.036970658735795456 ===
+=== plos_1209, gemma3:4b, full article, source_sent: 369, summary_sent: 13, -0.17982365534855768 ===
+=== plos_1209, gemma3:4b, from generated summary, source_sent: 369, summary_sent: 10, -0.2210479736328125 ===
+=== elife_11, human, reference, source_sent: 317, summary_sent: 18, -0.1225327385796441 ===
+=== elife_11, claude-sonnet-5-5, abstract-only, source_sent: 317, summary_sent: 23, -0.23412024456521738 ===
+=== elife_11, claude-sonnet-5-5, full article, source_sent: 317, summary_sent: 24, -0.32668177286783856 ===
+=== elife_11, claude-sonnet-5-5, from generated summary, source_sent: 317, summary_sent: 24, -0.2768109639485677 ===
+=== elife_11, gemma3:4b, abstract-only, source_sent: 317, summary_sent: 18, -0.1993560791015625 ===
+=== elife_11, gemma3:4b, full article, source_sent: 317, summary_sent: 19, -0.27580823396381576 ===
+=== elife_11, gemma3:4b, from generated summary, source_sent: 317, summary_sent: 18, -0.4451141357421875 ===
+=== plos_864, human, reference, source_sent: 287, summary_sent: 7, 0.06289345877511161 ===
+=== plos_864, claude-sonnet-5-5, abstract-only, source_sent: 287, summary_sent: 11, 0.027143998579545456 ===
+=== plos_864, claude-sonnet-5-5, full article, source_sent: 287, summary_sent: 13, -0.16766240046574518 ===
+=== plos_864, claude-sonnet-5-5, from generated summary, source_sent: 287, summary_sent: 15, -0.234521484375 ===
+=== plos_864, gemma3:4b, abstract-only, source_sent: 287, summary_sent: 12, 0.1102294921875 ===
+=== plos_864, gemma3:4b, full article, source_sent: 287, summary_sent: 13, -0.08432652400090145 ===
+=== plos_864, gemma3:4b, from generated summary, source_sent: 287, summary_sent: 10, -0.31764678955078124 ===
+=== elife_169, human, reference, source_sent: 993, summary_sent: 16, -0.11595964431762695 ===
+=== elife_169, claude-sonnet-5-5, abstract-only, source_sent: 993, summary_sent: 22, -0.07230585271661932 ===
+=== elife_169, claude-sonnet-5-5, full article, source_sent: 993, summary_sent: 24, -0.21915690104166666 ===
+=== elife_169, claude-sonnet-5-5, from generated summary, source_sent: 993, summary_sent: 21, -0.35637701125372023 ===
+=== elife_169, gemma3:4b, abstract-only, source_sent: 993, summary_sent: 19, -0.3241320158305921 ===
+=== elife_169, gemma3:4b, full article, source_sent: 993, summary_sent: 19, -0.268391257838199 ===
+=== elife_169, gemma3:4b, from generated summary, source_sent: 993, summary_sent: 23, -0.3744360882302989 ===
+=== plos_65, human, reference, source_sent: 284, summary_sent: 12, 0.13793390447443182 ===
+=== plos_65, claude-sonnet-5-5, abstract-only, source_sent: 284, summary_sent: 11, -0.28767256303267047 ===
+=== plos_65, claude-sonnet-5-5, full article, source_sent: 284, summary_sent: 12, -0.19487571716308594 ===
+=== plos_65, claude-sonnet-5-5, from generated summary, source_sent: 284, summary_sent: 11, -0.40854991566051135 ===
+=== plos_65, gemma3:4b, abstract-only, source_sent: 284, summary_sent: 10, -0.243511962890625 ===
+=== plos_65, gemma3:4b, full article, source_sent: 284, summary_sent: 11, -0.4441250887784091 ===
+=== plos_65, gemma3:4b, from generated summary, source_sent: 284, summary_sent: 10, -0.36022186279296875 ===
+=== elife_58, human, reference, source_sent: 318, summary_sent: 17, -0.06863930646110983 ===
+=== elife_58, claude-sonnet-5-5, abstract-only, source_sent: 318, summary_sent: 23, -0.04411249575407609 ===
+=== elife_58, claude-sonnet-5-5, full article, source_sent: 318, summary_sent: 23, -0.3340006289274796 ===
+=== elife_58, claude-sonnet-5-5, from generated summary, source_sent: 318, summary_sent: 20, -0.2813240051269531 ===
+=== elife_58, gemma3:4b, abstract-only, source_sent: 318, summary_sent: 17, -0.11719468060661764 ===
+=== elife_58, gemma3:4b, full article, source_sent: 318, summary_sent: 23, -0.11774345066236414 ===
+=== elife_58, gemma3:4b, from generated summary, source_sent: 318, summary_sent: 14, 0.09064483642578125 ===
+=== plos_61, human, reference, source_sent: 229, summary_sent: 7, -0.034756251743861606 ===
+=== plos_61, claude-sonnet-5-5, abstract-only, source_sent: 229, summary_sent: 9, 0.04298231336805555 ===
+=== plos_61, claude-sonnet-5-5, full article, source_sent: 229, summary_sent: 11, -0.23633922230113635 ===
+=== plos_61, claude-sonnet-5-5, from generated summary, source_sent: 229, summary_sent: 12, -0.3998648325602214 ===
+=== plos_61, gemma3:4b, abstract-only, source_sent: 229, summary_sent: 10, -0.01810302734375 ===
+=== plos_61, gemma3:4b, full article, source_sent: 229, summary_sent: 11, 0.026732011274857956 ===
+=== plos_61, gemma3:4b, from generated summary, source_sent: 229, summary_sent: 10, -0.1591461181640625 ===
+=== elife_197, human, reference, source_sent: 950, summary_sent: 19, -0.19660307231702304 ===
+=== elife_197, claude-sonnet-5-5, abstract-only, source_sent: 950, summary_sent: 23, -0.24525119947350543 ===
+=== elife_197, claude-sonnet-5-5, full article, source_sent: 950, summary_sent: 21, -0.31520298549107145 ===
+=== elife_197, claude-sonnet-5-5, from generated summary, source_sent: 950, summary_sent: 18, -0.3259934319390191 ===
+=== elife_197, gemma3:4b, abstract-only, source_sent: 950, summary_sent: 23, -0.08781101392663043 ===
+=== elife_197, gemma3:4b, full article, source_sent: 950, summary_sent: 22, -0.1323977383700284 ===
+=== elife_197, gemma3:4b, from generated summary, source_sent: 950, summary_sent: 19, -0.15570550215871712 ===
+=== plos_191, human, reference, source_sent: 268, summary_sent: 11, -0.0008295232599431819 ===
+=== plos_191, claude-sonnet-5-5, abstract-only, source_sent: 268, summary_sent: 12, -0.2528889973958333 ===
+=== plos_191, claude-sonnet-5-5, full article, source_sent: 268, summary_sent: 12, -0.1885493596394857 ===
+=== plos_191, claude-sonnet-5-5, from generated summary, source_sent: 268, summary_sent: 10, -0.23879165649414064 ===
+=== plos_191, gemma3:4b, abstract-only, source_sent: 268, summary_sent: 12, -0.3003285725911458 ===
+=== plos_191, gemma3:4b, full article, source_sent: 268, summary_sent: 12, -0.5444138844807943 ===
+=== plos_191, gemma3:4b, from generated summary, source_sent: 268, summary_sent: 9, -0.4124823676215278 ===
+=== elife_74, human, reference, source_sent: 455, summary_sent: 18, -0.0212554931640625 ===
+=== elife_74, claude-sonnet-5-5, abstract-only, source_sent: 455, summary_sent: 19, -0.22833412571957237 ===
+=== elife_74, claude-sonnet-5-5, full article, source_sent: 455, summary_sent: 24, -0.3275032043457031 ===
+=== elife_74, claude-sonnet-5-5, from generated summary, source_sent: 455, summary_sent: 22, -0.31763458251953125 ===
+=== elife_74, gemma3:4b, abstract-only, source_sent: 455, summary_sent: 19, -0.06715312756990131 ===
+=== elife_74, gemma3:4b, full article, source_sent: 455, summary_sent: 22, -0.21699038418856534 ===
+=== elife_74, gemma3:4b, from generated summary, source_sent: 455, summary_sent: 21, -0.16569446382068453 ===
+=== plos_447, human, reference, source_sent: 401, summary_sent: 7, -0.0015149797712053572 ===
+=== plos_447, claude-sonnet-5-5, abstract-only, source_sent: 401, summary_sent: 13, -0.20529879056490385 ===
+=== plos_447, claude-sonnet-5-5, full article, source_sent: 401, summary_sent: 10, -0.3545928955078125 ===
+=== plos_447, claude-sonnet-5-5, from generated summary, source_sent: 401, summary_sent: 14, -0.5036686488560268 ===
+=== plos_447, gemma3:4b, abstract-only, source_sent: 401, summary_sent: 13, -0.2898982121394231 ===
+=== plos_447, gemma3:4b, full article, source_sent: 401, summary_sent: 12, -0.3482850392659505 ===
+=== plos_447, gemma3:4b, from generated summary, source_sent: 401, summary_sent: 13, -0.12724186823918268 ===
+=== elife_20, human, reference, source_sent: 1187, summary_sent: 15, -0.032951100667317705 ===
+=== elife_20, claude-sonnet-5-5, abstract-only, source_sent: 1187, summary_sent: 21, -0.09054420107886904 ===
+=== elife_20, claude-sonnet-5-5, full article, source_sent: 1187, summary_sent: 22, -0.3261202031915838 ===
+=== elife_20, claude-sonnet-5-5, from generated summary, source_sent: 1187, summary_sent: 22, -0.22119938243519177 ===
+=== elife_20, gemma3:4b, abstract-only, source_sent: 1187, summary_sent: 19, -0.1697941830283717 ===
+=== elife_20, gemma3:4b, full article, source_sent: 1187, summary_sent: 20, -0.24774398803710937 ===
+=== elife_20, gemma3:4b, from generated summary, source_sent: 1187, summary_sent: 20, -0.33926925659179685 ===
+=== plos_476, human, reference, source_sent: 226, summary_sent: 13, 0.22432063176081732 ===
+=== plos_476, claude-sonnet-5-5, abstract-only, source_sent: 226, summary_sent: 10, -0.1324249267578125 ===
+=== plos_476, claude-sonnet-5-5, full article, source_sent: 226, summary_sent: 13, 0.09038132887620193 ===
+=== plos_476, claude-sonnet-5-5, from generated summary, source_sent: 226, summary_sent: 12, -0.2443685531616211 ===
+=== plos_476, gemma3:4b, abstract-only, source_sent: 226, summary_sent: 11, -0.06297440962357954 ===
+=== plos_476, gemma3:4b, full article, source_sent: 226, summary_sent: 12, -0.2091388702392578 ===
+=== plos_476, gemma3:4b, from generated summary, source_sent: 226, summary_sent: 11, -0.4001561945134943 ===
+=== elife_218, human, reference, source_sent: 1466, summary_sent: 21, -0.1056642078218006 ===
+=== elife_218, claude-sonnet-5-5, abstract-only, source_sent: 1466, summary_sent: 26, -0.17643415010892427 ===
+=== elife_218, claude-sonnet-5-5, full article, source_sent: 1466, summary_sent: 27, -0.22666281240957756 ===
+=== elife_218, claude-sonnet-5-5, from generated summary, source_sent: 1466, summary_sent: 24, -0.19230524698893228 ===
+=== elife_218, gemma3:4b, abstract-only, source_sent: 1466, summary_sent: 19, -0.2394465396278783 ===
+=== elife_218, gemma3:4b, full article, source_sent: 1466, summary_sent: 20, -0.2569770812988281 ===
+=== elife_218, gemma3:4b, from generated summary, source_sent: 1466, summary_sent: 19, -0.2605478387129934 ===
+=== plos_1034, human, reference, source_sent: 262, summary_sent: 9, -0.028804355197482638 ===
+=== plos_1034, claude-sonnet-5-5, abstract-only, source_sent: 262, summary_sent: 12, 0.045481363932291664 ===
+=== plos_1034, claude-sonnet-5-5, full article, source_sent: 262, summary_sent: 12, -0.35140228271484375 ===
+=== plos_1034, claude-sonnet-5-5, from generated summary, source_sent: 262, summary_sent: 12, -0.21814727783203125 ===
+=== plos_1034, gemma3:4b, abstract-only, source_sent: 262, summary_sent: 12, -0.212127685546875 ===
+=== plos_1034, gemma3:4b, full article, source_sent: 262, summary_sent: 11, -0.427642822265625 ===
+=== plos_1034, gemma3:4b, from generated summary, source_sent: 262, summary_sent: 11, -0.4225429188121449 ===
+=== elife_59, human, reference, source_sent: 701, summary_sent: 16, -0.07943868637084961 ===
+=== elife_59, claude-sonnet-5-5, abstract-only, source_sent: 701, summary_sent: 26, -0.08951715322641227 ===
+=== elife_59, claude-sonnet-5-5, full article, source_sent: 701, summary_sent: 22, -0.3451725352894176 ===
+=== elife_59, claude-sonnet-5-5, from generated summary, source_sent: 701, summary_sent: 23, -0.259617515232252 ===
+=== elife_59, gemma3:4b, abstract-only, source_sent: 701, summary_sent: 21, -0.27910650344122023 ===
+=== elife_59, gemma3:4b, full article, source_sent: 701, summary_sent: 20, 0.030204391479492186 ===
+=== elife_59, gemma3:4b, from generated summary, source_sent: 701, summary_sent: 19, -0.43143663908305924 ===
+=== plos_1232, human, reference, source_sent: 269, summary_sent: 11, 0.07792205810546875 ===
+=== plos_1232, claude-sonnet-5-5, abstract-only, source_sent: 269, summary_sent: 11, -0.09221995960582387 ===
+=== plos_1232, claude-sonnet-5-5, full article, source_sent: 269, summary_sent: 13, -0.5094704261192908 ===
+=== plos_1232, claude-sonnet-5-5, from generated summary, source_sent: 269, summary_sent: 11, -0.47303113070401276 ===
+=== plos_1232, gemma3:4b, abstract-only, source_sent: 269, summary_sent: 12, -0.1678466796875 ===
+=== plos_1232, gemma3:4b, full article, source_sent: 269, summary_sent: 12, -0.2149658203125 ===
+=== plos_1232, gemma3:4b, from generated summary, source_sent: 269, summary_sent: 11, -0.2438999522816051 ===
+=== elife_221, human, reference, source_sent: 264, summary_sent: 17, -0.0206148484173943 ===
+=== elife_221, claude-sonnet-5-5, abstract-only, source_sent: 264, summary_sent: 22, -0.12662714177911932 ===
+=== elife_221, claude-sonnet-5-5, full article, source_sent: 264, summary_sent: 23, -0.2413180807362432 ===
+=== elife_221, claude-sonnet-5-5, from generated summary, source_sent: 264, summary_sent: 21, -0.06454940069289435 ===
+=== elife_221, gemma3:4b, abstract-only, source_sent: 264, summary_sent: 18, 0.015098995632595487 ===
+=== elife_221, gemma3:4b, full article, source_sent: 264, summary_sent: 21, -0.06796010335286458 ===
+=== elife_221, gemma3:4b, from generated summary, source_sent: 264, summary_sent: 20, -0.0366607666015625 ===
+=== plos_54, human, reference, source_sent: 228, summary_sent: 12, 0.018994903564453124 ===
+=== plos_54, claude-sonnet-5-5, abstract-only, source_sent: 228, summary_sent: 12, 0.2110112508138021 ===
+=== plos_54, claude-sonnet-5-5, full article, source_sent: 228, summary_sent: 13, 0.05584247295673077 ===
+=== plos_54, claude-sonnet-5-5, from generated summary, source_sent: 228, summary_sent: 10, -0.04962158203125 ===
+=== plos_54, gemma3:4b, abstract-only, source_sent: 228, summary_sent: 12, 0.11604563395182292 ===
+=== plos_54, gemma3:4b, full article, source_sent: 228, summary_sent: 13, 0.05385648287259615 ===
+=== plos_54, gemma3:4b, from generated summary, source_sent: 228, summary_sent: 11, -0.054487748579545456 ===
+=== elife_25, human, reference, source_sent: 439, summary_sent: 17, -0.22437644004821777 ===
+=== elife_25, claude-sonnet-5-5, abstract-only, source_sent: 439, summary_sent: 21, -0.10534885951450892 ===
+=== elife_25, claude-sonnet-5-5, full article, source_sent: 439, summary_sent: 22, -0.010535326871004972 ===
+=== elife_25, claude-sonnet-5-5, from generated summary, source_sent: 439, summary_sent: 23, -0.17063704780910327 ===
+=== elife_25, gemma3:4b, abstract-only, source_sent: 439, summary_sent: 21, -0.22556413922991073 ===
+=== elife_25, gemma3:4b, full article, source_sent: 439, summary_sent: 19, -0.33914003874126236 ===
+=== elife_25, gemma3:4b, from generated summary, source_sent: 439, summary_sent: 21, -0.17764209565662203 ===
+=== plos_1149, human, reference, source_sent: 363, summary_sent: 9, -0.2773674858940972 ===
+=== plos_1149, claude-sonnet-5-5, abstract-only, source_sent: 363, summary_sent: 11, -0.25034679066051135 ===
+=== plos_1149, claude-sonnet-5-5, full article, source_sent: 363, summary_sent: 12, -0.15219879150390625 ===
+=== plos_1149, claude-sonnet-5-5, from generated summary, source_sent: 363, summary_sent: 12, -0.44425710042317706 ===
+=== plos_1149, gemma3:4b, abstract-only, source_sent: 363, summary_sent: 10, -0.143804931640625 ===
+=== plos_1149, gemma3:4b, full article, source_sent: 363, summary_sent: 11, -0.3046347878196023 ===
+=== plos_1149, gemma3:4b, from generated summary, source_sent: 363, summary_sent: 12, -0.2914568583170573 ===
+=== elife_97, human, reference, source_sent: 992, summary_sent: 21, -0.07604544503348214 ===
+=== elife_97, claude-sonnet-5-5, abstract-only, source_sent: 992, summary_sent: 19, -0.06081510844983553 ===
+=== elife_97, claude-sonnet-5-5, full article, source_sent: 992, summary_sent: 25, -0.3010333251953125 ===
+=== elife_97, claude-sonnet-5-5, from generated summary, source_sent: 992, summary_sent: 24, -0.3023834228515625 ===
+=== elife_97, gemma3:4b, abstract-only, source_sent: 992, summary_sent: 20, -0.3504608154296875 ===
+=== elife_97, gemma3:4b, full article, source_sent: 992, summary_sent: 21, -0.23028709774925596 ===
+=== elife_97, gemma3:4b, from generated summary, source_sent: 992, summary_sent: 23, -0.2831152211064878 ===
+=== plos_407, human, reference, source_sent: 267, summary_sent: 7, 0.27849033900669645 ===
+=== plos_407, claude-sonnet-5-5, abstract-only, source_sent: 267, summary_sent: 11, -0.040937943892045456 ===
+=== plos_407, claude-sonnet-5-5, full article, source_sent: 267, summary_sent: 13, -0.10648522010216346 ===
+=== plos_407, claude-sonnet-5-5, from generated summary, source_sent: 267, summary_sent: 12, -0.24098968505859375 ===
+=== plos_407, gemma3:4b, abstract-only, source_sent: 267, summary_sent: 11, -0.11582391912286932 ===
+=== plos_407, gemma3:4b, full article, source_sent: 267, summary_sent: 13, -0.08996816781850961 ===
+=== plos_407, gemma3:4b, from generated summary, source_sent: 267, summary_sent: 11, -0.2868381847034801 ===
+=== elife_71, human, reference, source_sent: 704, summary_sent: 21, -0.05477750869024368 ===
+=== elife_71, claude-sonnet-5-5, abstract-only, source_sent: 704, summary_sent: 23, -0.15574314283288043 ===
+=== elife_71, claude-sonnet-5-5, full article, source_sent: 704, summary_sent: 23, -0.3000883019488791 ===
+=== elife_71, claude-sonnet-5-5, from generated summary, source_sent: 704, summary_sent: 21, -0.2960931687127976 ===
+=== elife_71, gemma3:4b, abstract-only, source_sent: 704, summary_sent: 21, -0.05884370349702381 ===
+=== elife_71, gemma3:4b, full article, source_sent: 704, summary_sent: 24, -0.30144913991292316 ===
+=== elife_71, gemma3:4b, from generated summary, source_sent: 704, summary_sent: 21, -0.2902715773809524 ===
+=== plos_1330, human, reference, source_sent: 361, summary_sent: 7, 0.045654296875 ===
+=== plos_1330, claude-sonnet-5-5, abstract-only, source_sent: 361, summary_sent: 9, -0.20700581868489584 ===
+=== plos_1330, claude-sonnet-5-5, full article, source_sent: 361, summary_sent: 12, -0.3058929443359375 ===
+=== plos_1330, claude-sonnet-5-5, from generated summary, source_sent: 361, summary_sent: 11, -0.33840456875887787 ===
+=== plos_1330, gemma3:4b, abstract-only, source_sent: 361, summary_sent: 12, -0.17328898111979166 ===
+=== plos_1330, gemma3:4b, full article, source_sent: 361, summary_sent: 13, -0.27732262244591344 ===
+=== plos_1330, gemma3:4b, from generated summary, source_sent: 361, summary_sent: 10, -0.31898193359375 ===
+=== elife_116, human, reference, source_sent: 896, summary_sent: 23, -0.2682216478430707 ===
+=== elife_116, claude-sonnet-5-5, abstract-only, source_sent: 896, summary_sent: 20, -0.1108612060546875 ===
+=== elife_116, claude-sonnet-5-5, full article, source_sent: 896, summary_sent: 23, -0.44787299114724866 ===
+=== elife_116, claude-sonnet-5-5, from generated summary, source_sent: 896, summary_sent: 20, -0.48125457763671875 ===
+=== elife_116, gemma3:4b, abstract-only, source_sent: 896, summary_sent: 19, -0.2330792075709293 ===
+=== elife_116, gemma3:4b, full article, source_sent: 896, summary_sent: 20, -0.39214019775390624 ===
+=== elife_116, gemma3:4b, from generated summary, source_sent: 896, summary_sent: 21, -0.24269140334356398 ===
+=== plos_859, human, reference, source_sent: 162, summary_sent: 6, 0.09148406982421875 ===
+=== plos_859, claude-sonnet-5-5, abstract-only, source_sent: 162, summary_sent: 10, 0.0778564453125 ===
+=== plos_859, claude-sonnet-5-5, full article, source_sent: 162, summary_sent: 11, -0.1347198486328125 ===
+=== plos_859, claude-sonnet-5-5, from generated summary, source_sent: 162, summary_sent: 11, -0.1335109363902699 ===
+=== plos_859, gemma3:4b, abstract-only, source_sent: 162, summary_sent: 11, -0.161102294921875 ===
+=== plos_859, gemma3:4b, full article, source_sent: 162, summary_sent: 11, -0.11391379616477272 ===
+=== plos_859, gemma3:4b, from generated summary, source_sent: 162, summary_sent: 10, -0.186553955078125 ===
+=== elife_162, human, reference, source_sent: 379, summary_sent: 18, -0.006301032172309028 ===
+=== elife_162, claude-sonnet-5-5, abstract-only, source_sent: 379, summary_sent: 22, -0.03757199374112216 ===
+=== elife_162, claude-sonnet-5-5, full article, source_sent: 379, summary_sent: 26, -0.23318598820612982 ===
+=== elife_162, claude-sonnet-5-5, from generated summary, source_sent: 379, summary_sent: 22, -0.3197115117853338 ===
+=== elife_162, gemma3:4b, abstract-only, source_sent: 379, summary_sent: 17, -0.19451186236213236 ===
+=== elife_162, gemma3:4b, full article, source_sent: 379, summary_sent: 23, -0.20214047639266305 ===
+=== elife_162, gemma3:4b, from generated summary, source_sent: 379, summary_sent: 20, -0.22330169677734374 ===
+=== plos_451, human, reference, source_sent: 501, summary_sent: 8, -0.19380950927734375 ===
+=== plos_451, claude-sonnet-5-5, abstract-only, source_sent: 501, summary_sent: 12, -0.2572956085205078 ===
+=== plos_451, claude-sonnet-5-5, full article, source_sent: 501, summary_sent: 12, -0.39558156331380206 ===
+=== plos_451, claude-sonnet-5-5, from generated summary, source_sent: 501, summary_sent: 14, -0.47114453996930805 ===
+=== plos_451, gemma3:4b, abstract-only, source_sent: 501, summary_sent: 10, -0.1938690185546875 ===
+=== plos_451, gemma3:4b, full article, source_sent: 501, summary_sent: 14, -0.17246464320591517 ===
+=== plos_451, gemma3:4b, from generated summary, source_sent: 501, summary_sent: 11, -0.2969637784090909 ===
+=== elife_213, human, reference, source_sent: 786, summary_sent: 13, -0.21184363731971154 ===
+=== elife_213, claude-sonnet-5-5, abstract-only, source_sent: 786, summary_sent: 21, -0.22505914597284227 ===
+=== elife_213, claude-sonnet-5-5, full article, source_sent: 786, summary_sent: 23, -0.44789786960767664 ===
+=== elife_213, claude-sonnet-5-5, from generated summary, source_sent: 786, summary_sent: 24, -0.38260618845621747 ===
+=== elife_213, gemma3:4b, abstract-only, source_sent: 786, summary_sent: 19, -0.1960910997892681 ===
+=== elife_213, gemma3:4b, full article, source_sent: 786, summary_sent: 22, -0.3314909501509233 ===
+=== elife_213, gemma3:4b, from generated summary, source_sent: 786, summary_sent: 22, -0.3704279119318182 ===
+=== plos_919, human, reference, source_sent: 184, summary_sent: 6, 0.053919474283854164 ===
+=== plos_919, claude-sonnet-5-5, abstract-only, source_sent: 184, summary_sent: 11, 0.06728293678977272 ===
+=== plos_919, claude-sonnet-5-5, full article, source_sent: 184, summary_sent: 10, 0.02989654541015625 ===
+=== plos_919, claude-sonnet-5-5, from generated summary, source_sent: 184, summary_sent: 11, -0.3206579034978693 ===
+=== plos_919, gemma3:4b, abstract-only, source_sent: 184, summary_sent: 11, -0.08365977894176137 ===
+=== plos_919, gemma3:4b, full article, source_sent: 184, summary_sent: 11, -0.17778986150568182 ===
+=== plos_919, gemma3:4b, from generated summary, source_sent: 184, summary_sent: 10, -0.3381317138671875 ===
+=== elife_93, human, reference, source_sent: 405, summary_sent: 20, -0.07303810119628906 ===
+=== elife_93, claude-sonnet-5-5, abstract-only, source_sent: 405, summary_sent: 21, -0.16545250302269346 ===
+=== elife_93, claude-sonnet-5-5, full article, source_sent: 405, summary_sent: 24, -0.19244003295898438 ===
+=== elife_93, claude-sonnet-5-5, from generated summary, source_sent: 405, summary_sent: 24, -0.12592569986979166 ===
+=== elife_93, gemma3:4b, abstract-only, source_sent: 405, summary_sent: 22, -0.13852067427201706 ===
+=== elife_93, gemma3:4b, full article, source_sent: 405, summary_sent: 19, -0.24133501554790296 ===
+=== elife_93, gemma3:4b, from generated summary, source_sent: 405, summary_sent: 22, -0.27584422718394885 ===
+=== plos_1206, human, reference, source_sent: 161, summary_sent: 7, 0.05628749302455357 ===
+=== plos_1206, claude-sonnet-5-5, abstract-only, source_sent: 161, summary_sent: 10, -0.1744232177734375 ===
+=== plos_1206, claude-sonnet-5-5, full article, source_sent: 161, summary_sent: 13, -0.18878936767578125 ===
+=== plos_1206, claude-sonnet-5-5, from generated summary, source_sent: 161, summary_sent: 11, -0.40127979625355115 ===
+=== plos_1206, gemma3:4b, abstract-only, source_sent: 161, summary_sent: 9, 0.0360107421875 ===
+=== plos_1206, gemma3:4b, full article, source_sent: 161, summary_sent: 9, -0.10668097601996528 ===
+=== plos_1206, gemma3:4b, from generated summary, source_sent: 161, summary_sent: 11, -0.3032684326171875 ===
+=== elife_41, human, reference, source_sent: 447, summary_sent: 17, -0.07230601591222427 ===
+=== elife_41, claude-sonnet-5-5, abstract-only, source_sent: 447, summary_sent: 25, -0.3178692626953125 ===
+=== elife_41, claude-sonnet-5-5, full article, source_sent: 447, summary_sent: 26, -0.1495217543381911 ===
+=== elife_41, claude-sonnet-5-5, from generated summary, source_sent: 447, summary_sent: 22, -0.25124359130859375 ===
+=== elife_41, gemma3:4b, abstract-only, source_sent: 447, summary_sent: 19, -0.3097755030581826 ===
+=== elife_41, gemma3:4b, full article, source_sent: 447, summary_sent: 24, -0.15895366668701172 ===
+=== elife_41, gemma3:4b, from generated summary, source_sent: 447, summary_sent: 22, -0.34897890957919037 ===
+=== plos_569, human, reference, source_sent: 94, summary_sent: 7, 0.12648664202008927 ===
+=== plos_569, claude-sonnet-5-5, abstract-only, source_sent: 94, summary_sent: 11, 0.04409373890269886 ===
+=== plos_569, claude-sonnet-5-5, full article, source_sent: 94, summary_sent: 10, -0.230712890625 ===
+=== plos_569, claude-sonnet-5-5, from generated summary, source_sent: 94, summary_sent: 13, -0.22824390117938703 ===
+=== plos_569, gemma3:4b, abstract-only, source_sent: 94, summary_sent: 10, 0.1218994140625 ===
+=== plos_569, gemma3:4b, full article, source_sent: 94, summary_sent: 14, 0.06528472900390625 ===
+=== plos_569, gemma3:4b, from generated summary, source_sent: 94, summary_sent: 12, 0.05043443044026693 ===
+=== elife_94, human, reference, source_sent: 800, summary_sent: 16, -0.10953807830810547 ===
+=== elife_94, claude-sonnet-5-5, abstract-only, source_sent: 800, summary_sent: 22, -0.3477967002175071 ===
+=== elife_94, claude-sonnet-5-5, full article, source_sent: 800, summary_sent: 24, -0.3535129229227702 ===
+=== elife_94, claude-sonnet-5-5, from generated summary, source_sent: 800, summary_sent: 20, -0.4334571838378906 ===
+=== elife_94, gemma3:4b, abstract-only, source_sent: 800, summary_sent: 23, -0.2031303074048913 ===
+=== elife_94, gemma3:4b, full article, source_sent: 800, summary_sent: 22, -0.2900966297496449 ===
+=== elife_94, gemma3:4b, from generated summary, source_sent: 800, summary_sent: 19, -0.33589533755653783 ===
+=== plos_13, human, reference, source_sent: 176, summary_sent: 7, 0.14248439243861608 ===
+=== plos_13, claude-sonnet-5-5, abstract-only, source_sent: 176, summary_sent: 9, -0.2423366970486111 ===
+=== plos_13, claude-sonnet-5-5, full article, source_sent: 176, summary_sent: 13, -0.12527759258563703 ===
+=== plos_13, claude-sonnet-5-5, from generated summary, source_sent: 176, summary_sent: 14, -0.21323285784040177 ===
+=== plos_13, gemma3:4b, abstract-only, source_sent: 176, summary_sent: 11, 0.07790305397727272 ===
+=== plos_13, gemma3:4b, full article, source_sent: 176, summary_sent: 13, -0.0270843505859375 ===
+=== plos_13, gemma3:4b, from generated summary, source_sent: 176, summary_sent: 11, -0.11355035955255682 ===
+=== elife_90, human, reference, source_sent: 410, summary_sent: 18, -0.04289033677842882 ===
+=== elife_90, claude-sonnet-5-5, abstract-only, source_sent: 410, summary_sent: 22, -0.11024613813920454 ===
+=== elife_90, claude-sonnet-5-5, full article, source_sent: 410, summary_sent: 24, -0.04559199015299479 ===
+=== elife_90, claude-sonnet-5-5, from generated summary, source_sent: 410, summary_sent: 20, -0.37038726806640626 ===
+=== elife_90, gemma3:4b, abstract-only, source_sent: 410, summary_sent: 23, -0.03765935483186141 ===
+=== elife_90, gemma3:4b, full article, source_sent: 410, summary_sent: 20, -0.10393180847167968 ===
+=== elife_90, gemma3:4b, from generated summary, source_sent: 410, summary_sent: 24, -0.22111097971598306 ===
+=== plos_326, human, reference, source_sent: 543, summary_sent: 22, -0.09952654157366071 ===
+=== plos_326, claude-sonnet-5-5, abstract-only, source_sent: 543, summary_sent: 13, -0.31342843862680286 ===
+=== plos_326, claude-sonnet-5-5, full article, source_sent: 543, summary_sent: 14, -0.3056760515485491 ===
+=== plos_326, claude-sonnet-5-5, from generated summary, source_sent: 543, summary_sent: 13, -0.3480118971604567 ===
+=== plos_326, gemma3:4b, abstract-only, source_sent: 543, summary_sent: 13, -0.17146653395432693 ===
+=== plos_326, gemma3:4b, full article, source_sent: 543, summary_sent: 13, -0.36620272122896635 ===
+=== plos_326, gemma3:4b, from generated summary, source_sent: 543, summary_sent: 12, -0.26395543416341144 ===
+=== elife_53, human, reference, source_sent: 550, summary_sent: 18, -0.08312416076660156 ===
+=== elife_53, claude-sonnet-5-5, abstract-only, source_sent: 550, summary_sent: 23, -0.2594199802564538 ===
+=== elife_53, claude-sonnet-5-5, full article, source_sent: 550, summary_sent: 24, -0.3034680684407552 ===
+=== elife_53, claude-sonnet-5-5, from generated summary, source_sent: 550, summary_sent: 21, -0.4220299493698847 ===
+=== elife_53, gemma3:4b, abstract-only, source_sent: 550, summary_sent: 20, -0.31007919311523435 ===
+=== elife_53, gemma3:4b, full article, source_sent: 550, summary_sent: 21, -0.301009768531436 ===
+=== elife_53, gemma3:4b, from generated summary, source_sent: 550, summary_sent: 21, -0.35470181419735863 ===
+=== plos_865, human, reference, source_sent: 124, summary_sent: 7, 0.06665257045200892 ===
+=== plos_865, claude-sonnet-5-5, abstract-only, source_sent: 124, summary_sent: 10, -0.15858154296875 ===
+=== plos_865, claude-sonnet-5-5, full article, source_sent: 124, summary_sent: 13, -0.0648040771484375 ===
+=== plos_865, claude-sonnet-5-5, from generated summary, source_sent: 124, summary_sent: 14, -0.1144866943359375 ===
+=== plos_865, gemma3:4b, abstract-only, source_sent: 124, summary_sent: 10, -0.203021240234375 ===
+=== plos_865, gemma3:4b, full article, source_sent: 124, summary_sent: 12, -0.27076975504557294 ===
+=== plos_865, gemma3:4b, from generated summary, source_sent: 124, summary_sent: 10, -0.4072265625 ===
+=== elife_171, human, reference, source_sent: 470, summary_sent: 18, 0.07198672824435765 ===
+=== elife_171, claude-sonnet-5-5, abstract-only, source_sent: 470, summary_sent: 23, -0.11432349163552989 ===
+=== elife_171, claude-sonnet-5-5, full article, source_sent: 470, summary_sent: 25, -0.374677734375 ===
+=== elife_171, claude-sonnet-5-5, from generated summary, source_sent: 470, summary_sent: 24, -0.1327377955118815 ===
+=== elife_171, gemma3:4b, abstract-only, source_sent: 470, summary_sent: 18, -0.1911655002170139 ===
+=== elife_171, gemma3:4b, full article, source_sent: 470, summary_sent: 20, -0.3294933319091797 ===
+=== elife_171, gemma3:4b, from generated summary, source_sent: 470, summary_sent: 18, -0.34652625189887154 ===
+=== plos_696, human, reference, source_sent: 389, summary_sent: 10, -0.06327972412109376 ===
+=== plos_696, claude-sonnet-5-5, abstract-only, source_sent: 389, summary_sent: 11, -0.25335554643110797 ===
+=== plos_696, claude-sonnet-5-5, full article, source_sent: 389, summary_sent: 12, -0.001438140869140625 ===
+=== plos_696, claude-sonnet-5-5, from generated summary, source_sent: 389, summary_sent: 10, -0.26402626037597654 ===
+=== plos_696, gemma3:4b, abstract-only, source_sent: 389, summary_sent: 11, -0.019198330965909092 ===
+=== plos_696, gemma3:4b, full article, source_sent: 389, summary_sent: 11, -0.055154973810369316 ===
+=== plos_696, gemma3:4b, from generated summary, source_sent: 389, summary_sent: 11, -0.11069557883522728 ===
+=== elife_68, human, reference, source_sent: 562, summary_sent: 18, -0.07599512736002605 ===
+=== elife_68, claude-sonnet-5-5, abstract-only, source_sent: 562, summary_sent: 22, -0.30585514415394177 ===
+=== elife_68, claude-sonnet-5-5, full article, source_sent: 562, summary_sent: 28, -0.3700103759765625 ===
+=== elife_68, claude-sonnet-5-5, from generated summary, source_sent: 562, summary_sent: 28, -0.2931158883231027 ===
+=== elife_68, gemma3:4b, abstract-only, source_sent: 562, summary_sent: 19, -0.23928150377775492 ===
+=== elife_68, gemma3:4b, full article, source_sent: 562, summary_sent: 22, -0.344473578713157 ===
+=== elife_68, gemma3:4b, from generated summary, source_sent: 562, summary_sent: 23, -0.3618004840353261 ===
+=== plos_318, human, reference, source_sent: 268, summary_sent: 7, 0.22113691057477677 ===
+=== plos_318, claude-sonnet-5-5, abstract-only, source_sent: 268, summary_sent: 13, 0.005466167743389423 ===
+=== plos_318, claude-sonnet-5-5, full article, source_sent: 268, summary_sent: 14, -0.2140333993094308 ===
+=== plos_318, claude-sonnet-5-5, from generated summary, source_sent: 268, summary_sent: 14, -0.3437685285295759 ===
+=== plos_318, gemma3:4b, abstract-only, source_sent: 268, summary_sent: 11, -0.033819025213068184 ===
+=== plos_318, gemma3:4b, full article, source_sent: 268, summary_sent: 11, -0.2157315340909091 ===
+=== plos_318, gemma3:4b, from generated summary, source_sent: 268, summary_sent: 10, -0.24143142700195314 ===
+=== elife_179, human, reference, source_sent: 705, summary_sent: 17, -0.02758474910960478 ===
+=== elife_179, claude-sonnet-5-5, abstract-only, source_sent: 705, summary_sent: 24, -0.3080190022786458 ===
+=== elife_179, claude-sonnet-5-5, full article, source_sent: 705, summary_sent: 28, -0.27685955592564176 ===
+=== elife_179, claude-sonnet-5-5, from generated summary, source_sent: 705, summary_sent: 27, -0.2802700466579861 ===
+=== elife_179, gemma3:4b, abstract-only, source_sent: 705, summary_sent: 18, -0.3020337422688802 ===
+=== elife_179, gemma3:4b, full article, source_sent: 705, summary_sent: 22, -0.23898748918013138 ===
+=== elife_179, gemma3:4b, from generated summary, source_sent: 705, summary_sent: 19, -0.3352805689761513 ===
+=== plos_440, human, reference, source_sent: 303, summary_sent: 5, -0.1154327392578125 ===
+=== plos_440, claude-sonnet-5-5, abstract-only, source_sent: 303, summary_sent: 11, -0.13397771661931818 ===
+=== plos_440, claude-sonnet-5-5, full article, source_sent: 303, summary_sent: 11, -0.45055042613636365 ===
+=== plos_440, claude-sonnet-5-5, from generated summary, source_sent: 303, summary_sent: 12, -0.5476697285970052 ===
+=== plos_440, gemma3:4b, abstract-only, source_sent: 303, summary_sent: 12, -0.33863480885823566 ===
+=== plos_440, gemma3:4b, full article, source_sent: 303, summary_sent: 12, -0.4432671864827474 ===
+=== plos_440, gemma3:4b, from generated summary, source_sent: 303, summary_sent: 11, -0.17814150723544034 ===
+=== elife_174, human, reference, source_sent: 500, summary_sent: 18, -0.1034757826063368 ===
+=== elife_174, claude-sonnet-5-5, abstract-only, source_sent: 500, summary_sent: 18, -0.06007554796006945 ===
+=== elife_174, claude-sonnet-5-5, full article, source_sent: 500, summary_sent: 25, -0.29738372802734375 ===
+=== elife_174, claude-sonnet-5-5, from generated summary, source_sent: 500, summary_sent: 22, -0.23402439464222302 ===
+=== elife_174, gemma3:4b, abstract-only, source_sent: 500, summary_sent: 18, -0.1995052761501736 ===
+=== elife_174, gemma3:4b, full article, source_sent: 500, summary_sent: 20, -0.15889892578125 ===
+=== elife_174, gemma3:4b, from generated summary, source_sent: 500, summary_sent: 22, -0.22540075128728693 ===
+=== plos_689, human, reference, source_sent: 289, summary_sent: 14, 0.059572393243963066 ===
+=== plos_689, claude-sonnet-5-5, abstract-only, source_sent: 289, summary_sent: 11, -0.2384244745427912 ===
+=== plos_689, claude-sonnet-5-5, full article, source_sent: 289, summary_sent: 12, -0.27191686630249023 ===
+=== plos_689, claude-sonnet-5-5, from generated summary, source_sent: 289, summary_sent: 13, -0.21342614980844352 ===
+=== plos_689, gemma3:4b, abstract-only, source_sent: 289, summary_sent: 10, -0.15933303833007811 ===
+=== plos_689, gemma3:4b, full article, source_sent: 289, summary_sent: 11, -0.05410489169034091 ===
+=== plos_689, gemma3:4b, from generated summary, source_sent: 289, summary_sent: 12, -0.2529913584391276 ===
+=== elife_165, human, reference, source_sent: 656, summary_sent: 17, 0.11506787468405331 ===
+=== elife_165, claude-sonnet-5-5, abstract-only, source_sent: 656, summary_sent: 29, -0.12609100341796875 ===
+=== elife_165, claude-sonnet-5-5, full article, source_sent: 656, summary_sent: 23, -0.36759650188943616 ===
+=== elife_165, claude-sonnet-5-5, from generated summary, source_sent: 656, summary_sent: 24, -0.2932446797688802 ===
+=== elife_165, gemma3:4b, abstract-only, source_sent: 656, summary_sent: 19, -0.02879494114925987 ===
+=== elife_165, gemma3:4b, full article, source_sent: 656, summary_sent: 23, -0.3178047511888587 ===
+=== elife_165, gemma3:4b, from generated summary, source_sent: 656, summary_sent: 22, -0.33886857466264203 ===
+=== plos_189, human, reference, source_sent: 381, summary_sent: 9, 0.22346666124131945 ===
+=== plos_189, claude-sonnet-5-5, abstract-only, source_sent: 381, summary_sent: 11, -0.03329190340909091 ===
+=== plos_189, claude-sonnet-5-5, full article, source_sent: 381, summary_sent: 13, -0.11962421123798077 ===
+=== plos_189, claude-sonnet-5-5, from generated summary, source_sent: 381, summary_sent: 12, -0.3712196350097656 ===
+=== plos_189, gemma3:4b, abstract-only, source_sent: 381, summary_sent: 10, -0.31891021728515623 ===
+=== plos_189, gemma3:4b, full article, source_sent: 381, summary_sent: 13, -0.010189349834735576 ===
+=== plos_189, gemma3:4b, from generated summary, source_sent: 381, summary_sent: 11, -0.29400634765625 ===
+=== elife_18, human, reference, source_sent: 450, summary_sent: 22, -0.06343581459738991 ===
+=== elife_18, claude-sonnet-5-5, abstract-only, source_sent: 450, summary_sent: 21, -0.3201281229654948 ===
+=== elife_18, claude-sonnet-5-5, full article, source_sent: 450, summary_sent: 23, -0.24593850840692935 ===
+=== elife_18, claude-sonnet-5-5, from generated summary, source_sent: 450, summary_sent: 24, -0.25687599182128906 ===
+=== elife_18, gemma3:4b, abstract-only, source_sent: 450, summary_sent: 21, -0.2190188453311012 ===
+=== elife_18, gemma3:4b, full article, source_sent: 450, summary_sent: 20, -0.24304332733154296 ===
+=== elife_18, gemma3:4b, from generated summary, source_sent: 450, summary_sent: 16, -0.32274699211120605 ===
+=== plos_778, human, reference, source_sent: 308, summary_sent: 14, 0.030507405598958332 ===
+=== plos_778, claude-sonnet-5-5, abstract-only, source_sent: 308, summary_sent: 13, -0.2523545485276442 ===
+=== plos_778, claude-sonnet-5-5, full article, source_sent: 308, summary_sent: 10, -0.3305755615234375 ===
+=== plos_778, claude-sonnet-5-5, from generated summary, source_sent: 308, summary_sent: 12, -0.3094533284505208 ===
+=== plos_778, gemma3:4b, abstract-only, source_sent: 308, summary_sent: 12, -0.1747614542643229 ===
+=== plos_778, gemma3:4b, full article, source_sent: 308, summary_sent: 12, -0.01752471923828125 ===
+=== plos_778, gemma3:4b, from generated summary, source_sent: 308, summary_sent: 11, -0.3045446222478693 ===
+=== elife_155, human, reference, source_sent: 915, summary_sent: 24, 0.0702676773071289 ===
+=== elife_155, claude-sonnet-5-5, abstract-only, source_sent: 915, summary_sent: 22, -0.059095902876420456 ===
+=== elife_155, claude-sonnet-5-5, full article, source_sent: 915, summary_sent: 21, -0.40177118210565477 ===
+=== elife_155, claude-sonnet-5-5, from generated summary, source_sent: 915, summary_sent: 21, -0.2321835472470238 ===
+=== elife_155, gemma3:4b, abstract-only, source_sent: 915, summary_sent: 19, -0.28629503752055924 ===
+=== elife_155, gemma3:4b, full article, source_sent: 915, summary_sent: 19, -0.27230513723273025 ===
+=== elife_155, gemma3:4b, from generated summary, source_sent: 915, summary_sent: 19, -0.38680066560444076 ===
+=== plos_198, human, reference, source_sent: 242, summary_sent: 8, 0.15732288360595703 ===
+=== plos_198, claude-sonnet-5-5, abstract-only, source_sent: 242, summary_sent: 15, -0.06977488199869791 ===
+=== plos_198, claude-sonnet-5-5, full article, source_sent: 242, summary_sent: 11, -0.10121987082741478 ===
+=== plos_198, claude-sonnet-5-5, from generated summary, source_sent: 242, summary_sent: 13, -0.18326862041766828 ===
+=== plos_198, gemma3:4b, abstract-only, source_sent: 242, summary_sent: 11, -0.14755803888494318 ===
+=== plos_198, gemma3:4b, full article, source_sent: 242, summary_sent: 11, 0.021700772372159092 ===
+=== plos_198, gemma3:4b, from generated summary, source_sent: 242, summary_sent: 10, -0.2930717468261719 ===
+=== elife_217, human, reference, source_sent: 925, summary_sent: 18, -0.06957329644097222 ===
+=== elife_217, claude-sonnet-5-5, abstract-only, source_sent: 925, summary_sent: 25, -0.3255267333984375 ===
+=== elife_217, claude-sonnet-5-5, full article, source_sent: 925, summary_sent: 29, -0.21568824504983836 ===
+=== elife_217, claude-sonnet-5-5, from generated summary, source_sent: 925, summary_sent: 20, -0.5035083770751954 ===
+=== elife_217, gemma3:4b, abstract-only, source_sent: 925, summary_sent: 23, -0.13547615382982336 ===
+=== elife_217, gemma3:4b, full article, source_sent: 925, summary_sent: 22, -0.35645571621981537 ===
+=== elife_217, gemma3:4b, from generated summary, source_sent: 925, summary_sent: 19, -0.24403321115594162 ===
+=== plos_735, human, reference, source_sent: 308, summary_sent: 8, -0.176361083984375 ===
+=== plos_735, claude-sonnet-5-5, abstract-only, source_sent: 308, summary_sent: 12, -0.13206990559895834 ===
+=== plos_735, claude-sonnet-5-5, full article, source_sent: 308, summary_sent: 13, -0.3163340641902043 ===
+=== plos_735, claude-sonnet-5-5, from generated summary, source_sent: 308, summary_sent: 13, -0.22359759990985578 ===
+=== plos_735, gemma3:4b, abstract-only, source_sent: 308, summary_sent: 10, -0.1361236572265625 ===
+=== plos_735, gemma3:4b, full article, source_sent: 308, summary_sent: 12, -0.16072845458984375 ===
+=== plos_735, gemma3:4b, from generated summary, source_sent: 308, summary_sent: 10, 0.05959625244140625 ===
+=== elife_43, human, reference, source_sent: 761, summary_sent: 13, -0.04591017503004808 ===
+=== elife_43, claude-sonnet-5-5, abstract-only, source_sent: 761, summary_sent: 21, -0.14165860130673363 ===
+=== elife_43, claude-sonnet-5-5, full article, source_sent: 761, summary_sent: 21, -0.3982881818498884 ===
+=== elife_43, claude-sonnet-5-5, from generated summary, source_sent: 761, summary_sent: 21, -0.345062255859375 ===
+=== elife_43, gemma3:4b, abstract-only, source_sent: 761, summary_sent: 19, -0.2322488082082648 ===
+=== elife_43, gemma3:4b, full article, source_sent: 761, summary_sent: 20, -0.5333980560302735 ===
+=== elife_43, gemma3:4b, from generated summary, source_sent: 761, summary_sent: 20, -0.4860830307006836 ===
+=== plos_704, human, reference, source_sent: 359, summary_sent: 12, 0.02178955078125 ===
+=== plos_704, claude-sonnet-5-5, abstract-only, source_sent: 359, summary_sent: 11, -0.22459272904829544 ===
+=== plos_704, claude-sonnet-5-5, full article, source_sent: 359, summary_sent: 13, -0.22497910719651443 ===
+=== plos_704, claude-sonnet-5-5, from generated summary, source_sent: 359, summary_sent: 11, -0.4382608587091619 ===
+=== plos_704, gemma3:4b, abstract-only, source_sent: 359, summary_sent: 12, -0.0537261962890625 ===
+=== plos_704, gemma3:4b, full article, source_sent: 359, summary_sent: 12, -0.20762507120768228 ===
+=== plos_704, gemma3:4b, from generated summary, source_sent: 359, summary_sent: 11, -0.3545074462890625 ===
+=== elife_136, human, reference, source_sent: 199, summary_sent: 21, -0.041683378673735116 ===
+=== elife_136, claude-sonnet-5-5, abstract-only, source_sent: 199, summary_sent: 21, -0.05274818057105655 ===
+=== elife_136, claude-sonnet-5-5, full article, source_sent: 199, summary_sent: 19, -0.27057206003289475 ===
+=== elife_136, claude-sonnet-5-5, from generated summary, source_sent: 199, summary_sent: 21, -0.34913489932105657 ===
+=== elife_136, gemma3:4b, abstract-only, source_sent: 199, summary_sent: 19, -0.013926054302014802 ===
+=== elife_136, gemma3:4b, full article, source_sent: 199, summary_sent: 20, -0.2396484375 ===
+=== elife_136, gemma3:4b, from generated summary, source_sent: 199, summary_sent: 21, -0.11337134951636904 ===
+=== plos_1236, human, reference, source_sent: 417, summary_sent: 7, 0.04632568359375 ===
+=== plos_1236, claude-sonnet-5-5, abstract-only, source_sent: 417, summary_sent: 11, -0.45135498046875 ===
+=== plos_1236, claude-sonnet-5-5, full article, source_sent: 417, summary_sent: 13, -0.277099609375 ===
+=== plos_1236, claude-sonnet-5-5, from generated summary, source_sent: 417, summary_sent: 10, -0.35115966796875 ===
+=== plos_1236, gemma3:4b, abstract-only, source_sent: 417, summary_sent: 12, -0.046910603841145836 ===
+=== plos_1236, gemma3:4b, full article, source_sent: 417, summary_sent: 12, -0.1833928426106771 ===
+=== plos_1236, gemma3:4b, from generated summary, source_sent: 417, summary_sent: 11, -0.23368003151633523 ===
+=== elife_186, human, reference, source_sent: 593, summary_sent: 23, -0.20783382913340692 ===
+=== elife_186, claude-sonnet-5-5, abstract-only, source_sent: 593, summary_sent: 22, -0.2710654518821023 ===
+=== elife_186, claude-sonnet-5-5, full article, source_sent: 593, summary_sent: 20, -0.2472698211669922 ===
+=== elife_186, claude-sonnet-5-5, from generated summary, source_sent: 593, summary_sent: 22, -0.3098203485662287 ===
+=== elife_186, gemma3:4b, abstract-only, source_sent: 593, summary_sent: 19, -0.20100884688527962 ===
+=== elife_186, gemma3:4b, full article, source_sent: 593, summary_sent: 23, -0.2691696830417799 ===
+=== elife_186, gemma3:4b, from generated summary, source_sent: 593, summary_sent: 21, -0.40925343831380206 ===
+=== plos_541, human, reference, source_sent: 348, summary_sent: 9, 0.001208835177951389 ===
+=== plos_541, claude-sonnet-5-5, abstract-only, source_sent: 348, summary_sent: 12, -0.1964696248372396 ===
+=== plos_541, claude-sonnet-5-5, full article, source_sent: 348, summary_sent: 12, -0.4440409342447917 ===
+=== plos_541, claude-sonnet-5-5, from generated summary, source_sent: 348, summary_sent: 13, -0.2958726149338942 ===
+=== plos_541, gemma3:4b, abstract-only, source_sent: 348, summary_sent: 11, -0.3405179110440341 ===
+=== plos_541, gemma3:4b, full article, source_sent: 348, summary_sent: 11, -0.28249012340198865 ===
+=== plos_541, gemma3:4b, from generated summary, source_sent: 348, summary_sent: 10, -0.2479095458984375 ===
+=== elife_62, human, reference, source_sent: 728, summary_sent: 15, -0.025283304850260417 ===
+=== elife_62, claude-sonnet-5-5, abstract-only, source_sent: 728, summary_sent: 23, -0.1336722995923913 ===
+=== elife_62, claude-sonnet-5-5, full article, source_sent: 728, summary_sent: 24, -0.22777462005615234 ===
+=== elife_62, claude-sonnet-5-5, from generated summary, source_sent: 728, summary_sent: 20, -0.17399978637695312 ===
+=== elife_62, gemma3:4b, abstract-only, source_sent: 728, summary_sent: 19, -0.28676805998149674 ===
+=== elife_62, gemma3:4b, full article, source_sent: 728, summary_sent: 19, -0.34334524054276316 ===
+=== elife_62, gemma3:4b, from generated summary, source_sent: 728, summary_sent: 22, -0.3706477772105824 ===
+=== plos_88, human, reference, source_sent: 234, summary_sent: 6, -0.281201171875 ===
+=== plos_88, claude-sonnet-5-5, abstract-only, source_sent: 234, summary_sent: 12, -0.4058685302734375 ===
+=== plos_88, claude-sonnet-5-5, full article, source_sent: 234, summary_sent: 13, -0.3210909916804387 ===
+=== plos_88, claude-sonnet-5-5, from generated summary, source_sent: 234, summary_sent: 14, -0.2789519173758371 ===
+=== plos_88, gemma3:4b, abstract-only, source_sent: 234, summary_sent: 10, -0.320965576171875 ===
+=== plos_88, gemma3:4b, full article, source_sent: 234, summary_sent: 12, -0.35228220621744794 ===
+=== plos_88, gemma3:4b, from generated summary, source_sent: 234, summary_sent: 11, -0.27806507457386365 ===
+=== elife_214, human, reference, source_sent: 201, summary_sent: 18, 0.13465118408203125 ===
+=== elife_214, claude-sonnet-5-5, abstract-only, source_sent: 201, summary_sent: 21, -0.1663191659109933 ===
+=== elife_214, claude-sonnet-5-5, full article, source_sent: 201, summary_sent: 28, -0.05151149204799107 ===
+=== elife_214, claude-sonnet-5-5, from generated summary, source_sent: 201, summary_sent: 20, -0.2580692291259766 ===
+=== elife_214, gemma3:4b, abstract-only, source_sent: 201, summary_sent: 19, -0.08084507992393092 ===
+=== elife_214, gemma3:4b, full article, source_sent: 201, summary_sent: 25, -0.0126104736328125 ===
+=== elife_214, gemma3:4b, from generated summary, source_sent: 201, summary_sent: 20, -0.33315410614013674 ===
+=== plos_940, human, reference, source_sent: 107, summary_sent: 8, -0.04933357238769531 ===
+=== plos_940, claude-sonnet-5-5, abstract-only, source_sent: 107, summary_sent: 14, 0.0011869158063616072 ===
+=== plos_940, claude-sonnet-5-5, full article, source_sent: 107, summary_sent: 14, 0.01621709551130022 ===
+=== plos_940, claude-sonnet-5-5, from generated summary, source_sent: 107, summary_sent: 13, -0.13320600069486177 ===
+=== plos_940, gemma3:4b, abstract-only, source_sent: 107, summary_sent: 10, -0.24726104736328125 ===
+=== plos_940, gemma3:4b, full article, source_sent: 107, summary_sent: 10, -0.1689544677734375 ===
+=== plos_940, gemma3:4b, from generated summary, source_sent: 107, summary_sent: 12, -0.03571955362955729 ===
+=== elife_118, human, reference, source_sent: 1015, summary_sent: 19, -0.14342458624588816 ===
+=== elife_118, claude-sonnet-5-5, abstract-only, source_sent: 1015, summary_sent: 23, -0.16862587306810461 ===
+=== elife_118, claude-sonnet-5-5, full article, source_sent: 1015, summary_sent: 22, -0.29172481190074573 ===
+=== elife_118, claude-sonnet-5-5, from generated summary, source_sent: 1015, summary_sent: 19, -0.2038823177939967 ===
+=== elife_118, gemma3:4b, abstract-only, source_sent: 1015, summary_sent: 19, -0.0014776932565789473 ===
+=== elife_118, gemma3:4b, full article, source_sent: 1015, summary_sent: 22, -0.11573375355113637 ===
+=== elife_118, gemma3:4b, from generated summary, source_sent: 1015, summary_sent: 19, -0.16225272730777138 ===
+=== plos_1098, human, reference, source_sent: 585, summary_sent: 19, -0.08146936753216912 ===
+=== plos_1098, claude-sonnet-5-5, abstract-only, source_sent: 585, summary_sent: 12, 0.01972198486328125 ===
+=== plos_1098, claude-sonnet-5-5, full article, source_sent: 585, summary_sent: 12, -0.08966573079427083 ===
+=== plos_1098, claude-sonnet-5-5, from generated summary, source_sent: 585, summary_sent: 13, -0.2578770564152644 ===
+=== plos_1098, gemma3:4b, abstract-only, source_sent: 585, summary_sent: 11, -0.07976740056818182 ===
+=== plos_1098, gemma3:4b, full article, source_sent: 585, summary_sent: 11, -0.19861949573863635 ===
+=== plos_1098, gemma3:4b, from generated summary, source_sent: 585, summary_sent: 11, -0.3123529607599432 ===
+=== elife_236, human, reference, source_sent: 994, summary_sent: 14, -0.11673954554966517 ===
+=== elife_236, claude-sonnet-5-5, abstract-only, source_sent: 994, summary_sent: 19, -0.1818642867238898 ===
+=== elife_236, claude-sonnet-5-5, full article, source_sent: 994, summary_sent: 27, -0.13603606047453703 ===
+=== elife_236, claude-sonnet-5-5, from generated summary, source_sent: 994, summary_sent: 20, -0.2410064697265625 ===
+=== elife_236, gemma3:4b, abstract-only, source_sent: 994, summary_sent: 19, -0.06572843852796052 ===
+=== elife_236, gemma3:4b, full article, source_sent: 994, summary_sent: 22, -0.17642974853515625 ===
+=== elife_236, gemma3:4b, from generated summary, source_sent: 994, summary_sent: 19, -0.3114118074115954 ===
+=== plos_255, human, reference, source_sent: 271, summary_sent: 10, 0.245501708984375 ===
+=== plos_255, claude-sonnet-5-5, abstract-only, source_sent: 271, summary_sent: 9, -0.08311038547092015 ===
+=== plos_255, claude-sonnet-5-5, full article, source_sent: 271, summary_sent: 12, -0.27811304728190106 ===
+=== plos_255, claude-sonnet-5-5, from generated summary, source_sent: 271, summary_sent: 14, -0.17322431291852677 ===
+=== plos_255, gemma3:4b, abstract-only, source_sent: 271, summary_sent: 11, -0.23120533336292615 ===
+=== plos_255, gemma3:4b, full article, source_sent: 271, summary_sent: 12, -0.20604387919108072 ===
+=== plos_255, gemma3:4b, from generated summary, source_sent: 271, summary_sent: 9, -0.3691931830512153 ===
+=== elife_69, human, reference, source_sent: 727, summary_sent: 23, -0.05945620329483696 ===
+=== elife_69, claude-sonnet-5-5, abstract-only, source_sent: 727, summary_sent: 25, -0.346695556640625 ===
+=== elife_69, claude-sonnet-5-5, full article, source_sent: 727, summary_sent: 20, -0.261053466796875 ===
+=== elife_69, claude-sonnet-5-5, from generated summary, source_sent: 727, summary_sent: 18, -0.32815466986762154 ===
+=== elife_69, gemma3:4b, abstract-only, source_sent: 727, summary_sent: 17, -0.37461449118221507 ===
+=== elife_69, gemma3:4b, full article, source_sent: 727, summary_sent: 19, -0.42055310701069076 ===
+=== elife_69, gemma3:4b, from generated summary, source_sent: 727, summary_sent: 20, -0.529258918762207 ===
+=== plos_775, human, reference, source_sent: 198, summary_sent: 9, 0.029674953884548612 ===
+=== plos_775, claude-sonnet-5-5, abstract-only, source_sent: 198, summary_sent: 14, -0.23921312604631698 ===
+=== plos_775, claude-sonnet-5-5, full article, source_sent: 198, summary_sent: 11, -0.29161557284268463 ===
+=== plos_775, claude-sonnet-5-5, from generated summary, source_sent: 198, summary_sent: 13, -0.2490973839393029 ===
+=== plos_775, gemma3:4b, abstract-only, source_sent: 198, summary_sent: 9, 0.08492024739583333 ===
+=== plos_775, gemma3:4b, full article, source_sent: 198, summary_sent: 12, -0.059229532877604164 ===
+=== plos_775, gemma3:4b, from generated summary, source_sent: 198, summary_sent: 12, -0.1276830037434896 ===
+=== elife_163, human, reference, source_sent: 744, summary_sent: 14, -0.07089124407087054 ===
+=== elife_163, claude-sonnet-5-5, abstract-only, source_sent: 744, summary_sent: 25, -0.33171630859375 ===
+=== elife_163, claude-sonnet-5-5, full article, source_sent: 744, summary_sent: 27, -0.339140291567202 ===
+=== elife_163, claude-sonnet-5-5, from generated summary, source_sent: 744, summary_sent: 22, -0.35358428955078125 ===
+=== elife_163, gemma3:4b, abstract-only, source_sent: 744, summary_sent: 19, -0.31475729691354853 ===
+=== elife_163, gemma3:4b, full article, source_sent: 744, summary_sent: 19, -0.4284932989823191 ===
+=== elife_163, gemma3:4b, from generated summary, source_sent: 744, summary_sent: 23, -0.4307048631751019 ===
+=== plos_161, human, reference, source_sent: 188, summary_sent: 5, 0.030279541015625 ===
+=== plos_161, claude-sonnet-5-5, abstract-only, source_sent: 188, summary_sent: 11, -0.2793801047585227 ===
+=== plos_161, claude-sonnet-5-5, full article, source_sent: 188, summary_sent: 11, -0.3032899336381392 ===
+=== plos_161, claude-sonnet-5-5, from generated summary, source_sent: 188, summary_sent: 12, -0.36869176228841144 ===
+=== plos_161, gemma3:4b, abstract-only, source_sent: 188, summary_sent: 11, -0.08353215997869318 ===
+=== plos_161, gemma3:4b, full article, source_sent: 188, summary_sent: 12, -0.24374961853027344 ===
+=== plos_161, gemma3:4b, from generated summary, source_sent: 188, summary_sent: 12, -0.31783294677734375 ===
+=== elife_176, human, reference, source_sent: 388, summary_sent: 21, 0.08301889328729539 ===
+=== elife_176, claude-sonnet-5-5, abstract-only, source_sent: 388, summary_sent: 24, -0.04442596435546875 ===
+=== elife_176, claude-sonnet-5-5, full article, source_sent: 388, summary_sent: 22, -0.24557564475319602 ===
+=== elife_176, claude-sonnet-5-5, from generated summary, source_sent: 388, summary_sent: 21, -0.29782249813988093 ===
+=== elife_176, gemma3:4b, abstract-only, source_sent: 388, summary_sent: 21, -0.15982128324962797 ===
+=== elife_176, gemma3:4b, full article, source_sent: 388, summary_sent: 21, 0.004283360072544643 ===
+=== elife_176, gemma3:4b, from generated summary, source_sent: 388, summary_sent: 22, -0.1873626708984375 ===
+=== plos_1130, human, reference, source_sent: 413, summary_sent: 8, 0.11626052856445312 ===
+=== plos_1130, claude-sonnet-5-5, abstract-only, source_sent: 413, summary_sent: 14, 0.06425258091517858 ===
+=== plos_1130, claude-sonnet-5-5, full article, source_sent: 413, summary_sent: 14, -0.11628941127232142 ===
+=== plos_1130, claude-sonnet-5-5, from generated summary, source_sent: 413, summary_sent: 14, -0.24079677036830358 ===
+=== plos_1130, gemma3:4b, abstract-only, source_sent: 413, summary_sent: 12, -0.06935373942057292 ===
+=== plos_1130, gemma3:4b, full article, source_sent: 413, summary_sent: 12, -0.024775187174479168 ===
+=== plos_1130, gemma3:4b, from generated summary, source_sent: 413, summary_sent: 11, -0.05982555042613636 ===
+=== elife_142, human, reference, source_sent: 358, summary_sent: 21, -0.17604713439941405 ===
+=== elife_142, claude-sonnet-5-5, abstract-only, source_sent: 358, summary_sent: 21, -0.42946806408110116 ===
+=== elife_142, claude-sonnet-5-5, full article, source_sent: 358, summary_sent: 23, -0.3826436581818954 ===
+=== elife_142, claude-sonnet-5-5, from generated summary, source_sent: 358, summary_sent: 21, -0.4042376563662574 ===
+=== elife_142, gemma3:4b, abstract-only, source_sent: 358, summary_sent: 21, -0.25734710693359375 ===
+=== elife_142, gemma3:4b, full article, source_sent: 358, summary_sent: 23, -0.37172068720278534 ===
+=== elife_142, gemma3:4b, from generated summary, source_sent: 358, summary_sent: 21, -0.4013662792387463 ===
+=== plos_600, human, reference, source_sent: 123, summary_sent: 7, 0.043148585728236606 ===
+=== plos_600, claude-sonnet-5-5, abstract-only, source_sent: 123, summary_sent: 13, -0.16214810884915865 ===
+=== plos_600, claude-sonnet-5-5, full article, source_sent: 123, summary_sent: 12, -0.15947977701822916 ===
+=== plos_600, claude-sonnet-5-5, from generated summary, source_sent: 123, summary_sent: 11, -0.4138981212269176 ===
+=== plos_600, gemma3:4b, abstract-only, source_sent: 123, summary_sent: 13, -0.050520676832932696 ===
+=== plos_600, gemma3:4b, full article, source_sent: 123, summary_sent: 12, -0.002049128214518229 ===
+=== plos_600, gemma3:4b, from generated summary, source_sent: 123, summary_sent: 12, -0.13155619303385416 ===
+=== elife_56, human, reference, source_sent: 839, summary_sent: 15, -0.18310139973958334 ===
+=== elife_56, claude-sonnet-5-5, abstract-only, source_sent: 839, summary_sent: 23, -0.23849354619565216 ===
+=== elife_56, claude-sonnet-5-5, full article, source_sent: 839, summary_sent: 24, -0.3460089365641276 ===
+=== elife_56, claude-sonnet-5-5, from generated summary, source_sent: 839, summary_sent: 21, -0.4257114955357143 ===
+=== elife_56, gemma3:4b, abstract-only, source_sent: 839, summary_sent: 19, -0.3356347335012336 ===
+=== elife_56, gemma3:4b, full article, source_sent: 839, summary_sent: 20, -0.36142787933349607 ===
+=== elife_56, gemma3:4b, from generated summary, source_sent: 839, summary_sent: 17, -0.30831729664522056 ===
+=== plos_1309, claude-sonnet-5-5, tech intermediate, source_sent: 239, summary_sent: 13, -0.28955665001502406 ===
+=== plos_1309, gemma3:4b, tech intermediate, source_sent: 239, summary_sent: 12, -0.13120714823404947 ===
+=== elife_212, claude-sonnet-5-5, tech intermediate, source_sent: 445, summary_sent: 10, -0.1920440673828125 ===
+=== elife_212, gemma3:4b, tech intermediate, source_sent: 445, summary_sent: 8, -0.13994312286376953 ===
+=== plos_228, claude-sonnet-5-5, tech intermediate, source_sent: 529, summary_sent: 11, -0.47646956010298297 ===
+=== plos_228, gemma3:4b, tech intermediate, source_sent: 529, summary_sent: 12, -0.4599761962890625 ===
+=== elife_160, claude-sonnet-5-5, tech intermediate, source_sent: 624, summary_sent: 6, -0.23221588134765625 ===
+=== elife_160, gemma3:4b, tech intermediate, source_sent: 624, summary_sent: 8, 0.1376495361328125 ===
+=== plos_51, claude-sonnet-5-5, tech intermediate, source_sent: 308, summary_sent: 13, -0.3601995614858774 ===
+=== plos_51, gemma3:4b, tech intermediate, source_sent: 308, summary_sent: 10, -0.173565673828125 ===
+=== elife_158, claude-sonnet-5-5, tech intermediate, source_sent: 328, summary_sent: 8, -0.09665679931640625 ===
+=== elife_158, gemma3:4b, tech intermediate, source_sent: 328, summary_sent: 8, 0.09434890747070312 ===
+=== plos_563, claude-sonnet-5-5, tech intermediate, source_sent: 252, summary_sent: 12, -0.30501683553059894 ===
+=== plos_563, gemma3:4b, tech intermediate, source_sent: 252, summary_sent: 11, -0.2558815696022727 ===
+=== elife_226, claude-sonnet-5-5, tech intermediate, source_sent: 387, summary_sent: 9, -0.3058437771267361 ===
+=== elife_226, gemma3:4b, tech intermediate, source_sent: 387, summary_sent: 10, -0.082598876953125 ===
+=== plos_501, claude-sonnet-5-5, tech intermediate, source_sent: 422, summary_sent: 18, -0.32056024339463973 ===
+=== plos_501, gemma3:4b, tech intermediate, source_sent: 422, summary_sent: 11, -0.27360950816761365 ===
+=== elife_220, claude-sonnet-5-5, tech intermediate, source_sent: 874, summary_sent: 8, -0.3470001220703125 ===
+=== elife_220, gemma3:4b, tech intermediate, source_sent: 874, summary_sent: 7, -0.3785029820033482 ===
+=== plos_457, claude-sonnet-5-5, tech intermediate, source_sent: 319, summary_sent: 14, -0.21118818010602677 ===
+=== plos_457, gemma3:4b, tech intermediate, source_sent: 319, summary_sent: 15, -0.048735555013020834 ===
+=== elife_92, claude-sonnet-5-5, tech intermediate, source_sent: 558, summary_sent: 8, -0.44513511657714844 ===
+=== elife_92, gemma3:4b, tech intermediate, source_sent: 558, summary_sent: 8, -0.39337730407714844 ===
+=== plos_285, claude-sonnet-5-5, tech intermediate, source_sent: 177, summary_sent: 16, -0.20069026947021484 ===
+=== plos_285, gemma3:4b, tech intermediate, source_sent: 177, summary_sent: 12, -0.10998280843098958 ===
+=== elife_147, claude-sonnet-5-5, tech intermediate, source_sent: 806, summary_sent: 7, -0.5646983555385044 ===
+=== elife_147, gemma3:4b, tech intermediate, source_sent: 806, summary_sent: 9, -0.4319627549913194 ===
+=== plos_209, claude-sonnet-5-5, tech intermediate, source_sent: 267, summary_sent: 15, -0.18549397786458333 ===
+=== plos_209, gemma3:4b, tech intermediate, source_sent: 267, summary_sent: 12, -0.08202171325683594 ===
+=== elife_49, claude-sonnet-5-5, tech intermediate, source_sent: 388, summary_sent: 9, -0.47574276394314235 ===
+=== elife_49, gemma3:4b, tech intermediate, source_sent: 388, summary_sent: 9, 0.043111165364583336 ===
+=== plos_1116, claude-sonnet-5-5, tech intermediate, source_sent: 210, summary_sent: 16, -0.15716147422790527 ===
+=== plos_1116, gemma3:4b, tech intermediate, source_sent: 210, summary_sent: 12, -0.022374471028645832 ===
+=== elife_180, claude-sonnet-5-5, tech intermediate, source_sent: 660, summary_sent: 7, -0.14886474609375 ===
+=== elife_180, gemma3:4b, tech intermediate, source_sent: 660, summary_sent: 8, -0.4067878723144531 ===
+=== plos_178, claude-sonnet-5-5, tech intermediate, source_sent: 143, summary_sent: 14, 0.08617046901157924 ===
+=== plos_178, gemma3:4b, tech intermediate, source_sent: 143, summary_sent: 12, 0.07929452260335286 ===
+=== elife_17, claude-sonnet-5-5, tech intermediate, source_sent: 862, summary_sent: 9, -0.2513359917534722 ===
+=== elife_17, gemma3:4b, tech intermediate, source_sent: 862, summary_sent: 9, -0.08766004774305555 ===
+=== plos_1209, claude-sonnet-5-5, tech intermediate, source_sent: 369, summary_sent: 15, -0.1515424092610677 ===
+=== plos_1209, gemma3:4b, tech intermediate, source_sent: 369, summary_sent: 14, -0.14774431501116073 ===
+=== elife_11, claude-sonnet-5-5, tech intermediate, source_sent: 317, summary_sent: 10, -0.087896728515625 ===
+=== elife_11, gemma3:4b, tech intermediate, source_sent: 317, summary_sent: 7, -0.3397303989955357 ===
+=== plos_864, claude-sonnet-5-5, tech intermediate, source_sent: 287, summary_sent: 15, -0.06330210367838542 ===
+=== plos_864, gemma3:4b, tech intermediate, source_sent: 287, summary_sent: 11, 0.09954279119318182 ===
+=== elife_169, claude-sonnet-5-5, tech intermediate, source_sent: 993, summary_sent: 11, -0.21572113037109375 ===
+=== elife_169, gemma3:4b, tech intermediate, source_sent: 993, summary_sent: 8, -0.0587005615234375 ===
+=== plos_65, claude-sonnet-5-5, tech intermediate, source_sent: 284, summary_sent: 13, -0.27227078951322115 ===
+=== plos_65, gemma3:4b, tech intermediate, source_sent: 284, summary_sent: 9, -0.22181871202256945 ===
+=== elife_58, claude-sonnet-5-5, tech intermediate, source_sent: 318, summary_sent: 7, -0.06101771763392857 ===
+=== elife_58, gemma3:4b, tech intermediate, source_sent: 318, summary_sent: 9, 0.2529975043402778 ===
+=== plos_61, claude-sonnet-5-5, tech intermediate, source_sent: 229, summary_sent: 12, -0.26372019449869794 ===
+=== plos_61, gemma3:4b, tech intermediate, source_sent: 229, summary_sent: 11, -0.06450861150568182 ===
+=== elife_197, claude-sonnet-5-5, tech intermediate, source_sent: 950, summary_sent: 10, -0.10767822265625 ===
+=== elife_197, gemma3:4b, tech intermediate, source_sent: 950, summary_sent: 7, -0.28894478934151785 ===
+=== plos_191, claude-sonnet-5-5, tech intermediate, source_sent: 268, summary_sent: 15, -0.3018742879231771 ===
+=== plos_191, gemma3:4b, tech intermediate, source_sent: 268, summary_sent: 13, -0.28119483360877406 ===
+=== elife_74, claude-sonnet-5-5, tech intermediate, source_sent: 455, summary_sent: 8, -0.2607841491699219 ===
+=== elife_74, gemma3:4b, tech intermediate, source_sent: 455, summary_sent: 9, -0.10692681206597222 ===
+=== plos_447, claude-sonnet-5-5, tech intermediate, source_sent: 401, summary_sent: 11, -0.23026934537020596 ===
+=== plos_447, gemma3:4b, tech intermediate, source_sent: 401, summary_sent: 13, -0.2348656287560096 ===
+=== elife_20, claude-sonnet-5-5, tech intermediate, source_sent: 1187, summary_sent: 11, -0.2025937167080966 ===
+=== elife_20, gemma3:4b, tech intermediate, source_sent: 1187, summary_sent: 9, -0.088775634765625 ===
+=== plos_476, claude-sonnet-5-5, tech intermediate, source_sent: 226, summary_sent: 12, -0.20716985066731772 ===
+=== plos_476, gemma3:4b, tech intermediate, source_sent: 226, summary_sent: 13, -0.06673490084134616 ===
+=== elife_218, claude-sonnet-5-5, tech intermediate, source_sent: 1466, summary_sent: 11, -0.20833518288352273 ===
+=== elife_218, gemma3:4b, tech intermediate, source_sent: 1466, summary_sent: 10, -0.32881317138671873 ===
+=== plos_1034, claude-sonnet-5-5, tech intermediate, source_sent: 262, summary_sent: 13, -0.1779350867638221 ===
+=== plos_1034, gemma3:4b, tech intermediate, source_sent: 262, summary_sent: 13, -0.35152376615084135 ===
+=== elife_59, claude-sonnet-5-5, tech intermediate, source_sent: 701, summary_sent: 9, -0.21093241373697916 ===
+=== elife_59, gemma3:4b, tech intermediate, source_sent: 701, summary_sent: 9, -0.07093641493055555 ===
+=== plos_1232, claude-sonnet-5-5, tech intermediate, source_sent: 269, summary_sent: 12, -0.25130780537923175 ===
+=== plos_1232, gemma3:4b, tech intermediate, source_sent: 269, summary_sent: 10, -0.21466064453125 ===
+=== elife_221, claude-sonnet-5-5, tech intermediate, source_sent: 264, summary_sent: 9, -0.18672264946831596 ===
+=== elife_221, gemma3:4b, tech intermediate, source_sent: 264, summary_sent: 8, 0.09368896484375 ===
+=== plos_54, claude-sonnet-5-5, tech intermediate, source_sent: 228, summary_sent: 13, -0.01061718280498798 ===
+=== plos_54, gemma3:4b, tech intermediate, source_sent: 228, summary_sent: 13, 0.10237591083233173 ===
+=== elife_25, claude-sonnet-5-5, tech intermediate, source_sent: 439, summary_sent: 9, -0.1504482693142361 ===
+=== elife_25, gemma3:4b, tech intermediate, source_sent: 439, summary_sent: 9, -0.060323079427083336 ===
+=== plos_1149, claude-sonnet-5-5, tech intermediate, source_sent: 363, summary_sent: 13, -0.22698035606971154 ===
+=== plos_1149, gemma3:4b, tech intermediate, source_sent: 363, summary_sent: 13, -0.14719097430889422 ===
+=== elife_97, claude-sonnet-5-5, tech intermediate, source_sent: 992, summary_sent: 8, -0.42292213439941406 ===
+=== elife_97, gemma3:4b, tech intermediate, source_sent: 992, summary_sent: 7, -0.12883649553571427 ===
+=== plos_407, claude-sonnet-5-5, tech intermediate, source_sent: 267, summary_sent: 15, -0.13472900390625 ===
+=== plos_407, gemma3:4b, tech intermediate, source_sent: 267, summary_sent: 13, -0.39899591299203724 ===
+=== elife_71, claude-sonnet-5-5, tech intermediate, source_sent: 704, summary_sent: 9, -0.270721435546875 ===
+=== elife_71, gemma3:4b, tech intermediate, source_sent: 704, summary_sent: 8, -0.06977653503417969 ===
+=== plos_1330, claude-sonnet-5-5, tech intermediate, source_sent: 361, summary_sent: 12, -0.2814280192057292 ===
+=== plos_1330, gemma3:4b, tech intermediate, source_sent: 361, summary_sent: 12, 0.11004130045572917 ===
+=== elife_116, claude-sonnet-5-5, tech intermediate, source_sent: 896, summary_sent: 10, -0.3529144287109375 ===
+=== elife_116, gemma3:4b, tech intermediate, source_sent: 896, summary_sent: 8, -0.027762413024902344 ===
+=== plos_859, claude-sonnet-5-5, tech intermediate, source_sent: 162, summary_sent: 16, -0.09580516815185547 ===
+=== plos_859, gemma3:4b, tech intermediate, source_sent: 162, summary_sent: 11, 0.06837324662642046 ===
+=== elife_162, claude-sonnet-5-5, tech intermediate, source_sent: 379, summary_sent: 10, -0.09435272216796875 ===
+=== elife_162, gemma3:4b, tech intermediate, source_sent: 379, summary_sent: 8, -0.186737060546875 ===
+=== plos_451, claude-sonnet-5-5, tech intermediate, source_sent: 501, summary_sent: 14, -0.2672119140625 ===
+=== plos_451, gemma3:4b, tech intermediate, source_sent: 501, summary_sent: 13, -0.1866020789513221 ===
+=== elife_213, claude-sonnet-5-5, tech intermediate, source_sent: 786, summary_sent: 8, -0.5409622192382812 ===
+=== elife_213, gemma3:4b, tech intermediate, source_sent: 786, summary_sent: 9, -0.4236636691623264 ===
+=== plos_919, claude-sonnet-5-5, tech intermediate, source_sent: 184, summary_sent: 12, -0.13493728637695312 ===
+=== plos_919, gemma3:4b, tech intermediate, source_sent: 184, summary_sent: 10, -0.2641204833984375 ===
+=== elife_93, claude-sonnet-5-5, tech intermediate, source_sent: 405, summary_sent: 9, -0.3285047743055556 ===
+=== elife_93, gemma3:4b, tech intermediate, source_sent: 405, summary_sent: 8, -0.1611328125 ===
+=== plos_1206, claude-sonnet-5-5, tech intermediate, source_sent: 161, summary_sent: 14, -0.031330108642578125 ===
+=== plos_1206, gemma3:4b, tech intermediate, source_sent: 161, summary_sent: 11, -0.011204112659801136 ===
+=== elife_41, claude-sonnet-5-5, tech intermediate, source_sent: 447, summary_sent: 8, -0.25113677978515625 ===
+=== elife_41, gemma3:4b, tech intermediate, source_sent: 447, summary_sent: 9, -0.2413397894965278 ===
+=== plos_569, claude-sonnet-5-5, tech intermediate, source_sent: 94, summary_sent: 11, -0.3283407037908381 ===
+=== plos_569, gemma3:4b, tech intermediate, source_sent: 94, summary_sent: 11, -0.01682489568536932 ===
+=== elife_94, claude-sonnet-5-5, tech intermediate, source_sent: 800, summary_sent: 9, -0.24201795789930555 ===
+=== elife_94, gemma3:4b, tech intermediate, source_sent: 800, summary_sent: 8, -0.31937408447265625 ===
+=== plos_13, claude-sonnet-5-5, tech intermediate, source_sent: 176, summary_sent: 19, 0.09606692665501644 ===
+=== plos_13, gemma3:4b, tech intermediate, source_sent: 176, summary_sent: 12, -0.07205899556477864 ===
+=== elife_90, claude-sonnet-5-5, tech intermediate, source_sent: 410, summary_sent: 10, -0.385943603515625 ===
+=== elife_90, gemma3:4b, tech intermediate, source_sent: 410, summary_sent: 8, -0.24326515197753906 ===
+=== plos_326, claude-sonnet-5-5, tech intermediate, source_sent: 543, summary_sent: 14, -0.27787017822265625 ===
+=== plos_326, gemma3:4b, tech intermediate, source_sent: 543, summary_sent: 13, -0.22614699143629807 ===
+=== elife_53, claude-sonnet-5-5, tech intermediate, source_sent: 550, summary_sent: 8, -0.48140478134155273 ===
+=== elife_53, gemma3:4b, tech intermediate, source_sent: 550, summary_sent: 9, -0.3103705512152778 ===
+=== plos_865, claude-sonnet-5-5, tech intermediate, source_sent: 124, summary_sent: 18, 0.0010395050048828125 ===
+=== plos_865, gemma3:4b, tech intermediate, source_sent: 124, summary_sent: 12, -0.2693023681640625 ===
+=== elife_171, claude-sonnet-5-5, tech intermediate, source_sent: 470, summary_sent: 10, -0.0100921630859375 ===
+=== elife_171, gemma3:4b, tech intermediate, source_sent: 470, summary_sent: 9, 0.0763888888888889 ===
+=== plos_696, claude-sonnet-5-5, tech intermediate, source_sent: 389, summary_sent: 11, -0.3018063631924716 ===
+=== plos_696, gemma3:4b, tech intermediate, source_sent: 389, summary_sent: 11, -0.07375890558416193 ===
+=== elife_68, claude-sonnet-5-5, tech intermediate, source_sent: 562, summary_sent: 10, -0.419573974609375 ===
+=== elife_68, gemma3:4b, tech intermediate, source_sent: 562, summary_sent: 7, -0.451202392578125 ===
+=== plos_318, claude-sonnet-5-5, tech intermediate, source_sent: 268, summary_sent: 15, -0.3036041259765625 ===
+=== plos_318, gemma3:4b, tech intermediate, source_sent: 268, summary_sent: 11, 0.059312300248579544 ===
+=== elife_179, claude-sonnet-5-5, tech intermediate, source_sent: 705, summary_sent: 10, -0.462738037109375 ===
+=== elife_179, gemma3:4b, tech intermediate, source_sent: 705, summary_sent: 8, -0.14743804931640625 ===
+=== plos_440, claude-sonnet-5-5, tech intermediate, source_sent: 303, summary_sent: 13, -0.24729097806490385 ===
+=== plos_440, gemma3:4b, tech intermediate, source_sent: 303, summary_sent: 12, -0.17321014404296875 ===
+=== elife_174, claude-sonnet-5-5, tech intermediate, source_sent: 500, summary_sent: 8, -0.3056449890136719 ===
+=== elife_174, gemma3:4b, tech intermediate, source_sent: 500, summary_sent: 9, -0.0703921847873264 ===
+=== plos_689, claude-sonnet-5-5, tech intermediate, source_sent: 289, summary_sent: 15, -0.20836588541666667 ===
+=== plos_689, gemma3:4b, tech intermediate, source_sent: 289, summary_sent: 11, -0.2459654374556108 ===
+=== elife_165, claude-sonnet-5-5, tech intermediate, source_sent: 656, summary_sent: 9, -0.2668779161241319 ===
+=== elife_165, gemma3:4b, tech intermediate, source_sent: 656, summary_sent: 9, -0.13431803385416666 ===
+=== plos_189, claude-sonnet-5-5, tech intermediate, source_sent: 381, summary_sent: 14, -0.1188812255859375 ===
+=== plos_189, gemma3:4b, tech intermediate, source_sent: 381, summary_sent: 12, -0.17036946614583334 ===
+=== elife_18, claude-sonnet-5-5, tech intermediate, source_sent: 450, summary_sent: 8, -0.035923004150390625 ===
+=== elife_18, gemma3:4b, tech intermediate, source_sent: 450, summary_sent: 9, -0.04826524522569445 ===
+=== plos_778, claude-sonnet-5-5, tech intermediate, source_sent: 308, summary_sent: 12, -0.2576255798339844 ===
+=== plos_778, gemma3:4b, tech intermediate, source_sent: 308, summary_sent: 11, -0.049172834916548294 ===
+=== elife_155, claude-sonnet-5-5, tech intermediate, source_sent: 915, summary_sent: 10, -0.05155029296875 ===
+=== elife_155, gemma3:4b, tech intermediate, source_sent: 915, summary_sent: 8, -0.0876617431640625 ===
+=== plos_198, claude-sonnet-5-5, tech intermediate, source_sent: 242, summary_sent: 13, -0.20978370079627404 ===
+=== plos_198, gemma3:4b, tech intermediate, source_sent: 242, summary_sent: 12, -0.28650665283203125 ===
+=== elife_217, claude-sonnet-5-5, tech intermediate, source_sent: 925, summary_sent: 10, -0.44934539794921874 ===
+=== elife_217, gemma3:4b, tech intermediate, source_sent: 925, summary_sent: 7, -0.34731619698660715 ===
+=== plos_735, claude-sonnet-5-5, tech intermediate, source_sent: 308, summary_sent: 14, -0.08324323381696429 ===
+=== plos_735, gemma3:4b, tech intermediate, source_sent: 308, summary_sent: 12, -0.06357574462890625 ===
+=== elife_43, claude-sonnet-5-5, tech intermediate, source_sent: 761, summary_sent: 10, -0.3705131530761719 ===
+=== elife_43, gemma3:4b, tech intermediate, source_sent: 761, summary_sent: 8, -0.2590370178222656 ===
+=== plos_704, claude-sonnet-5-5, tech intermediate, source_sent: 359, summary_sent: 13, -0.11148540790264423 ===
+=== plos_704, gemma3:4b, tech intermediate, source_sent: 359, summary_sent: 13, -0.3297441922701322 ===
+=== elife_136, claude-sonnet-5-5, tech intermediate, source_sent: 199, summary_sent: 7, -0.20898056030273438 ===
+=== elife_136, gemma3:4b, tech intermediate, source_sent: 199, summary_sent: 8, -0.1318960189819336 ===
+=== plos_1236, claude-sonnet-5-5, tech intermediate, source_sent: 417, summary_sent: 15, -0.31038055419921873 ===
+=== plos_1236, gemma3:4b, tech intermediate, source_sent: 417, summary_sent: 12, -0.14892196655273438 ===
+=== elife_186, claude-sonnet-5-5, tech intermediate, source_sent: 593, summary_sent: 8, -0.3084144592285156 ===
+=== elife_186, gemma3:4b, tech intermediate, source_sent: 593, summary_sent: 8, -0.32409191131591797 ===
+=== plos_541, claude-sonnet-5-5, tech intermediate, source_sent: 348, summary_sent: 15, -0.09495951334635416 ===
+=== plos_541, gemma3:4b, tech intermediate, source_sent: 348, summary_sent: 11, -0.09102838689630682 ===
+=== elife_62, claude-sonnet-5-5, tech intermediate, source_sent: 728, summary_sent: 9, -0.12266370985243055 ===
+=== elife_62, gemma3:4b, tech intermediate, source_sent: 728, summary_sent: 9, -0.0877109103732639 ===
+=== plos_88, claude-sonnet-5-5, tech intermediate, source_sent: 234, summary_sent: 14, -0.2763666425432478 ===
+=== plos_88, gemma3:4b, tech intermediate, source_sent: 234, summary_sent: 11, -0.3093740289861506 ===
+=== elife_214, claude-sonnet-5-5, tech intermediate, source_sent: 201, summary_sent: 8, -0.2476491928100586 ===
+=== elife_214, gemma3:4b, tech intermediate, source_sent: 201, summary_sent: 10, -0.118756103515625 ===
+=== plos_940, claude-sonnet-5-5, tech intermediate, source_sent: 107, summary_sent: 17, -0.08014117970186121 ===
+=== plos_940, gemma3:4b, tech intermediate, source_sent: 107, summary_sent: 11, -0.22952027754350143 ===
+=== elife_118, claude-sonnet-5-5, tech intermediate, source_sent: 1015, summary_sent: 10, -0.1074462890625 ===
+=== elife_118, gemma3:4b, tech intermediate, source_sent: 1015, summary_sent: 8, -0.22657203674316406 ===
+=== plos_1098, claude-sonnet-5-5, tech intermediate, source_sent: 585, summary_sent: 17, -0.2684353099149816 ===
+=== plos_1098, gemma3:4b, tech intermediate, source_sent: 585, summary_sent: 13, -0.1505561241736779 ===
+=== elife_236, claude-sonnet-5-5, tech intermediate, source_sent: 994, summary_sent: 10, -0.43458251953125 ===
+=== elife_236, gemma3:4b, tech intermediate, source_sent: 994, summary_sent: 7, -0.5294102260044643 ===
+=== plos_255, claude-sonnet-5-5, tech intermediate, source_sent: 271, summary_sent: 16, -0.11077451705932617 ===
+=== plos_255, gemma3:4b, tech intermediate, source_sent: 271, summary_sent: 13, -0.17662987342247596 ===
+=== elife_69, claude-sonnet-5-5, tech intermediate, source_sent: 727, summary_sent: 10, -0.320452880859375 ===
+=== elife_69, gemma3:4b, tech intermediate, source_sent: 727, summary_sent: 8, -0.41689300537109375 ===
+=== plos_775, claude-sonnet-5-5, tech intermediate, source_sent: 198, summary_sent: 16, -0.049523353576660156 ===
+=== plos_775, gemma3:4b, tech intermediate, source_sent: 198, summary_sent: 13, -0.20264141376201922 ===
+=== elife_163, claude-sonnet-5-5, tech intermediate, source_sent: 744, summary_sent: 8, -0.4770517349243164 ===
+=== elife_163, gemma3:4b, tech intermediate, source_sent: 744, summary_sent: 10, -0.10718994140625 ===
+=== plos_161, claude-sonnet-5-5, tech intermediate, source_sent: 188, summary_sent: 13, -0.24257835975060096 ===
+=== plos_161, gemma3:4b, tech intermediate, source_sent: 188, summary_sent: 13, -0.13581143892728365 ===
+=== elife_176, claude-sonnet-5-5, tech intermediate, source_sent: 388, summary_sent: 9, -0.2475797865125868 ===
+=== elife_176, gemma3:4b, tech intermediate, source_sent: 388, summary_sent: 9, -0.11249457465277778 ===
+=== plos_1130, claude-sonnet-5-5, tech intermediate, source_sent: 413, summary_sent: 16, -0.1471242904663086 ===
+=== plos_1130, gemma3:4b, tech intermediate, source_sent: 413, summary_sent: 13, -0.09656700721153846 ===
+=== elife_142, claude-sonnet-5-5, tech intermediate, source_sent: 358, summary_sent: 8, -0.2413339614868164 ===
+=== elife_142, gemma3:4b, tech intermediate, source_sent: 358, summary_sent: 9, -0.26837242974175346 ===
+=== plos_600, claude-sonnet-5-5, tech intermediate, source_sent: 123, summary_sent: 12, -0.383792241414388 ===
+=== plos_600, gemma3:4b, tech intermediate, source_sent: 123, summary_sent: 12, -0.051197052001953125 ===
+=== elife_56, claude-sonnet-5-5, tech intermediate, source_sent: 839, summary_sent: 11, -0.5094854181463068 ===
+=== elife_56, gemma3:4b, tech intermediate, source_sent: 839, summary_sent: 9, -0.2179802788628472 ===

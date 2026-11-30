@@ -1,0 +1,900 @@
+{"id": "elife_212", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.3081637295809659, "summary_sentence_count": 22, "article_sentence_count": 445, "time": 46.974953174591064}
+{"id": "elife_212", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.4612420399983724, "summary_sentence_count": 24, "article_sentence_count": 445, "time": 108.63534355163574}
+{"id": "plos_1309", "model": "human", "condition": "reference", "summac": -0.004825168185763889, "summary_sentence_count": 9, "article_sentence_count": 239, "time": 21.714736223220825}
+{"id": "plos_1309", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.03944813121448864, "summary_sentence_count": 11, "article_sentence_count": 239, "time": 18.998084545135498}
+{"id": "plos_1309", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.11656119606711647, "summary_sentence_count": 11, "article_sentence_count": 239, "time": 18.80634355545044}
+{"id": "plos_1309", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.5139973958333334, "summary_sentence_count": 12, "article_sentence_count": 239, "time": 19.881641387939453}
+{"id": "plos_1309", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.03948974609375, "summary_sentence_count": 9, "article_sentence_count": 239, "time": 16.532978534698486}
+{"id": "plos_1309", "model": "gemma3:4b", "condition": "full article", "summac": -0.23909918467203775, "summary_sentence_count": 12, "article_sentence_count": 239, "time": 19.208598375320435}
+{"id": "plos_1309", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.10345736416903409, "summary_sentence_count": 11, "article_sentence_count": 239, "time": 18.553818464279175}
+{"id": "elife_212", "model": "human", "condition": "reference", "summac": 0.035101457075639206, "summary_sentence_count": 22, "article_sentence_count": 445, "time": 55.5628547668457}
+{"id": "elife_212", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.26816673278808595, "summary_sentence_count": 20, "article_sentence_count": 445, "time": 54.65934705734253}
+{"id": "elife_212", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.34171066284179685, "summary_sentence_count": 20, "article_sentence_count": 445, "time": 49.545586585998535}
+{"id": "elife_212", "model": "gemma3:4b", "condition": "full article", "summac": -0.27889542352585567, "summary_sentence_count": 21, "article_sentence_count": 445, "time": 51.90152955055237}
+{"id": "elife_212", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4126045590355283, "summary_sentence_count": 21, "article_sentence_count": 445, "time": 51.31838631629944}
+{"id": "plos_228", "model": "human", "condition": "reference", "summac": 0.020810213955965908, "summary_sentence_count": 11, "article_sentence_count": 529, "time": 30.9666006565094}
+{"id": "plos_228", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.12415858677455358, "summary_sentence_count": 14, "article_sentence_count": 529, "time": 34.56572675704956}
+{"id": "plos_228", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.19647725423177084, "summary_sentence_count": 12, "article_sentence_count": 529, "time": 31.18978452682495}
+{"id": "plos_228", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.33367333045372594, "summary_sentence_count": 13, "article_sentence_count": 529, "time": 34.09643626213074}
+{"id": "plos_228", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.13802545720880682, "summary_sentence_count": 11, "article_sentence_count": 529, "time": 32.323034048080444}
+{"id": "plos_228", "model": "gemma3:4b", "condition": "full article", "summac": -0.2560081481933594, "summary_sentence_count": 12, "article_sentence_count": 529, "time": 39.95318961143494}
+{"id": "plos_228", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2329584757486979, "summary_sentence_count": 12, "article_sentence_count": 529, "time": 43.59907650947571}
+{"id": "elife_160", "model": "human", "condition": "reference", "summac": 0.008748735700334822, "summary_sentence_count": 21, "article_sentence_count": 624, "time": 90.67628288269043}
+{"id": "elife_160", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.14881678989955358, "summary_sentence_count": 21, "article_sentence_count": 624, "time": 83.30541276931763}
+{"id": "elife_160", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.24211452318274457, "summary_sentence_count": 23, "article_sentence_count": 624, "time": 89.8279333114624}
+{"id": "elife_160", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.18182970129925272, "summary_sentence_count": 23, "article_sentence_count": 624, "time": 94.49941802024841}
+{"id": "elife_160", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.22404607137044272, "summary_sentence_count": 18, "article_sentence_count": 624, "time": 88.20059609413147}
+{"id": "elife_160", "model": "gemma3:4b", "condition": "full article", "summac": -0.23772830054873512, "summary_sentence_count": 21, "article_sentence_count": 624, "time": 83.99987173080444}
+{"id": "elife_160", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.27215576171875, "summary_sentence_count": 21, "article_sentence_count": 624, "time": 81.31484889984131}
+{"id": "plos_51", "model": "human", "condition": "reference", "summac": -0.119903564453125, "summary_sentence_count": 10, "article_sentence_count": 308, "time": 38.60505127906799}
+{"id": "plos_51", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.37063852945963544, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 31.82528829574585}
+{"id": "plos_51", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2788203312800481, "summary_sentence_count": 13, "article_sentence_count": 308, "time": 37.167983531951904}
+{"id": "plos_51", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.28352991739908856, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 36.11699318885803}
+{"id": "plos_51", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.26290740966796877, "summary_sentence_count": 10, "article_sentence_count": 308, "time": 29.958003520965576}
+{"id": "plos_51", "model": "gemma3:4b", "condition": "full article", "summac": -0.34931691487630206, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 32.72476363182068}
+{"id": "plos_51", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.31496556599934894, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 31.84299397468567}
+{"id": "elife_158", "model": "human", "condition": "reference", "summac": 0.012041428509880514, "summary_sentence_count": 17, "article_sentence_count": 328, "time": 44.89262247085571}
+{"id": "elife_158", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.25728643508184523, "summary_sentence_count": 21, "article_sentence_count": 328, "time": 47.76977181434631}
+{"id": "elife_158", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.10784391923384233, "summary_sentence_count": 22, "article_sentence_count": 328, "time": 54.27516150474548}
+{"id": "elife_158", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2940710158575149, "summary_sentence_count": 21, "article_sentence_count": 328, "time": 47.95626783370972}
+{"id": "elife_158", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.12138584681919642, "summary_sentence_count": 21, "article_sentence_count": 328, "time": 44.07126760482788}
+{"id": "elife_158", "model": "gemma3:4b", "condition": "full article", "summac": -0.3083961486816406, "summary_sentence_count": 20, "article_sentence_count": 328, "time": 49.74482536315918}
+{"id": "elife_158", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3066570057588465, "summary_sentence_count": 17, "article_sentence_count": 328, "time": 49.43558692932129}
+{"id": "plos_563", "model": "human", "condition": "reference", "summac": -0.0766460712139423, "summary_sentence_count": 13, "article_sentence_count": 252, "time": 26.69395112991333}
+{"id": "plos_563", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.15954971313476562, "summary_sentence_count": 12, "article_sentence_count": 252, "time": 24.298659324645996}
+{"id": "plos_563", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2813332875569661, "summary_sentence_count": 12, "article_sentence_count": 252, "time": 24.823395252227783}
+{"id": "plos_563", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3442433675130208, "summary_sentence_count": 12, "article_sentence_count": 252, "time": 24.917104482650757}
+{"id": "plos_563", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.11506236683238637, "summary_sentence_count": 11, "article_sentence_count": 252, "time": 24.970400094985962}
+{"id": "plos_563", "model": "gemma3:4b", "condition": "full article", "summac": -0.38465395840731537, "summary_sentence_count": 11, "article_sentence_count": 252, "time": 23.174358367919922}
+{"id": "plos_563", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.16272989908854166, "summary_sentence_count": 12, "article_sentence_count": 252, "time": 25.292541980743408}
+{"id": "elife_226", "model": "human", "condition": "reference", "summac": -0.24621141873873198, "summary_sentence_count": 13, "article_sentence_count": 387, "time": 45.20949721336365}
+{"id": "elife_226", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.36487350463867185, "summary_sentence_count": 21, "article_sentence_count": 387, "time": 62.65934109687805}
+{"id": "elife_226", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2619212223933293, "summary_sentence_count": 26, "article_sentence_count": 387, "time": 70.37662720680237}
+{"id": "elife_226", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.41280831231011283, "summary_sentence_count": 18, "article_sentence_count": 387, "time": 55.66109228134155}
+{"id": "elife_226", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.09357537163628472, "summary_sentence_count": 19, "article_sentence_count": 387, "time": 56.47044849395752}
+{"id": "elife_226", "model": "gemma3:4b", "condition": "full article", "summac": -0.20113814504523025, "summary_sentence_count": 19, "article_sentence_count": 387, "time": 59.31982374191284}
+{"id": "elife_226", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.21393540326286764, "summary_sentence_count": 18, "article_sentence_count": 387, "time": 54.994126319885254}
+{"id": "plos_501", "model": "human", "condition": "reference", "summac": 0.04950783469460227, "summary_sentence_count": 11, "article_sentence_count": 422, "time": 39.917611837387085}
+{"id": "plos_501", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.043358696831597224, "summary_sentence_count": 9, "article_sentence_count": 422, "time": 31.667390823364258}
+{"id": "plos_501", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.28745616566051135, "summary_sentence_count": 11, "article_sentence_count": 422, "time": 34.0308096408844}
+{"id": "plos_501", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2145357998934659, "summary_sentence_count": 11, "article_sentence_count": 422, "time": 36.590333223342896}
+{"id": "plos_501", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.16760808771306818, "summary_sentence_count": 11, "article_sentence_count": 422, "time": 35.48040151596069}
+{"id": "plos_501", "model": "gemma3:4b", "condition": "full article", "summac": -0.1416473388671875, "summary_sentence_count": 13, "article_sentence_count": 422, "time": 37.50696396827698}
+{"id": "plos_501", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2866488370028409, "summary_sentence_count": 11, "article_sentence_count": 422, "time": 34.82841086387634}
+{"id": "elife_220", "model": "human", "condition": "reference", "summac": -0.011769463034237133, "summary_sentence_count": 17, "article_sentence_count": 874, "time": 96.05302095413208}
+{"id": "elife_220", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.24104550010279605, "summary_sentence_count": 19, "article_sentence_count": 874, "time": 137.35745215415955}
+{"id": "elife_220", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.23638763427734374, "summary_sentence_count": 25, "article_sentence_count": 874, "time": 128.66438174247742}
+{"id": "elife_220", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.24949513310971466, "summary_sentence_count": 23, "article_sentence_count": 874, "time": 138.11711621284485}
+{"id": "elife_220", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3286867141723633, "summary_sentence_count": 16, "article_sentence_count": 874, "time": 97.13192105293274}
+{"id": "elife_220", "model": "gemma3:4b", "condition": "full article", "summac": -0.27966889880952384, "summary_sentence_count": 21, "article_sentence_count": 874, "time": 115.75177240371704}
+{"id": "elife_220", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2930151995490579, "summary_sentence_count": 17, "article_sentence_count": 874, "time": 118.96663689613342}
+{"id": "plos_457", "model": "human", "condition": "reference", "summac": -0.060760498046875, "summary_sentence_count": 5, "article_sentence_count": 319, "time": 158.04039573669434}
+{"id": "plos_457", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.12460604580965909, "summary_sentence_count": 11, "article_sentence_count": 319, "time": 31.961689472198486}
+{"id": "plos_457", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.07602398212139423, "summary_sentence_count": 13, "article_sentence_count": 319, "time": 39.427361726760864}
+{"id": "plos_457", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.29978179931640625, "summary_sentence_count": 12, "article_sentence_count": 319, "time": 34.22548174858093}
+{"id": "plos_457", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.09511037973257211, "summary_sentence_count": 13, "article_sentence_count": 319, "time": 38.691099643707275}
+{"id": "plos_457", "model": "gemma3:4b", "condition": "full article", "summac": -0.15340247521033654, "summary_sentence_count": 13, "article_sentence_count": 319, "time": 38.67757225036621}
+{"id": "plos_457", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.26779313520951703, "summary_sentence_count": 11, "article_sentence_count": 319, "time": 35.60472130775452}
+{"id": "elife_92", "model": "human", "condition": "reference", "summac": -0.0611145713112571, "summary_sentence_count": 22, "article_sentence_count": 558, "time": 85.13828825950623}
+{"id": "elife_92", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.242119140625, "summary_sentence_count": 25, "article_sentence_count": 558, "time": 96.30771493911743}
+{"id": "elife_92", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.41790355335582385, "summary_sentence_count": 22, "article_sentence_count": 558, "time": 112.79505062103271}
+{"id": "elife_92", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3981951758975074, "summary_sentence_count": 21, "article_sentence_count": 558, "time": 89.08132457733154}
+{"id": "elife_92", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.37332018683938417, "summary_sentence_count": 17, "article_sentence_count": 558, "time": 82.4685537815094}
+{"id": "elife_92", "model": "gemma3:4b", "condition": "full article", "summac": -0.24470689561631945, "summary_sentence_count": 27, "article_sentence_count": 558, "time": 100.29524087905884}
+{"id": "elife_92", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.32157536556846217, "summary_sentence_count": 19, "article_sentence_count": 558, "time": 91.21184754371643}
+{"id": "plos_285", "model": "human", "condition": "reference", "summac": 0.5829010009765625, "summary_sentence_count": 6, "article_sentence_count": 177, "time": 14.339823484420776}
+{"id": "plos_285", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.009051005045572916, "summary_sentence_count": 12, "article_sentence_count": 177, "time": 18.680316925048828}
+{"id": "plos_285", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.27914905548095703, "summary_sentence_count": 12, "article_sentence_count": 177, "time": 18.712157011032104}
+{"id": "plos_285", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.37197113037109375, "summary_sentence_count": 12, "article_sentence_count": 177, "time": 21.72618842124939}
+{"id": "plos_285", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.19220909705528846, "summary_sentence_count": 13, "article_sentence_count": 177, "time": 22.619110584259033}
+{"id": "plos_285", "model": "gemma3:4b", "condition": "full article", "summac": -0.14515813191731772, "summary_sentence_count": 12, "article_sentence_count": 177, "time": 18.479904890060425}
+{"id": "plos_285", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.1655703457919034, "summary_sentence_count": 11, "article_sentence_count": 177, "time": 20.591610431671143}
+{"id": "elife_147", "model": "human", "condition": "reference", "summac": -0.14427947998046875, "summary_sentence_count": 14, "article_sentence_count": 806, "time": 80.43794870376587}
+{"id": "elife_147", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.11363754272460938, "summary_sentence_count": 20, "article_sentence_count": 806, "time": 101.94267153739929}
+{"id": "elife_147", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3277768221768466, "summary_sentence_count": 22, "article_sentence_count": 806, "time": 131.35106658935547}
+{"id": "elife_147", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.26230274547230115, "summary_sentence_count": 22, "article_sentence_count": 806, "time": 104.86948537826538}
+{"id": "elife_147", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.34054311116536456, "summary_sentence_count": 18, "article_sentence_count": 806, "time": 98.41197371482849}
+{"id": "elife_147", "model": "gemma3:4b", "condition": "full article", "summac": -0.26923389434814454, "summary_sentence_count": 20, "article_sentence_count": 806, "time": 99.47744703292847}
+{"id": "elife_147", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.490570068359375, "summary_sentence_count": 20, "article_sentence_count": 806, "time": 104.40420913696289}
+{"id": "plos_209", "model": "human", "condition": "reference", "summac": 0.012750244140625, "summary_sentence_count": 5, "article_sentence_count": 267, "time": 17.5978786945343}
+{"id": "plos_209", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.04034423828125, "summary_sentence_count": 12, "article_sentence_count": 267, "time": 31.21688675880432}
+{"id": "plos_209", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2491431603064904, "summary_sentence_count": 13, "article_sentence_count": 267, "time": 33.38386058807373}
+{"id": "plos_209", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.036031549627130684, "summary_sentence_count": 11, "article_sentence_count": 267, "time": 28.727590799331665}
+{"id": "plos_209", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1545743075284091, "summary_sentence_count": 11, "article_sentence_count": 267, "time": 29.19994282722473}
+{"id": "plos_209", "model": "gemma3:4b", "condition": "full article", "summac": -0.2487055460611979, "summary_sentence_count": 12, "article_sentence_count": 267, "time": 27.761091470718384}
+{"id": "plos_209", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.1878204345703125, "summary_sentence_count": 12, "article_sentence_count": 267, "time": 28.532966375350952}
+{"id": "elife_49", "model": "human", "condition": "reference", "summac": -0.06554592356962316, "summary_sentence_count": 17, "article_sentence_count": 388, "time": 47.700616121292114}
+{"id": "elife_49", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.20581850798233695, "summary_sentence_count": 23, "article_sentence_count": 388, "time": 62.323126792907715}
+{"id": "elife_49", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.19536590576171875, "summary_sentence_count": 21, "article_sentence_count": 388, "time": 55.20490288734436}
+{"id": "elife_49", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4305170232599432, "summary_sentence_count": 22, "article_sentence_count": 388, "time": 63.12374424934387}
+{"id": "elife_49", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.19824981689453125, "summary_sentence_count": 22, "article_sentence_count": 388, "time": 60.90952157974243}
+{"id": "elife_49", "model": "gemma3:4b", "condition": "full article", "summac": -0.055303400213068184, "summary_sentence_count": 22, "article_sentence_count": 388, "time": 62.63365626335144}
+{"id": "elife_49", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.21859509011973505, "summary_sentence_count": 23, "article_sentence_count": 388, "time": 64.78111505508423}
+{"id": "plos_1116", "model": "human", "condition": "reference", "summac": 0.2102813720703125, "summary_sentence_count": 8, "article_sentence_count": 210, "time": 19.00807285308838}
+{"id": "plos_1116", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.0719268798828125, "summary_sentence_count": 10, "article_sentence_count": 210, "time": 18.183369159698486}
+{"id": "plos_1116", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.0695738358931108, "summary_sentence_count": 11, "article_sentence_count": 210, "time": 18.363157033920288}
+{"id": "plos_1116", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.17570277622767858, "summary_sentence_count": 14, "article_sentence_count": 210, "time": 24.3744797706604}
+{"id": "plos_1116", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.12080868807705966, "summary_sentence_count": 11, "article_sentence_count": 210, "time": 19.116376876831055}
+{"id": "plos_1116", "model": "gemma3:4b", "condition": "full article", "summac": 0.12500554865056818, "summary_sentence_count": 11, "article_sentence_count": 210, "time": 19.508981227874756}
+{"id": "plos_1116", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.029301961263020832, "summary_sentence_count": 12, "article_sentence_count": 210, "time": 20.189003705978394}
+{"id": "elife_180", "model": "human", "condition": "reference", "summac": -0.03418665346891984, "summary_sentence_count": 23, "article_sentence_count": 660, "time": 125.62925934791565}
+{"id": "elife_180", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.23874704461348684, "summary_sentence_count": 19, "article_sentence_count": 660, "time": 107.88065695762634}
+{"id": "elife_180", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.426894778297061, "summary_sentence_count": 21, "article_sentence_count": 660, "time": 107.33925366401672}
+{"id": "elife_180", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2058454814710115, "summary_sentence_count": 19, "article_sentence_count": 660, "time": 114.60203719139099}
+{"id": "elife_180", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.24529788368626645, "summary_sentence_count": 19, "article_sentence_count": 660, "time": 97.11327743530273}
+{"id": "elife_180", "model": "gemma3:4b", "condition": "full article", "summac": -0.27280515782973347, "summary_sentence_count": 17, "article_sentence_count": 660, "time": 95.57387137413025}
+{"id": "elife_180", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.31113780628551135, "summary_sentence_count": 22, "article_sentence_count": 660, "time": 114.1807770729065}
+{"id": "plos_178", "model": "human", "condition": "reference", "summac": 0.2748805454799107, "summary_sentence_count": 7, "article_sentence_count": 143, "time": 7.8505213260650635}
+{"id": "plos_178", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.048725128173828125, "summary_sentence_count": 12, "article_sentence_count": 143, "time": 9.191035747528076}
+{"id": "plos_178", "model": "claude-sonnet-5-5", "condition": "full article", "summac": 0.14562352498372397, "summary_sentence_count": 12, "article_sentence_count": 143, "time": 9.793243885040283}
+{"id": "plos_178", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": 0.12358562762920673, "summary_sentence_count": 13, "article_sentence_count": 143, "time": 11.001426458358765}
+{"id": "plos_178", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.11876502403846154, "summary_sentence_count": 13, "article_sentence_count": 143, "time": 9.146329879760742}
+{"id": "plos_178", "model": "gemma3:4b", "condition": "full article", "summac": -0.18884595235188803, "summary_sentence_count": 12, "article_sentence_count": 143, "time": 8.736624956130981}
+{"id": "plos_178", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.12475649515787761, "summary_sentence_count": 12, "article_sentence_count": 143, "time": 9.46731162071228}
+{"id": "elife_17", "model": "human", "condition": "reference", "summac": -0.2311426798502604, "summary_sentence_count": 21, "article_sentence_count": 862, "time": 150.91503167152405}
+{"id": "elife_17", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.17450096493675596, "summary_sentence_count": 21, "article_sentence_count": 862, "time": 137.90352296829224}
+{"id": "elife_17", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.18960330360814145, "summary_sentence_count": 19, "article_sentence_count": 862, "time": 128.17838597297668}
+{"id": "elife_17", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3095667912409856, "summary_sentence_count": 26, "article_sentence_count": 862, "time": 153.51667594909668}
+{"id": "elife_17", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.00299072265625, "summary_sentence_count": 23, "article_sentence_count": 862, "time": 163.38388872146606}
+{"id": "elife_17", "model": "gemma3:4b", "condition": "full article", "summac": -0.30843006480823865, "summary_sentence_count": 22, "article_sentence_count": 862, "time": 137.37511110305786}
+{"id": "elife_17", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.214898681640625, "summary_sentence_count": 20, "article_sentence_count": 862, "time": 134.34142780303955}
+{"id": "plos_1209", "model": "human", "condition": "reference", "summac": -0.11358206612723214, "summary_sentence_count": 7, "article_sentence_count": 369, "time": 26.54069232940674}
+{"id": "plos_1209", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.07996715198863637, "summary_sentence_count": 11, "article_sentence_count": 369, "time": 35.227126598358154}
+{"id": "plos_1209", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.161834716796875, "summary_sentence_count": 10, "article_sentence_count": 369, "time": 32.80870485305786}
+{"id": "plos_1209", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.36430613199869794, "summary_sentence_count": 12, "article_sentence_count": 369, "time": 38.25297975540161}
+{"id": "plos_1209", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.036970658735795456, "summary_sentence_count": 11, "article_sentence_count": 369, "time": 36.292460203170776}
+{"id": "plos_1209", "model": "gemma3:4b", "condition": "full article", "summac": -0.17982365534855768, "summary_sentence_count": 13, "article_sentence_count": 369, "time": 39.00459551811218}
+{"id": "plos_1209", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2210479736328125, "summary_sentence_count": 10, "article_sentence_count": 369, "time": 33.57779145240784}
+{"id": "elife_11", "model": "human", "condition": "reference", "summac": -0.1225327385796441, "summary_sentence_count": 18, "article_sentence_count": 317, "time": 47.439974784851074}
+{"id": "elife_11", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.23412024456521738, "summary_sentence_count": 23, "article_sentence_count": 317, "time": 61.301324129104614}
+{"id": "elife_11", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.32668177286783856, "summary_sentence_count": 24, "article_sentence_count": 317, "time": 73.64086198806763}
+{"id": "elife_11", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2768109639485677, "summary_sentence_count": 24, "article_sentence_count": 317, "time": 59.827192306518555}
+{"id": "elife_11", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1993560791015625, "summary_sentence_count": 18, "article_sentence_count": 317, "time": 54.022815227508545}
+{"id": "elife_11", "model": "gemma3:4b", "condition": "full article", "summac": -0.27580823396381576, "summary_sentence_count": 19, "article_sentence_count": 317, "time": 52.20591425895691}
+{"id": "elife_11", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4451141357421875, "summary_sentence_count": 18, "article_sentence_count": 317, "time": 52.74017930030823}
+{"id": "plos_864", "model": "human", "condition": "reference", "summac": 0.06289345877511161, "summary_sentence_count": 7, "article_sentence_count": 287, "time": 26.34222650527954}
+{"id": "plos_864", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.027143998579545456, "summary_sentence_count": 11, "article_sentence_count": 287, "time": 34.33256411552429}
+{"id": "plos_864", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.16766240046574518, "summary_sentence_count": 13, "article_sentence_count": 287, "time": 37.234320402145386}
+{"id": "plos_864", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.234521484375, "summary_sentence_count": 15, "article_sentence_count": 287, "time": 40.5655415058136}
+{"id": "plos_864", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.1102294921875, "summary_sentence_count": 12, "article_sentence_count": 287, "time": 37.649285078048706}
+{"id": "plos_864", "model": "gemma3:4b", "condition": "full article", "summac": -0.08432652400090145, "summary_sentence_count": 13, "article_sentence_count": 287, "time": 38.27834606170654}
+{"id": "plos_864", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.31764678955078124, "summary_sentence_count": 10, "article_sentence_count": 287, "time": 33.369168281555176}
+{"id": "elife_169", "model": "human", "condition": "reference", "summac": -0.11595964431762695, "summary_sentence_count": 16, "article_sentence_count": 993, "time": 109.55316495895386}
+{"id": "elife_169", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.07230585271661932, "summary_sentence_count": 22, "article_sentence_count": 993, "time": 150.7037980556488}
+{"id": "elife_169", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.21915690104166666, "summary_sentence_count": 24, "article_sentence_count": 993, "time": 151.74680590629578}
+{"id": "elife_169", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.35637701125372023, "summary_sentence_count": 21, "article_sentence_count": 993, "time": 148.6488425731659}
+{"id": "elife_169", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3241320158305921, "summary_sentence_count": 19, "article_sentence_count": 993, "time": 126.00607514381409}
+{"id": "elife_169", "model": "gemma3:4b", "condition": "full article", "summac": -0.268391257838199, "summary_sentence_count": 19, "article_sentence_count": 993, "time": 123.4881272315979}
+{"id": "elife_169", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3744360882302989, "summary_sentence_count": 23, "article_sentence_count": 993, "time": 168.42487859725952}
+{"id": "plos_65", "model": "human", "condition": "reference", "summac": 0.13793390447443182, "summary_sentence_count": 12, "article_sentence_count": 284, "time": 179.9611110687256}
+{"id": "plos_65", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.28767256303267047, "summary_sentence_count": 11, "article_sentence_count": 284, "time": 168.94511103630066}
+{"id": "plos_65", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.19487571716308594, "summary_sentence_count": 12, "article_sentence_count": 284, "time": 171.76041626930237}
+{"id": "plos_65", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.40854991566051135, "summary_sentence_count": 11, "article_sentence_count": 284, "time": 174.0068941116333}
+{"id": "plos_65", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.243511962890625, "summary_sentence_count": 10, "article_sentence_count": 284, "time": 168.80372619628906}
+{"id": "plos_65", "model": "gemma3:4b", "condition": "full article", "summac": -0.4441250887784091, "summary_sentence_count": 11, "article_sentence_count": 284, "time": 170.44749569892883}
+{"id": "plos_65", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.36022186279296875, "summary_sentence_count": 10, "article_sentence_count": 284, "time": 166.2558844089508}
+{"id": "elife_58", "model": "human", "condition": "reference", "summac": -0.06863930646110983, "summary_sentence_count": 17, "article_sentence_count": 318, "time": 52.446982860565186}
+{"id": "elife_58", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.04411249575407609, "summary_sentence_count": 23, "article_sentence_count": 318, "time": 67.9956636428833}
+{"id": "elife_58", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3340006289274796, "summary_sentence_count": 23, "article_sentence_count": 318, "time": 65.7868070602417}
+{"id": "elife_58", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2813240051269531, "summary_sentence_count": 20, "article_sentence_count": 318, "time": 61.16066884994507}
+{"id": "elife_58", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.11719468060661764, "summary_sentence_count": 17, "article_sentence_count": 318, "time": 55.94289231300354}
+{"id": "elife_58", "model": "gemma3:4b", "condition": "full article", "summac": -0.11774345066236414, "summary_sentence_count": 23, "article_sentence_count": 318, "time": 69.39564085006714}
+{"id": "elife_58", "model": "gemma3:4b", "condition": "from generated summary", "summac": 0.09064483642578125, "summary_sentence_count": 14, "article_sentence_count": 318, "time": 55.30139493942261}
+{"id": "plos_61", "model": "human", "condition": "reference", "summac": -0.034756251743861606, "summary_sentence_count": 7, "article_sentence_count": 229, "time": 22.756848335266113}
+{"id": "plos_61", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.04298231336805555, "summary_sentence_count": 9, "article_sentence_count": 229, "time": 29.825016260147095}
+{"id": "plos_61", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.23633922230113635, "summary_sentence_count": 11, "article_sentence_count": 229, "time": 30.22348928451538}
+{"id": "plos_61", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3998648325602214, "summary_sentence_count": 12, "article_sentence_count": 229, "time": 31.518083333969116}
+{"id": "plos_61", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.01810302734375, "summary_sentence_count": 10, "article_sentence_count": 229, "time": 30.781473398208618}
+{"id": "plos_61", "model": "gemma3:4b", "condition": "full article", "summac": 0.026732011274857956, "summary_sentence_count": 11, "article_sentence_count": 229, "time": 31.571434020996094}
+{"id": "plos_61", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.1591461181640625, "summary_sentence_count": 10, "article_sentence_count": 229, "time": 30.50448703765869}
+{"id": "elife_197", "model": "human", "condition": "reference", "summac": -0.19660307231702304, "summary_sentence_count": 19, "article_sentence_count": 950, "time": 571.9700853824615}
+{"id": "elife_197", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.24525119947350543, "summary_sentence_count": 23, "article_sentence_count": 950, "time": 459.7602324485779}
+{"id": "elife_197", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.31520298549107145, "summary_sentence_count": 21, "article_sentence_count": 950, "time": 427.23662638664246}
+{"id": "elife_197", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3259934319390191, "summary_sentence_count": 18, "article_sentence_count": 950, "time": 539.0142915248871}
+{"id": "elife_197", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.08781101392663043, "summary_sentence_count": 23, "article_sentence_count": 950, "time": 464.96804690361023}
+{"id": "elife_197", "model": "gemma3:4b", "condition": "full article", "summac": -0.1323977383700284, "summary_sentence_count": 22, "article_sentence_count": 950, "time": 452.9220962524414}
+{"id": "elife_197", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.15570550215871712, "summary_sentence_count": 19, "article_sentence_count": 950, "time": 588.6930432319641}
+{"id": "plos_191", "model": "human", "condition": "reference", "summac": -0.0008295232599431819, "summary_sentence_count": 11, "article_sentence_count": 268, "time": 33.40173816680908}
+{"id": "plos_191", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2528889973958333, "summary_sentence_count": 12, "article_sentence_count": 268, "time": 26.12122678756714}
+{"id": "plos_191", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.1885493596394857, "summary_sentence_count": 12, "article_sentence_count": 268, "time": 31.387213706970215}
+{"id": "plos_191", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.23879165649414064, "summary_sentence_count": 10, "article_sentence_count": 268, "time": 24.033123254776}
+{"id": "plos_191", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3003285725911458, "summary_sentence_count": 12, "article_sentence_count": 268, "time": 28.87639307975769}
+{"id": "plos_191", "model": "gemma3:4b", "condition": "full article", "summac": -0.5444138844807943, "summary_sentence_count": 12, "article_sentence_count": 268, "time": 26.91922092437744}
+{"id": "plos_191", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4124823676215278, "summary_sentence_count": 9, "article_sentence_count": 268, "time": 23.52495837211609}
+{"id": "elife_74", "model": "human", "condition": "reference", "summac": -0.0212554931640625, "summary_sentence_count": 18, "article_sentence_count": 455, "time": 59.77029609680176}
+{"id": "elife_74", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.22833412571957237, "summary_sentence_count": 19, "article_sentence_count": 455, "time": 73.84184980392456}
+{"id": "elife_74", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3275032043457031, "summary_sentence_count": 24, "article_sentence_count": 455, "time": 81.41467475891113}
+{"id": "elife_74", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.31763458251953125, "summary_sentence_count": 22, "article_sentence_count": 455, "time": 80.19354319572449}
+{"id": "elife_74", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.06715312756990131, "summary_sentence_count": 19, "article_sentence_count": 455, "time": 64.70532608032227}
+{"id": "elife_74", "model": "gemma3:4b", "condition": "full article", "summac": -0.21699038418856534, "summary_sentence_count": 22, "article_sentence_count": 455, "time": 74.53200721740723}
+{"id": "elife_74", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.16569446382068453, "summary_sentence_count": 21, "article_sentence_count": 455, "time": 72.20378494262695}
+{"id": "plos_447", "model": "human", "condition": "reference", "summac": -0.0015149797712053572, "summary_sentence_count": 7, "article_sentence_count": 401, "time": 154.6736888885498}
+{"id": "plos_447", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.20529879056490385, "summary_sentence_count": 13, "article_sentence_count": 401, "time": 45.920567989349365}
+{"id": "plos_447", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3545928955078125, "summary_sentence_count": 10, "article_sentence_count": 401, "time": 41.843669414520264}
+{"id": "plos_447", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.5036686488560268, "summary_sentence_count": 14, "article_sentence_count": 401, "time": 50.38258767127991}
+{"id": "plos_447", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.2898982121394231, "summary_sentence_count": 13, "article_sentence_count": 401, "time": 51.345168590545654}
+{"id": "plos_447", "model": "gemma3:4b", "condition": "full article", "summac": -0.3482850392659505, "summary_sentence_count": 12, "article_sentence_count": 401, "time": 46.13498115539551}
+{"id": "plos_447", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.12724186823918268, "summary_sentence_count": 13, "article_sentence_count": 401, "time": 51.5628399848938}
+{"id": "elife_20", "model": "human", "condition": "reference", "summac": -0.032951100667317705, "summary_sentence_count": 15, "article_sentence_count": 1187, "time": 106.42184257507324}
+{"id": "elife_20", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.09054420107886904, "summary_sentence_count": 21, "article_sentence_count": 1187, "time": 132.15303659439087}
+{"id": "elife_20", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3261202031915838, "summary_sentence_count": 22, "article_sentence_count": 1187, "time": 144.0480887889862}
+{"id": "elife_20", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.22119938243519177, "summary_sentence_count": 22, "article_sentence_count": 1187, "time": 155.87448048591614}
+{"id": "elife_20", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1697941830283717, "summary_sentence_count": 19, "article_sentence_count": 1187, "time": 130.77950167655945}
+{"id": "elife_20", "model": "gemma3:4b", "condition": "full article", "summac": -0.24774398803710937, "summary_sentence_count": 20, "article_sentence_count": 1187, "time": 140.61118364334106}
+{"id": "elife_20", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.33926925659179685, "summary_sentence_count": 20, "article_sentence_count": 1187, "time": 139.16637229919434}
+{"id": "plos_476", "model": "human", "condition": "reference", "summac": 0.22432063176081732, "summary_sentence_count": 13, "article_sentence_count": 226, "time": 16.843639373779297}
+{"id": "plos_476", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1324249267578125, "summary_sentence_count": 10, "article_sentence_count": 226, "time": 14.071285724639893}
+{"id": "plos_476", "model": "claude-sonnet-5-5", "condition": "full article", "summac": 0.09038132887620193, "summary_sentence_count": 13, "article_sentence_count": 226, "time": 16.68937063217163}
+{"id": "plos_476", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2443685531616211, "summary_sentence_count": 12, "article_sentence_count": 226, "time": 18.37492275238037}
+{"id": "plos_476", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.06297440962357954, "summary_sentence_count": 11, "article_sentence_count": 226, "time": 15.212341070175171}
+{"id": "plos_476", "model": "gemma3:4b", "condition": "full article", "summac": -0.2091388702392578, "summary_sentence_count": 12, "article_sentence_count": 226, "time": 16.306837797164917}
+{"id": "plos_476", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4001561945134943, "summary_sentence_count": 11, "article_sentence_count": 226, "time": 15.901719570159912}
+{"id": "elife_218", "model": "human", "condition": "reference", "summac": -0.1056642078218006, "summary_sentence_count": 21, "article_sentence_count": 1466, "time": 334.7882812023163}
+{"id": "elife_218", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.17643415010892427, "summary_sentence_count": 26, "article_sentence_count": 1466, "time": 350.5222079753876}
+{"id": "elife_218", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.22666281240957756, "summary_sentence_count": 27, "article_sentence_count": 1466, "time": 346.7674078941345}
+{"id": "elife_218", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.19230524698893228, "summary_sentence_count": 24, "article_sentence_count": 1466, "time": 344.0286808013916}
+{"id": "elife_218", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.2394465396278783, "summary_sentence_count": 19, "article_sentence_count": 1466, "time": 310.8573524951935}
+{"id": "elife_218", "model": "gemma3:4b", "condition": "full article", "summac": -0.2569770812988281, "summary_sentence_count": 20, "article_sentence_count": 1466, "time": 320.4820399284363}
+{"id": "elife_218", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2605478387129934, "summary_sentence_count": 19, "article_sentence_count": 1466, "time": 320.62968611717224}
+{"id": "plos_1034", "model": "human", "condition": "reference", "summac": -0.028804355197482638, "summary_sentence_count": 9, "article_sentence_count": 262, "time": 22.841143131256104}
+{"id": "plos_1034", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.045481363932291664, "summary_sentence_count": 12, "article_sentence_count": 262, "time": 25.614230632781982}
+{"id": "plos_1034", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.35140228271484375, "summary_sentence_count": 12, "article_sentence_count": 262, "time": 27.805593490600586}
+{"id": "plos_1034", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.21814727783203125, "summary_sentence_count": 12, "article_sentence_count": 262, "time": 27.49267840385437}
+{"id": "plos_1034", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.212127685546875, "summary_sentence_count": 12, "article_sentence_count": 262, "time": 26.29352903366089}
+{"id": "plos_1034", "model": "gemma3:4b", "condition": "full article", "summac": -0.427642822265625, "summary_sentence_count": 11, "article_sentence_count": 262, "time": 24.806994676589966}
+{"id": "plos_1034", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4225429188121449, "summary_sentence_count": 11, "article_sentence_count": 262, "time": 25.54603624343872}
+{"id": "elife_59", "model": "human", "condition": "reference", "summac": -0.07943868637084961, "summary_sentence_count": 16, "article_sentence_count": 701, "time": 104.52121138572693}
+{"id": "elife_59", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.08951715322641227, "summary_sentence_count": 26, "article_sentence_count": 701, "time": 142.47624397277832}
+{"id": "elife_59", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3451725352894176, "summary_sentence_count": 22, "article_sentence_count": 701, "time": 119.44246935844421}
+{"id": "elife_59", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.259617515232252, "summary_sentence_count": 23, "article_sentence_count": 701, "time": 130.95529007911682}
+{"id": "elife_59", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.27910650344122023, "summary_sentence_count": 21, "article_sentence_count": 701, "time": 120.60309791564941}
+{"id": "elife_59", "model": "gemma3:4b", "condition": "full article", "summac": 0.030204391479492186, "summary_sentence_count": 20, "article_sentence_count": 701, "time": 116.16809749603271}
+{"id": "elife_59", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.43143663908305924, "summary_sentence_count": 19, "article_sentence_count": 701, "time": 118.00741219520569}
+{"id": "plos_1232", "model": "human", "condition": "reference", "summac": 0.07792205810546875, "summary_sentence_count": 11, "article_sentence_count": 269, "time": 32.301865339279175}
+{"id": "plos_1232", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.09221995960582387, "summary_sentence_count": 11, "article_sentence_count": 269, "time": 28.229259252548218}
+{"id": "plos_1232", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.5094704261192908, "summary_sentence_count": 13, "article_sentence_count": 269, "time": 31.140997886657715}
+{"id": "plos_1232", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.47303113070401276, "summary_sentence_count": 11, "article_sentence_count": 269, "time": 25.719139575958252}
+{"id": "plos_1232", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1678466796875, "summary_sentence_count": 12, "article_sentence_count": 269, "time": 27.991074562072754}
+{"id": "plos_1232", "model": "gemma3:4b", "condition": "full article", "summac": -0.2149658203125, "summary_sentence_count": 12, "article_sentence_count": 269, "time": 26.855751991271973}
+{"id": "plos_1232", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2438999522816051, "summary_sentence_count": 11, "article_sentence_count": 269, "time": 26.165425300598145}
+{"id": "elife_221", "model": "human", "condition": "reference", "summac": -0.0206148484173943, "summary_sentence_count": 17, "article_sentence_count": 264, "time": 33.57674503326416}
+{"id": "elife_221", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.12662714177911932, "summary_sentence_count": 22, "article_sentence_count": 264, "time": 45.00054311752319}
+{"id": "elife_221", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2413180807362432, "summary_sentence_count": 23, "article_sentence_count": 264, "time": 44.070127725601196}
+{"id": "elife_221", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.06454940069289435, "summary_sentence_count": 21, "article_sentence_count": 264, "time": 40.849125623703}
+{"id": "elife_221", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.015098995632595487, "summary_sentence_count": 18, "article_sentence_count": 264, "time": 37.96439814567566}
+{"id": "elife_221", "model": "gemma3:4b", "condition": "full article", "summac": -0.06796010335286458, "summary_sentence_count": 21, "article_sentence_count": 264, "time": 42.51985549926758}
+{"id": "elife_221", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.0366607666015625, "summary_sentence_count": 20, "article_sentence_count": 264, "time": 40.291054487228394}
+{"id": "plos_54", "model": "human", "condition": "reference", "summac": 0.018994903564453124, "summary_sentence_count": 12, "article_sentence_count": 228, "time": 22.164037227630615}
+{"id": "plos_54", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.2110112508138021, "summary_sentence_count": 12, "article_sentence_count": 228, "time": 23.121793270111084}
+{"id": "plos_54", "model": "claude-sonnet-5-5", "condition": "full article", "summac": 0.05584247295673077, "summary_sentence_count": 13, "article_sentence_count": 228, "time": 24.413619995117188}
+{"id": "plos_54", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.04962158203125, "summary_sentence_count": 10, "article_sentence_count": 228, "time": 19.208693981170654}
+{"id": "plos_54", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.11604563395182292, "summary_sentence_count": 12, "article_sentence_count": 228, "time": 22.679431438446045}
+{"id": "plos_54", "model": "gemma3:4b", "condition": "full article", "summac": 0.05385648287259615, "summary_sentence_count": 13, "article_sentence_count": 228, "time": 23.694077014923096}
+{"id": "plos_54", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.054487748579545456, "summary_sentence_count": 11, "article_sentence_count": 228, "time": 22.124982595443726}
+{"id": "elife_25", "model": "human", "condition": "reference", "summac": -0.22437644004821777, "summary_sentence_count": 17, "article_sentence_count": 439, "time": 77.32805061340332}
+{"id": "elife_25", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.10534885951450892, "summary_sentence_count": 21, "article_sentence_count": 439, "time": 67.70702958106995}
+{"id": "elife_25", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.010535326871004972, "summary_sentence_count": 22, "article_sentence_count": 439, "time": 65.43786811828613}
+{"id": "elife_25", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.17063704780910327, "summary_sentence_count": 23, "article_sentence_count": 439, "time": 71.2867157459259}
+{"id": "elife_25", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.22556413922991073, "summary_sentence_count": 21, "article_sentence_count": 439, "time": 68.67333769798279}
+{"id": "elife_25", "model": "gemma3:4b", "condition": "full article", "summac": -0.33914003874126236, "summary_sentence_count": 19, "article_sentence_count": 439, "time": 63.55200910568237}
+{"id": "elife_25", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.17764209565662203, "summary_sentence_count": 21, "article_sentence_count": 439, "time": 70.63865542411804}
+{"id": "plos_1149", "model": "human", "condition": "reference", "summac": -0.2773674858940972, "summary_sentence_count": 9, "article_sentence_count": 363, "time": 29.091986179351807}
+{"id": "plos_1149", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.25034679066051135, "summary_sentence_count": 11, "article_sentence_count": 363, "time": 35.66401481628418}
+{"id": "plos_1149", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.15219879150390625, "summary_sentence_count": 12, "article_sentence_count": 363, "time": 37.60608458518982}
+{"id": "plos_1149", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.44425710042317706, "summary_sentence_count": 12, "article_sentence_count": 363, "time": 35.89614748954773}
+{"id": "plos_1149", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.143804931640625, "summary_sentence_count": 10, "article_sentence_count": 363, "time": 178.1582555770874}
+{"id": "plos_1149", "model": "gemma3:4b", "condition": "full article", "summac": -0.3046347878196023, "summary_sentence_count": 11, "article_sentence_count": 363, "time": 37.40676712989807}
+{"id": "plos_1149", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2914568583170573, "summary_sentence_count": 12, "article_sentence_count": 363, "time": 39.782713413238525}
+{"id": "elife_97", "model": "human", "condition": "reference", "summac": -0.07604544503348214, "summary_sentence_count": 21, "article_sentence_count": 992, "time": 171.98567605018616}
+{"id": "elife_97", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.06081510844983553, "summary_sentence_count": 19, "article_sentence_count": 992, "time": 160.61742520332336}
+{"id": "elife_97", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3010333251953125, "summary_sentence_count": 25, "article_sentence_count": 992, "time": 186.89068937301636}
+{"id": "elife_97", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3023834228515625, "summary_sentence_count": 24, "article_sentence_count": 992, "time": 213.1749711036682}
+{"id": "elife_97", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3504608154296875, "summary_sentence_count": 20, "article_sentence_count": 992, "time": 168.29005217552185}
+{"id": "elife_97", "model": "gemma3:4b", "condition": "full article", "summac": -0.23028709774925596, "summary_sentence_count": 21, "article_sentence_count": 992, "time": 166.000097990036}
+{"id": "elife_97", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2831152211064878, "summary_sentence_count": 23, "article_sentence_count": 992, "time": 198.04534554481506}
+{"id": "plos_407", "model": "human", "condition": "reference", "summac": 0.27849033900669645, "summary_sentence_count": 7, "article_sentence_count": 267, "time": 15.617632627487183}
+{"id": "plos_407", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.040937943892045456, "summary_sentence_count": 11, "article_sentence_count": 267, "time": 26.015881299972534}
+{"id": "plos_407", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.10648522010216346, "summary_sentence_count": 13, "article_sentence_count": 267, "time": 26.34336566925049}
+{"id": "plos_407", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.24098968505859375, "summary_sentence_count": 12, "article_sentence_count": 267, "time": 28.892069339752197}
+{"id": "plos_407", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.11582391912286932, "summary_sentence_count": 11, "article_sentence_count": 267, "time": 28.738141536712646}
+{"id": "plos_407", "model": "gemma3:4b", "condition": "full article", "summac": -0.08996816781850961, "summary_sentence_count": 13, "article_sentence_count": 267, "time": 29.27774691581726}
+{"id": "plos_407", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2868381847034801, "summary_sentence_count": 11, "article_sentence_count": 267, "time": 24.296443462371826}
+{"id": "elife_71", "model": "human", "condition": "reference", "summac": -0.05477750869024368, "summary_sentence_count": 21, "article_sentence_count": 704, "time": 93.52265167236328}
+{"id": "elife_71", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.15574314283288043, "summary_sentence_count": 23, "article_sentence_count": 704, "time": 89.13675022125244}
+{"id": "elife_71", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3000883019488791, "summary_sentence_count": 23, "article_sentence_count": 704, "time": 93.61250591278076}
+{"id": "elife_71", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2960931687127976, "summary_sentence_count": 21, "article_sentence_count": 704, "time": 98.76945948600769}
+{"id": "elife_71", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.05884370349702381, "summary_sentence_count": 21, "article_sentence_count": 704, "time": 86.92739391326904}
+{"id": "elife_71", "model": "gemma3:4b", "condition": "full article", "summac": -0.30144913991292316, "summary_sentence_count": 24, "article_sentence_count": 704, "time": 93.56951928138733}
+{"id": "elife_71", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2902715773809524, "summary_sentence_count": 21, "article_sentence_count": 704, "time": 97.19565057754517}
+{"id": "plos_1330", "model": "human", "condition": "reference", "summac": 0.045654296875, "summary_sentence_count": 7, "article_sentence_count": 361, "time": 26.086149215698242}
+{"id": "plos_1330", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.20700581868489584, "summary_sentence_count": 9, "article_sentence_count": 361, "time": 29.758978605270386}
+{"id": "plos_1330", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3058929443359375, "summary_sentence_count": 12, "article_sentence_count": 361, "time": 35.239943504333496}
+{"id": "plos_1330", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.33840456875887787, "summary_sentence_count": 11, "article_sentence_count": 361, "time": 34.738933086395264}
+{"id": "plos_1330", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.17328898111979166, "summary_sentence_count": 12, "article_sentence_count": 361, "time": 35.07373118400574}
+{"id": "plos_1330", "model": "gemma3:4b", "condition": "full article", "summac": -0.27732262244591344, "summary_sentence_count": 13, "article_sentence_count": 361, "time": 39.016361474990845}
+{"id": "plos_1330", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.31898193359375, "summary_sentence_count": 10, "article_sentence_count": 361, "time": 34.80505442619324}
+{"id": "elife_116", "model": "human", "condition": "reference", "summac": -0.2682216478430707, "summary_sentence_count": 23, "article_sentence_count": 896, "time": 129.48970007896423}
+{"id": "elife_116", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1108612060546875, "summary_sentence_count": 20, "article_sentence_count": 896, "time": 118.87895798683167}
+{"id": "elife_116", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.44787299114724866, "summary_sentence_count": 23, "article_sentence_count": 896, "time": 146.5211100578308}
+{"id": "elife_116", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.48125457763671875, "summary_sentence_count": 20, "article_sentence_count": 896, "time": 146.13530135154724}
+{"id": "elife_116", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.2330792075709293, "summary_sentence_count": 19, "article_sentence_count": 896, "time": 117.13298416137695}
+{"id": "elife_116", "model": "gemma3:4b", "condition": "full article", "summac": -0.39214019775390624, "summary_sentence_count": 20, "article_sentence_count": 896, "time": 130.44962000846863}
+{"id": "elife_116", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.24269140334356398, "summary_sentence_count": 21, "article_sentence_count": 896, "time": 124.26448845863342}
+{"id": "plos_859", "model": "human", "condition": "reference", "summac": 0.09148406982421875, "summary_sentence_count": 6, "article_sentence_count": 162, "time": 9.350859880447388}
+{"id": "plos_859", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.0778564453125, "summary_sentence_count": 10, "article_sentence_count": 162, "time": 12.862980604171753}
+{"id": "plos_859", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.1347198486328125, "summary_sentence_count": 11, "article_sentence_count": 162, "time": 13.777409553527832}
+{"id": "plos_859", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.1335109363902699, "summary_sentence_count": 11, "article_sentence_count": 162, "time": 13.994351625442505}
+{"id": "plos_859", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.161102294921875, "summary_sentence_count": 11, "article_sentence_count": 162, "time": 12.954670667648315}
+{"id": "plos_859", "model": "gemma3:4b", "condition": "full article", "summac": -0.11391379616477272, "summary_sentence_count": 11, "article_sentence_count": 162, "time": 14.122457027435303}
+{"id": "plos_859", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.186553955078125, "summary_sentence_count": 10, "article_sentence_count": 162, "time": 14.244509935379028}
+{"id": "elife_162", "model": "human", "condition": "reference", "summac": -0.006301032172309028, "summary_sentence_count": 18, "article_sentence_count": 379, "time": 60.14251470565796}
+{"id": "elife_162", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.03757199374112216, "summary_sentence_count": 22, "article_sentence_count": 379, "time": 73.55982708930969}
+{"id": "elife_162", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.23318598820612982, "summary_sentence_count": 26, "article_sentence_count": 379, "time": 82.97816133499146}
+{"id": "elife_162", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3197115117853338, "summary_sentence_count": 22, "article_sentence_count": 379, "time": 78.33007216453552}
+{"id": "elife_162", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.19451186236213236, "summary_sentence_count": 17, "article_sentence_count": 379, "time": 65.28368926048279}
+{"id": "elife_162", "model": "gemma3:4b", "condition": "full article", "summac": -0.20214047639266305, "summary_sentence_count": 23, "article_sentence_count": 379, "time": 75.91026258468628}
+{"id": "elife_162", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.22330169677734374, "summary_sentence_count": 20, "article_sentence_count": 379, "time": 73.0449275970459}
+{"id": "plos_451", "model": "human", "condition": "reference", "summac": -0.19380950927734375, "summary_sentence_count": 8, "article_sentence_count": 501, "time": 46.703325033187866}
+{"id": "plos_451", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2572956085205078, "summary_sentence_count": 12, "article_sentence_count": 501, "time": 48.17614221572876}
+{"id": "plos_451", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.39558156331380206, "summary_sentence_count": 12, "article_sentence_count": 501, "time": 49.94822859764099}
+{"id": "plos_451", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.47114453996930805, "summary_sentence_count": 14, "article_sentence_count": 501, "time": 53.70166611671448}
+{"id": "plos_451", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1938690185546875, "summary_sentence_count": 10, "article_sentence_count": 501, "time": 43.97975182533264}
+{"id": "plos_451", "model": "gemma3:4b", "condition": "full article", "summac": -0.17246464320591517, "summary_sentence_count": 14, "article_sentence_count": 501, "time": 58.63088250160217}
+{"id": "plos_451", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2969637784090909, "summary_sentence_count": 11, "article_sentence_count": 501, "time": 47.61256694793701}
+{"id": "elife_213", "model": "human", "condition": "reference", "summac": -0.21184363731971154, "summary_sentence_count": 13, "article_sentence_count": 786, "time": 175.74895930290222}
+{"id": "elife_213", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.22505914597284227, "summary_sentence_count": 21, "article_sentence_count": 786, "time": 92.55003833770752}
+{"id": "elife_213", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.44789786960767664, "summary_sentence_count": 23, "article_sentence_count": 786, "time": 225.45695853233337}
+{"id": "elife_213", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.38260618845621747, "summary_sentence_count": 24, "article_sentence_count": 786, "time": 230.72784948349}
+{"id": "elife_213", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1960910997892681, "summary_sentence_count": 19, "article_sentence_count": 786, "time": 321.2650008201599}
+{"id": "elife_213", "model": "gemma3:4b", "condition": "full article", "summac": -0.3314909501509233, "summary_sentence_count": 22, "article_sentence_count": 786, "time": 206.43118834495544}
+{"id": "elife_213", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3704279119318182, "summary_sentence_count": 22, "article_sentence_count": 786, "time": 235.00079011917114}
+{"id": "plos_919", "model": "human", "condition": "reference", "summac": 0.053919474283854164, "summary_sentence_count": 6, "article_sentence_count": 184, "time": 14.195512533187866}
+{"id": "plos_919", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.06728293678977272, "summary_sentence_count": 11, "article_sentence_count": 184, "time": 20.095250368118286}
+{"id": "plos_919", "model": "claude-sonnet-5-5", "condition": "full article", "summac": 0.02989654541015625, "summary_sentence_count": 10, "article_sentence_count": 184, "time": 18.27892827987671}
+{"id": "plos_919", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3206579034978693, "summary_sentence_count": 11, "article_sentence_count": 184, "time": 19.377206802368164}
+{"id": "plos_919", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.08365977894176137, "summary_sentence_count": 11, "article_sentence_count": 184, "time": 21.15509796142578}
+{"id": "plos_919", "model": "gemma3:4b", "condition": "full article", "summac": -0.17778986150568182, "summary_sentence_count": 11, "article_sentence_count": 184, "time": 20.21897578239441}
+{"id": "plos_919", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3381317138671875, "summary_sentence_count": 10, "article_sentence_count": 184, "time": 19.892997980117798}
+{"id": "elife_93", "model": "human", "condition": "reference", "summac": -0.07303810119628906, "summary_sentence_count": 20, "article_sentence_count": 405, "time": 95.49404048919678}
+{"id": "elife_93", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.16545250302269346, "summary_sentence_count": 21, "article_sentence_count": 405, "time": 85.72207808494568}
+{"id": "elife_93", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.19244003295898438, "summary_sentence_count": 24, "article_sentence_count": 405, "time": 93.78431057929993}
+{"id": "elife_93", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.12592569986979166, "summary_sentence_count": 24, "article_sentence_count": 405, "time": 88.56211495399475}
+{"id": "elife_93", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.13852067427201706, "summary_sentence_count": 22, "article_sentence_count": 405, "time": 85.30273175239563}
+{"id": "elife_93", "model": "gemma3:4b", "condition": "full article", "summac": -0.24133501554790296, "summary_sentence_count": 19, "article_sentence_count": 405, "time": 80.80442523956299}
+{"id": "elife_93", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.27584422718394885, "summary_sentence_count": 22, "article_sentence_count": 405, "time": 87.16672492027283}
+{"id": "plos_1206", "model": "human", "condition": "reference", "summac": 0.05628749302455357, "summary_sentence_count": 7, "article_sentence_count": 161, "time": 12.65206265449524}
+{"id": "plos_1206", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1744232177734375, "summary_sentence_count": 10, "article_sentence_count": 161, "time": 16.05475163459778}
+{"id": "plos_1206", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.18878936767578125, "summary_sentence_count": 13, "article_sentence_count": 161, "time": 18.784342765808105}
+{"id": "plos_1206", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.40127979625355115, "summary_sentence_count": 11, "article_sentence_count": 161, "time": 17.25068211555481}
+{"id": "plos_1206", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.0360107421875, "summary_sentence_count": 9, "article_sentence_count": 161, "time": 13.580091953277588}
+{"id": "plos_1206", "model": "gemma3:4b", "condition": "full article", "summac": -0.10668097601996528, "summary_sentence_count": 9, "article_sentence_count": 161, "time": 14.095499992370605}
+{"id": "plos_1206", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3032684326171875, "summary_sentence_count": 11, "article_sentence_count": 161, "time": 15.392365217208862}
+{"id": "elife_41", "model": "human", "condition": "reference", "summac": -0.07230601591222427, "summary_sentence_count": 17, "article_sentence_count": 447, "time": 55.530821323394775}
+{"id": "elife_41", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.3178692626953125, "summary_sentence_count": 25, "article_sentence_count": 447, "time": 61.34844255447388}
+{"id": "elife_41", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.1495217543381911, "summary_sentence_count": 26, "article_sentence_count": 447, "time": 65.2033863067627}
+{"id": "elife_41", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.25124359130859375, "summary_sentence_count": 22, "article_sentence_count": 447, "time": 58.69266963005066}
+{"id": "elife_41", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3097755030581826, "summary_sentence_count": 19, "article_sentence_count": 447, "time": 51.034308433532715}
+{"id": "elife_41", "model": "gemma3:4b", "condition": "full article", "summac": -0.15895366668701172, "summary_sentence_count": 24, "article_sentence_count": 447, "time": 63.039647579193115}
+{"id": "elife_41", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.34897890957919037, "summary_sentence_count": 22, "article_sentence_count": 447, "time": 61.786460876464844}
+{"id": "plos_569", "model": "human", "condition": "reference", "summac": 0.12648664202008927, "summary_sentence_count": 7, "article_sentence_count": 94, "time": 8.325729846954346}
+{"id": "plos_569", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.04409373890269886, "summary_sentence_count": 11, "article_sentence_count": 94, "time": 9.258100271224976}
+{"id": "plos_569", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.230712890625, "summary_sentence_count": 10, "article_sentence_count": 94, "time": 9.693456888198853}
+{"id": "plos_569", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.22824390117938703, "summary_sentence_count": 13, "article_sentence_count": 94, "time": 12.663989782333374}
+{"id": "plos_569", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.1218994140625, "summary_sentence_count": 10, "article_sentence_count": 94, "time": 10.043959140777588}
+{"id": "plos_569", "model": "gemma3:4b", "condition": "full article", "summac": 0.06528472900390625, "summary_sentence_count": 14, "article_sentence_count": 94, "time": 12.269181728363037}
+{"id": "plos_569", "model": "gemma3:4b", "condition": "from generated summary", "summac": 0.05043443044026693, "summary_sentence_count": 12, "article_sentence_count": 94, "time": 11.610778331756592}
+{"id": "elife_94", "model": "human", "condition": "reference", "summac": -0.10953807830810547, "summary_sentence_count": 16, "article_sentence_count": 800, "time": 91.71020269393921}
+{"id": "elife_94", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.3477967002175071, "summary_sentence_count": 22, "article_sentence_count": 800, "time": 120.51804971694946}
+{"id": "elife_94", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3535129229227702, "summary_sentence_count": 24, "article_sentence_count": 800, "time": 120.21865224838257}
+{"id": "elife_94", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4334571838378906, "summary_sentence_count": 20, "article_sentence_count": 800, "time": 113.04809641838074}
+{"id": "elife_94", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.2031303074048913, "summary_sentence_count": 23, "article_sentence_count": 800, "time": 123.50413274765015}
+{"id": "elife_94", "model": "gemma3:4b", "condition": "full article", "summac": -0.2900966297496449, "summary_sentence_count": 22, "article_sentence_count": 800, "time": 115.17274332046509}
+{"id": "elife_94", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.33589533755653783, "summary_sentence_count": 19, "article_sentence_count": 800, "time": 122.43807601928711}
+{"id": "plos_13", "model": "human", "condition": "reference", "summac": 0.14248439243861608, "summary_sentence_count": 7, "article_sentence_count": 176, "time": 17.33034372329712}
+{"id": "plos_13", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2423366970486111, "summary_sentence_count": 9, "article_sentence_count": 176, "time": 22.49904751777649}
+{"id": "plos_13", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.12527759258563703, "summary_sentence_count": 13, "article_sentence_count": 176, "time": 28.007925510406494}
+{"id": "plos_13", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.21323285784040177, "summary_sentence_count": 14, "article_sentence_count": 176, "time": 31.350057125091553}
+{"id": "plos_13", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.07790305397727272, "summary_sentence_count": 11, "article_sentence_count": 176, "time": 27.744242906570435}
+{"id": "plos_13", "model": "gemma3:4b", "condition": "full article", "summac": -0.0270843505859375, "summary_sentence_count": 13, "article_sentence_count": 176, "time": 23.074450492858887}
+{"id": "plos_13", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.11355035955255682, "summary_sentence_count": 11, "article_sentence_count": 176, "time": 20.468745946884155}
+{"id": "elife_90", "model": "human", "condition": "reference", "summac": -0.04289033677842882, "summary_sentence_count": 18, "article_sentence_count": 410, "time": 54.7393364906311}
+{"id": "elife_90", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.11024613813920454, "summary_sentence_count": 22, "article_sentence_count": 410, "time": 68.90054130554199}
+{"id": "elife_90", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.04559199015299479, "summary_sentence_count": 24, "article_sentence_count": 410, "time": 72.93276357650757}
+{"id": "elife_90", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.37038726806640626, "summary_sentence_count": 20, "article_sentence_count": 410, "time": 62.58306646347046}
+{"id": "elife_90", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.03765935483186141, "summary_sentence_count": 23, "article_sentence_count": 410, "time": 67.91393303871155}
+{"id": "elife_90", "model": "gemma3:4b", "condition": "full article", "summac": -0.10393180847167968, "summary_sentence_count": 20, "article_sentence_count": 410, "time": 64.13466572761536}
+{"id": "elife_90", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.22111097971598306, "summary_sentence_count": 24, "article_sentence_count": 410, "time": 78.58199381828308}
+{"id": "plos_326", "model": "human", "condition": "reference", "summac": -0.09952654157366071, "summary_sentence_count": 22, "article_sentence_count": 543, "time": 46.7376754283905}
+{"id": "plos_326", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.31342843862680286, "summary_sentence_count": 13, "article_sentence_count": 543, "time": 42.76798176765442}
+{"id": "plos_326", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3056760515485491, "summary_sentence_count": 14, "article_sentence_count": 543, "time": 41.08706712722778}
+{"id": "plos_326", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3480118971604567, "summary_sentence_count": 13, "article_sentence_count": 543, "time": 39.65309977531433}
+{"id": "plos_326", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.17146653395432693, "summary_sentence_count": 13, "article_sentence_count": 543, "time": 38.86927056312561}
+{"id": "plos_326", "model": "gemma3:4b", "condition": "full article", "summac": -0.36620272122896635, "summary_sentence_count": 13, "article_sentence_count": 543, "time": 42.95870065689087}
+{"id": "plos_326", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.26395543416341144, "summary_sentence_count": 12, "article_sentence_count": 543, "time": 42.905566692352295}
+{"id": "elife_53", "model": "human", "condition": "reference", "summac": -0.08312416076660156, "summary_sentence_count": 18, "article_sentence_count": 550, "time": 79.59000754356384}
+{"id": "elife_53", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2594199802564538, "summary_sentence_count": 23, "article_sentence_count": 550, "time": 83.08649325370789}
+{"id": "elife_53", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3034680684407552, "summary_sentence_count": 24, "article_sentence_count": 550, "time": 90.63315534591675}
+{"id": "elife_53", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4220299493698847, "summary_sentence_count": 21, "article_sentence_count": 550, "time": 79.29979705810547}
+{"id": "elife_53", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.31007919311523435, "summary_sentence_count": 20, "article_sentence_count": 550, "time": 82.98711776733398}
+{"id": "elife_53", "model": "gemma3:4b", "condition": "full article", "summac": -0.301009768531436, "summary_sentence_count": 21, "article_sentence_count": 550, "time": 81.1694688796997}
+{"id": "elife_53", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.35470181419735863, "summary_sentence_count": 21, "article_sentence_count": 550, "time": 84.53567624092102}
+{"id": "plos_865", "model": "human", "condition": "reference", "summac": 0.06665257045200892, "summary_sentence_count": 7, "article_sentence_count": 124, "time": 165.1120445728302}
+{"id": "plos_865", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.15858154296875, "summary_sentence_count": 10, "article_sentence_count": 124, "time": 169.18726754188538}
+{"id": "plos_865", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.0648040771484375, "summary_sentence_count": 13, "article_sentence_count": 124, "time": 172.12352466583252}
+{"id": "plos_865", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.1144866943359375, "summary_sentence_count": 14, "article_sentence_count": 124, "time": 321.9038426876068}
+{"id": "plos_865", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.203021240234375, "summary_sentence_count": 10, "article_sentence_count": 124, "time": 169.7969810962677}
+{"id": "plos_865", "model": "gemma3:4b", "condition": "full article", "summac": -0.27076975504557294, "summary_sentence_count": 12, "article_sentence_count": 124, "time": 172.93146109580994}
+{"id": "plos_865", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4072265625, "summary_sentence_count": 10, "article_sentence_count": 124, "time": 168.44757795333862}
+{"id": "elife_171", "model": "human", "condition": "reference", "summac": 0.07198672824435765, "summary_sentence_count": 18, "article_sentence_count": 470, "time": 57.442447900772095}
+{"id": "elife_171", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.11432349163552989, "summary_sentence_count": 23, "article_sentence_count": 470, "time": 67.03821849822998}
+{"id": "elife_171", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.374677734375, "summary_sentence_count": 25, "article_sentence_count": 470, "time": 75.41510319709778}
+{"id": "elife_171", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.1327377955118815, "summary_sentence_count": 24, "article_sentence_count": 470, "time": 72.25258827209473}
+{"id": "elife_171", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1911655002170139, "summary_sentence_count": 18, "article_sentence_count": 470, "time": 62.107906103134155}
+{"id": "elife_171", "model": "gemma3:4b", "condition": "full article", "summac": -0.3294933319091797, "summary_sentence_count": 20, "article_sentence_count": 470, "time": 67.38330864906311}
+{"id": "elife_171", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.34652625189887154, "summary_sentence_count": 18, "article_sentence_count": 470, "time": 63.06519436836243}
+{"id": "plos_696", "model": "human", "condition": "reference", "summac": -0.06327972412109376, "summary_sentence_count": 10, "article_sentence_count": 389, "time": 37.01573705673218}
+{"id": "plos_696", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.25335554643110797, "summary_sentence_count": 11, "article_sentence_count": 389, "time": 31.049274444580078}
+{"id": "plos_696", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.001438140869140625, "summary_sentence_count": 12, "article_sentence_count": 389, "time": 35.22269940376282}
+{"id": "plos_696", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.26402626037597654, "summary_sentence_count": 10, "article_sentence_count": 389, "time": 30.498435497283936}
+{"id": "plos_696", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.019198330965909092, "summary_sentence_count": 11, "article_sentence_count": 389, "time": 34.07640027999878}
+{"id": "plos_696", "model": "gemma3:4b", "condition": "full article", "summac": -0.055154973810369316, "summary_sentence_count": 11, "article_sentence_count": 389, "time": 31.044103622436523}
+{"id": "plos_696", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.11069557883522728, "summary_sentence_count": 11, "article_sentence_count": 389, "time": 34.66571307182312}
+{"id": "elife_68", "model": "human", "condition": "reference", "summac": -0.07599512736002605, "summary_sentence_count": 18, "article_sentence_count": 562, "time": 100.5242178440094}
+{"id": "elife_68", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.30585514415394177, "summary_sentence_count": 22, "article_sentence_count": 562, "time": 115.54880857467651}
+{"id": "elife_68", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3700103759765625, "summary_sentence_count": 28, "article_sentence_count": 562, "time": 134.65882396697998}
+{"id": "elife_68", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2931158883231027, "summary_sentence_count": 28, "article_sentence_count": 562, "time": 139.79055500030518}
+{"id": "elife_68", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.23928150377775492, "summary_sentence_count": 19, "article_sentence_count": 562, "time": 111.7926287651062}
+{"id": "elife_68", "model": "gemma3:4b", "condition": "full article", "summac": -0.344473578713157, "summary_sentence_count": 22, "article_sentence_count": 562, "time": 109.71816110610962}
+{"id": "elife_68", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3618004840353261, "summary_sentence_count": 23, "article_sentence_count": 562, "time": 130.04539728164673}
+{"id": "plos_318", "model": "human", "condition": "reference", "summac": 0.22113691057477677, "summary_sentence_count": 7, "article_sentence_count": 268, "time": 19.70896005630493}
+{"id": "plos_318", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.005466167743389423, "summary_sentence_count": 13, "article_sentence_count": 268, "time": 30.02530336380005}
+{"id": "plos_318", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2140333993094308, "summary_sentence_count": 14, "article_sentence_count": 268, "time": 32.782649755477905}
+{"id": "plos_318", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3437685285295759, "summary_sentence_count": 14, "article_sentence_count": 268, "time": 30.32150149345398}
+{"id": "plos_318", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.033819025213068184, "summary_sentence_count": 11, "article_sentence_count": 268, "time": 28.90363836288452}
+{"id": "plos_318", "model": "gemma3:4b", "condition": "full article", "summac": -0.2157315340909091, "summary_sentence_count": 11, "article_sentence_count": 268, "time": 25.28218126296997}
+{"id": "plos_318", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.24143142700195314, "summary_sentence_count": 10, "article_sentence_count": 268, "time": 23.931679010391235}
+{"id": "elife_179", "model": "human", "condition": "reference", "summac": -0.02758474910960478, "summary_sentence_count": 17, "article_sentence_count": 705, "time": 91.03301167488098}
+{"id": "elife_179", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.3080190022786458, "summary_sentence_count": 24, "article_sentence_count": 705, "time": 96.06109404563904}
+{"id": "elife_179", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.27685955592564176, "summary_sentence_count": 28, "article_sentence_count": 705, "time": 102.32226753234863}
+{"id": "elife_179", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2802700466579861, "summary_sentence_count": 27, "article_sentence_count": 705, "time": 106.52893400192261}
+{"id": "elife_179", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3020337422688802, "summary_sentence_count": 18, "article_sentence_count": 705, "time": 86.4307701587677}
+{"id": "elife_179", "model": "gemma3:4b", "condition": "full article", "summac": -0.23898748918013138, "summary_sentence_count": 22, "article_sentence_count": 705, "time": 95.24843645095825}
+{"id": "elife_179", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3352805689761513, "summary_sentence_count": 19, "article_sentence_count": 705, "time": 88.49324417114258}
+{"id": "plos_440", "model": "human", "condition": "reference", "summac": -0.1154327392578125, "summary_sentence_count": 5, "article_sentence_count": 303, "time": 17.363036632537842}
+{"id": "plos_440", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.13397771661931818, "summary_sentence_count": 11, "article_sentence_count": 303, "time": 30.86076784133911}
+{"id": "plos_440", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.45055042613636365, "summary_sentence_count": 11, "article_sentence_count": 303, "time": 29.76944398880005}
+{"id": "plos_440", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.5476697285970052, "summary_sentence_count": 12, "article_sentence_count": 303, "time": 31.047972917556763}
+{"id": "plos_440", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.33863480885823566, "summary_sentence_count": 12, "article_sentence_count": 303, "time": 33.458295822143555}
+{"id": "plos_440", "model": "gemma3:4b", "condition": "full article", "summac": -0.4432671864827474, "summary_sentence_count": 12, "article_sentence_count": 303, "time": 33.52512240409851}
+{"id": "plos_440", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.17814150723544034, "summary_sentence_count": 11, "article_sentence_count": 303, "time": 29.104679584503174}
+{"id": "elife_174", "model": "human", "condition": "reference", "summac": -0.1034757826063368, "summary_sentence_count": 18, "article_sentence_count": 500, "time": 67.18845868110657}
+{"id": "elife_174", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.06007554796006945, "summary_sentence_count": 18, "article_sentence_count": 500, "time": 73.17431211471558}
+{"id": "elife_174", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.29738372802734375, "summary_sentence_count": 25, "article_sentence_count": 500, "time": 93.23090243339539}
+{"id": "elife_174", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.23402439464222302, "summary_sentence_count": 22, "article_sentence_count": 500, "time": 91.73849773406982}
+{"id": "elife_174", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1995052761501736, "summary_sentence_count": 18, "article_sentence_count": 500, "time": 75.16983199119568}
+{"id": "elife_174", "model": "gemma3:4b", "condition": "full article", "summac": -0.15889892578125, "summary_sentence_count": 20, "article_sentence_count": 500, "time": 82.7541024684906}
+{"id": "elife_174", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.22540075128728693, "summary_sentence_count": 22, "article_sentence_count": 500, "time": 85.94429183006287}
+{"id": "plos_689", "model": "human", "condition": "reference", "summac": 0.059572393243963066, "summary_sentence_count": 14, "article_sentence_count": 289, "time": 20.226428985595703}
+{"id": "plos_689", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2384244745427912, "summary_sentence_count": 11, "article_sentence_count": 289, "time": 23.621850967407227}
+{"id": "plos_689", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.27191686630249023, "summary_sentence_count": 12, "article_sentence_count": 289, "time": 25.397332668304443}
+{"id": "plos_689", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.21342614980844352, "summary_sentence_count": 13, "article_sentence_count": 289, "time": 26.168602466583252}
+{"id": "plos_689", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.15933303833007811, "summary_sentence_count": 10, "article_sentence_count": 289, "time": 24.943819999694824}
+{"id": "plos_689", "model": "gemma3:4b", "condition": "full article", "summac": -0.05410489169034091, "summary_sentence_count": 11, "article_sentence_count": 289, "time": 22.37898850440979}
+{"id": "plos_689", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2529913584391276, "summary_sentence_count": 12, "article_sentence_count": 289, "time": 25.022217512130737}
+{"id": "elife_165", "model": "human", "condition": "reference", "summac": 0.11506787468405331, "summary_sentence_count": 17, "article_sentence_count": 656, "time": 68.19511437416077}
+{"id": "elife_165", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.12609100341796875, "summary_sentence_count": 29, "article_sentence_count": 656, "time": 98.13395762443542}
+{"id": "elife_165", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.36759650188943616, "summary_sentence_count": 23, "article_sentence_count": 656, "time": 90.05015444755554}
+{"id": "elife_165", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2932446797688802, "summary_sentence_count": 24, "article_sentence_count": 656, "time": 90.44395923614502}
+{"id": "elife_165", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.02879494114925987, "summary_sentence_count": 19, "article_sentence_count": 656, "time": 78.08933305740356}
+{"id": "elife_165", "model": "gemma3:4b", "condition": "full article", "summac": -0.3178047511888587, "summary_sentence_count": 23, "article_sentence_count": 656, "time": 88.6270203590393}
+{"id": "elife_165", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.33886857466264203, "summary_sentence_count": 22, "article_sentence_count": 656, "time": 89.24915218353271}
+{"id": "plos_189", "model": "human", "condition": "reference", "summac": 0.22346666124131945, "summary_sentence_count": 9, "article_sentence_count": 381, "time": 34.68568158149719}
+{"id": "plos_189", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.03329190340909091, "summary_sentence_count": 11, "article_sentence_count": 381, "time": 38.554078340530396}
+{"id": "plos_189", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.11962421123798077, "summary_sentence_count": 13, "article_sentence_count": 381, "time": 47.7925066947937}
+{"id": "plos_189", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3712196350097656, "summary_sentence_count": 12, "article_sentence_count": 381, "time": 44.288023471832275}
+{"id": "plos_189", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.31891021728515623, "summary_sentence_count": 10, "article_sentence_count": 381, "time": 40.639845848083496}
+{"id": "plos_189", "model": "gemma3:4b", "condition": "full article", "summac": -0.010189349834735576, "summary_sentence_count": 13, "article_sentence_count": 381, "time": 46.0920569896698}
+{"id": "plos_189", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.29400634765625, "summary_sentence_count": 11, "article_sentence_count": 381, "time": 46.19868779182434}
+{"id": "elife_18", "model": "human", "condition": "reference", "summac": -0.06343581459738991, "summary_sentence_count": 22, "article_sentence_count": 450, "time": 77.31077361106873}
+{"id": "elife_18", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.3201281229654948, "summary_sentence_count": 21, "article_sentence_count": 450, "time": 70.90271043777466}
+{"id": "elife_18", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.24593850840692935, "summary_sentence_count": 23, "article_sentence_count": 450, "time": 80.26179337501526}
+{"id": "elife_18", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.25687599182128906, "summary_sentence_count": 24, "article_sentence_count": 450, "time": 80.06732058525085}
+{"id": "elife_18", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.2190188453311012, "summary_sentence_count": 21, "article_sentence_count": 450, "time": 73.21585822105408}
+{"id": "elife_18", "model": "gemma3:4b", "condition": "full article", "summac": -0.24304332733154296, "summary_sentence_count": 20, "article_sentence_count": 450, "time": 68.99905943870544}
+{"id": "elife_18", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.32274699211120605, "summary_sentence_count": 16, "article_sentence_count": 450, "time": 70.43302154541016}
+{"id": "plos_778", "model": "human", "condition": "reference", "summac": 0.030507405598958332, "summary_sentence_count": 14, "article_sentence_count": 308, "time": 35.778865814208984}
+{"id": "plos_778", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2523545485276442, "summary_sentence_count": 13, "article_sentence_count": 308, "time": 33.86557960510254}
+{"id": "plos_778", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3305755615234375, "summary_sentence_count": 10, "article_sentence_count": 308, "time": 28.506877183914185}
+{"id": "plos_778", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3094533284505208, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 31.290003538131714}
+{"id": "plos_778", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1747614542643229, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 35.0875608921051}
+{"id": "plos_778", "model": "gemma3:4b", "condition": "full article", "summac": -0.01752471923828125, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 32.6095187664032}
+{"id": "plos_778", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3045446222478693, "summary_sentence_count": 11, "article_sentence_count": 308, "time": 31.44057583808899}
+{"id": "elife_155", "model": "human", "condition": "reference", "summac": 0.0702676773071289, "summary_sentence_count": 24, "article_sentence_count": 915, "time": 153.22193813323975}
+{"id": "elife_155", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.059095902876420456, "summary_sentence_count": 22, "article_sentence_count": 915, "time": 124.7940788269043}
+{"id": "elife_155", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.40177118210565477, "summary_sentence_count": 21, "article_sentence_count": 915, "time": 132.92610621452332}
+{"id": "elife_155", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2321835472470238, "summary_sentence_count": 21, "article_sentence_count": 915, "time": 145.44158697128296}
+{"id": "elife_155", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.28629503752055924, "summary_sentence_count": 19, "article_sentence_count": 915, "time": 120.80584502220154}
+{"id": "elife_155", "model": "gemma3:4b", "condition": "full article", "summac": -0.27230513723273025, "summary_sentence_count": 19, "article_sentence_count": 915, "time": 113.67938470840454}
+{"id": "elife_155", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.38680066560444076, "summary_sentence_count": 19, "article_sentence_count": 915, "time": 121.92475199699402}
+{"id": "plos_198", "model": "human", "condition": "reference", "summac": 0.15732288360595703, "summary_sentence_count": 8, "article_sentence_count": 242, "time": 15.481704711914062}
+{"id": "plos_198", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.06977488199869791, "summary_sentence_count": 15, "article_sentence_count": 242, "time": 23.954435348510742}
+{"id": "plos_198", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.10121987082741478, "summary_sentence_count": 11, "article_sentence_count": 242, "time": 19.50762629508972}
+{"id": "plos_198", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.18326862041766828, "summary_sentence_count": 13, "article_sentence_count": 242, "time": 20.95959997177124}
+{"id": "plos_198", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.14755803888494318, "summary_sentence_count": 11, "article_sentence_count": 242, "time": 17.90522837638855}
+{"id": "plos_198", "model": "gemma3:4b", "condition": "full article", "summac": 0.021700772372159092, "summary_sentence_count": 11, "article_sentence_count": 242, "time": 18.578717947006226}
+{"id": "plos_198", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2930717468261719, "summary_sentence_count": 10, "article_sentence_count": 242, "time": 20.046624422073364}
+{"id": "elife_217", "model": "human", "condition": "reference", "summac": -0.06957329644097222, "summary_sentence_count": 18, "article_sentence_count": 925, "time": 103.17794728279114}
+{"id": "elife_217", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.3255267333984375, "summary_sentence_count": 25, "article_sentence_count": 925, "time": 131.39061045646667}
+{"id": "elife_217", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.21568824504983836, "summary_sentence_count": 29, "article_sentence_count": 925, "time": 147.06407403945923}
+{"id": "elife_217", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.5035083770751954, "summary_sentence_count": 20, "article_sentence_count": 925, "time": 113.63833212852478}
+{"id": "elife_217", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.13547615382982336, "summary_sentence_count": 23, "article_sentence_count": 925, "time": 127.39694738388062}
+{"id": "elife_217", "model": "gemma3:4b", "condition": "full article", "summac": -0.35645571621981537, "summary_sentence_count": 22, "article_sentence_count": 925, "time": 117.57862567901611}
+{"id": "elife_217", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.24403321115594162, "summary_sentence_count": 19, "article_sentence_count": 925, "time": 112.63432884216309}
+{"id": "plos_735", "model": "human", "condition": "reference", "summac": -0.176361083984375, "summary_sentence_count": 8, "article_sentence_count": 308, "time": 30.05361247062683}
+{"id": "plos_735", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.13206990559895834, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 33.94743466377258}
+{"id": "plos_735", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3163340641902043, "summary_sentence_count": 13, "article_sentence_count": 308, "time": 36.650320053100586}
+{"id": "plos_735", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.22359759990985578, "summary_sentence_count": 13, "article_sentence_count": 308, "time": 37.65124750137329}
+{"id": "plos_735", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.1361236572265625, "summary_sentence_count": 10, "article_sentence_count": 308, "time": 28.65946912765503}
+{"id": "plos_735", "model": "gemma3:4b", "condition": "full article", "summac": -0.16072845458984375, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 34.27585959434509}
+{"id": "plos_735", "model": "gemma3:4b", "condition": "from generated summary", "summac": 0.05959625244140625, "summary_sentence_count": 10, "article_sentence_count": 308, "time": 29.57155966758728}
+{"id": "elife_43", "model": "human", "condition": "reference", "summac": -0.04591017503004808, "summary_sentence_count": 13, "article_sentence_count": 761, "time": 84.76211953163147}
+{"id": "elife_43", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.14165860130673363, "summary_sentence_count": 21, "article_sentence_count": 761, "time": 138.03868556022644}
+{"id": "elife_43", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3982881818498884, "summary_sentence_count": 21, "article_sentence_count": 761, "time": 145.5775909423828}
+{"id": "elife_43", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.345062255859375, "summary_sentence_count": 21, "article_sentence_count": 761, "time": 131.87082147598267}
+{"id": "elife_43", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.2322488082082648, "summary_sentence_count": 19, "article_sentence_count": 761, "time": 128.59576964378357}
+{"id": "elife_43", "model": "gemma3:4b", "condition": "full article", "summac": -0.5333980560302735, "summary_sentence_count": 20, "article_sentence_count": 761, "time": 136.29042863845825}
+{"id": "elife_43", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4860830307006836, "summary_sentence_count": 20, "article_sentence_count": 761, "time": 127.84894704818726}
+{"id": "plos_704", "model": "human", "condition": "reference", "summac": 0.02178955078125, "summary_sentence_count": 12, "article_sentence_count": 359, "time": 37.46092176437378}
+{"id": "plos_704", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.22459272904829544, "summary_sentence_count": 11, "article_sentence_count": 359, "time": 30.942106008529663}
+{"id": "plos_704", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.22497910719651443, "summary_sentence_count": 13, "article_sentence_count": 359, "time": 32.055450201034546}
+{"id": "plos_704", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4382608587091619, "summary_sentence_count": 11, "article_sentence_count": 359, "time": 28.565349817276}
+{"id": "plos_704", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.0537261962890625, "summary_sentence_count": 12, "article_sentence_count": 359, "time": 30.302664041519165}
+{"id": "plos_704", "model": "gemma3:4b", "condition": "full article", "summac": -0.20762507120768228, "summary_sentence_count": 12, "article_sentence_count": 359, "time": 38.688108921051025}
+{"id": "plos_704", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3545074462890625, "summary_sentence_count": 11, "article_sentence_count": 359, "time": 29.368813037872314}
+{"id": "elife_136", "model": "human", "condition": "reference", "summac": -0.041683378673735116, "summary_sentence_count": 21, "article_sentence_count": 199, "time": 38.45807862281799}
+{"id": "elife_136", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.05274818057105655, "summary_sentence_count": 21, "article_sentence_count": 199, "time": 34.104326486587524}
+{"id": "elife_136", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.27057206003289475, "summary_sentence_count": 19, "article_sentence_count": 199, "time": 35.53073573112488}
+{"id": "elife_136", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.34913489932105657, "summary_sentence_count": 21, "article_sentence_count": 199, "time": 44.29285764694214}
+{"id": "elife_136", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.013926054302014802, "summary_sentence_count": 19, "article_sentence_count": 199, "time": 34.73314142227173}
+{"id": "elife_136", "model": "gemma3:4b", "condition": "full article", "summac": -0.2396484375, "summary_sentence_count": 20, "article_sentence_count": 199, "time": 33.219342947006226}
+{"id": "elife_136", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.11337134951636904, "summary_sentence_count": 21, "article_sentence_count": 199, "time": 36.56396436691284}
+{"id": "plos_1236", "model": "human", "condition": "reference", "summac": 0.04632568359375, "summary_sentence_count": 7, "article_sentence_count": 417, "time": 29.363296270370483}
+{"id": "plos_1236", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.45135498046875, "summary_sentence_count": 11, "article_sentence_count": 417, "time": 33.9999885559082}
+{"id": "plos_1236", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.277099609375, "summary_sentence_count": 13, "article_sentence_count": 417, "time": 37.98614144325256}
+{"id": "plos_1236", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.35115966796875, "summary_sentence_count": 10, "article_sentence_count": 417, "time": 32.05285596847534}
+{"id": "plos_1236", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.046910603841145836, "summary_sentence_count": 12, "article_sentence_count": 417, "time": 34.94539976119995}
+{"id": "plos_1236", "model": "gemma3:4b", "condition": "full article", "summac": -0.1833928426106771, "summary_sentence_count": 12, "article_sentence_count": 417, "time": 37.00216507911682}
+{"id": "plos_1236", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.23368003151633523, "summary_sentence_count": 11, "article_sentence_count": 417, "time": 34.68940186500549}
+{"id": "elife_186", "model": "human", "condition": "reference", "summac": -0.20783382913340692, "summary_sentence_count": 23, "article_sentence_count": 593, "time": 106.19026184082031}
+{"id": "elife_186", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2710654518821023, "summary_sentence_count": 22, "article_sentence_count": 593, "time": 109.8081305027008}
+{"id": "elife_186", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.2472698211669922, "summary_sentence_count": 20, "article_sentence_count": 593, "time": 98.81555128097534}
+{"id": "elife_186", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.3098203485662287, "summary_sentence_count": 22, "article_sentence_count": 593, "time": 102.3814492225647}
+{"id": "elife_186", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.20100884688527962, "summary_sentence_count": 19, "article_sentence_count": 593, "time": 97.94820380210876}
+{"id": "elife_186", "model": "gemma3:4b", "condition": "full article", "summac": -0.2691696830417799, "summary_sentence_count": 23, "article_sentence_count": 593, "time": 101.86450028419495}
+{"id": "elife_186", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.40925343831380206, "summary_sentence_count": 21, "article_sentence_count": 593, "time": 95.35554695129395}
+{"id": "plos_541", "model": "human", "condition": "reference", "summac": 0.001208835177951389, "summary_sentence_count": 9, "article_sentence_count": 348, "time": 37.41283321380615}
+{"id": "plos_541", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1964696248372396, "summary_sentence_count": 12, "article_sentence_count": 348, "time": 41.79735088348389}
+{"id": "plos_541", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.4440409342447917, "summary_sentence_count": 12, "article_sentence_count": 348, "time": 36.73701882362366}
+{"id": "plos_541", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2958726149338942, "summary_sentence_count": 13, "article_sentence_count": 348, "time": 38.33658576011658}
+{"id": "plos_541", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3405179110440341, "summary_sentence_count": 11, "article_sentence_count": 348, "time": 36.30762219429016}
+{"id": "plos_541", "model": "gemma3:4b", "condition": "full article", "summac": -0.28249012340198865, "summary_sentence_count": 11, "article_sentence_count": 348, "time": 35.80534791946411}
+{"id": "plos_541", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.2479095458984375, "summary_sentence_count": 10, "article_sentence_count": 348, "time": 34.151254415512085}
+{"id": "elife_62", "model": "human", "condition": "reference", "summac": -0.025283304850260417, "summary_sentence_count": 15, "article_sentence_count": 728, "time": 96.15805840492249}
+{"id": "elife_62", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1336722995923913, "summary_sentence_count": 23, "article_sentence_count": 728, "time": 130.77364993095398}
+{"id": "elife_62", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.22777462005615234, "summary_sentence_count": 24, "article_sentence_count": 728, "time": 134.09541749954224}
+{"id": "elife_62", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.17399978637695312, "summary_sentence_count": 20, "article_sentence_count": 728, "time": 131.3998248577118}
+{"id": "elife_62", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.28676805998149674, "summary_sentence_count": 19, "article_sentence_count": 728, "time": 125.84930753707886}
+{"id": "elife_62", "model": "gemma3:4b", "condition": "full article", "summac": -0.34334524054276316, "summary_sentence_count": 19, "article_sentence_count": 728, "time": 120.92931032180786}
+{"id": "elife_62", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3706477772105824, "summary_sentence_count": 22, "article_sentence_count": 728, "time": 123.07252335548401}
+{"id": "plos_88", "model": "human", "condition": "reference", "summac": -0.281201171875, "summary_sentence_count": 6, "article_sentence_count": 234, "time": 15.150342226028442}
+{"id": "plos_88", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.4058685302734375, "summary_sentence_count": 12, "article_sentence_count": 234, "time": 26.83597993850708}
+{"id": "plos_88", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3210909916804387, "summary_sentence_count": 13, "article_sentence_count": 234, "time": 29.463579177856445}
+{"id": "plos_88", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2789519173758371, "summary_sentence_count": 14, "article_sentence_count": 234, "time": 27.002061128616333}
+{"id": "plos_88", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.320965576171875, "summary_sentence_count": 10, "article_sentence_count": 234, "time": 24.31068754196167}
+{"id": "plos_88", "model": "gemma3:4b", "condition": "full article", "summac": -0.35228220621744794, "summary_sentence_count": 12, "article_sentence_count": 234, "time": 25.113134145736694}
+{"id": "plos_88", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.27806507457386365, "summary_sentence_count": 11, "article_sentence_count": 234, "time": 27.465500593185425}
+{"id": "elife_214", "model": "human", "condition": "reference", "summac": 0.13465118408203125, "summary_sentence_count": 18, "article_sentence_count": 201, "time": 24.10384964942932}
+{"id": "elife_214", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1663191659109933, "summary_sentence_count": 21, "article_sentence_count": 201, "time": 28.71212410926819}
+{"id": "elife_214", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.05151149204799107, "summary_sentence_count": 28, "article_sentence_count": 201, "time": 35.814453125}
+{"id": "elife_214", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2580692291259766, "summary_sentence_count": 20, "article_sentence_count": 201, "time": 27.606993198394775}
+{"id": "elife_214", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.08084507992393092, "summary_sentence_count": 19, "article_sentence_count": 201, "time": 25.192362785339355}
+{"id": "elife_214", "model": "gemma3:4b", "condition": "full article", "summac": -0.0126104736328125, "summary_sentence_count": 25, "article_sentence_count": 201, "time": 30.99280333518982}
+{"id": "elife_214", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.33315410614013674, "summary_sentence_count": 20, "article_sentence_count": 201, "time": 29.359871864318848}
+{"id": "plos_940", "model": "human", "condition": "reference", "summac": -0.04933357238769531, "summary_sentence_count": 8, "article_sentence_count": 107, "time": 8.863141059875488}
+{"id": "plos_940", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.0011869158063616072, "summary_sentence_count": 14, "article_sentence_count": 107, "time": 14.111917734146118}
+{"id": "plos_940", "model": "claude-sonnet-5-5", "condition": "full article", "summac": 0.01621709551130022, "summary_sentence_count": 14, "article_sentence_count": 107, "time": 14.824735879898071}
+{"id": "plos_940", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.13320600069486177, "summary_sentence_count": 13, "article_sentence_count": 107, "time": 13.312822103500366}
+{"id": "plos_940", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.24726104736328125, "summary_sentence_count": 10, "article_sentence_count": 107, "time": 11.447202920913696}
+{"id": "plos_940", "model": "gemma3:4b", "condition": "full article", "summac": -0.1689544677734375, "summary_sentence_count": 10, "article_sentence_count": 107, "time": 12.670589447021484}
+{"id": "plos_940", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.03571955362955729, "summary_sentence_count": 12, "article_sentence_count": 107, "time": 13.176170825958252}
+{"id": "elife_118", "model": "human", "condition": "reference", "summac": -0.14342458624588816, "summary_sentence_count": 19, "article_sentence_count": 1015, "time": 128.75056266784668}
+{"id": "elife_118", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.16862587306810461, "summary_sentence_count": 23, "article_sentence_count": 1015, "time": 152.57815885543823}
+{"id": "elife_118", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.29172481190074573, "summary_sentence_count": 22, "article_sentence_count": 1015, "time": 146.4495668411255}
+{"id": "elife_118", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2038823177939967, "summary_sentence_count": 19, "article_sentence_count": 1015, "time": 175.1409411430359}
+{"id": "elife_118", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.0014776932565789473, "summary_sentence_count": 19, "article_sentence_count": 1015, "time": 115.28224873542786}
+{"id": "elife_118", "model": "gemma3:4b", "condition": "full article", "summac": -0.11573375355113637, "summary_sentence_count": 22, "article_sentence_count": 1015, "time": 133.46641039848328}
+{"id": "elife_118", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.16225272730777138, "summary_sentence_count": 19, "article_sentence_count": 1015, "time": 139.25789833068848}
+{"id": "plos_1098", "model": "human", "condition": "reference", "summac": -0.08146936753216912, "summary_sentence_count": 19, "article_sentence_count": 585, "time": 69.65786910057068}
+{"id": "plos_1098", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.01972198486328125, "summary_sentence_count": 12, "article_sentence_count": 585, "time": 52.00469183921814}
+{"id": "plos_1098", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.08966573079427083, "summary_sentence_count": 12, "article_sentence_count": 585, "time": 53.165788412094116}
+{"id": "plos_1098", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2578770564152644, "summary_sentence_count": 13, "article_sentence_count": 585, "time": 61.289037227630615}
+{"id": "plos_1098", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.07976740056818182, "summary_sentence_count": 11, "article_sentence_count": 585, "time": 61.013941526412964}
+{"id": "plos_1098", "model": "gemma3:4b", "condition": "full article", "summac": -0.19861949573863635, "summary_sentence_count": 11, "article_sentence_count": 585, "time": 52.30323505401611}
+{"id": "plos_1098", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3123529607599432, "summary_sentence_count": 11, "article_sentence_count": 585, "time": 63.41057515144348}
+{"id": "elife_236", "model": "human", "condition": "reference", "summac": -0.11673954554966517, "summary_sentence_count": 14, "article_sentence_count": 994, "time": 97.64376211166382}
+{"id": "elife_236", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.1818642867238898, "summary_sentence_count": 19, "article_sentence_count": 994, "time": 130.1039183139801}
+{"id": "elife_236", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.13603606047453703, "summary_sentence_count": 27, "article_sentence_count": 994, "time": 150.32439541816711}
+{"id": "elife_236", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2410064697265625, "summary_sentence_count": 20, "article_sentence_count": 994, "time": 128.87760519981384}
+{"id": "elife_236", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.06572843852796052, "summary_sentence_count": 19, "article_sentence_count": 994, "time": 121.67424154281616}
+{"id": "elife_236", "model": "gemma3:4b", "condition": "full article", "summac": -0.17642974853515625, "summary_sentence_count": 22, "article_sentence_count": 994, "time": 139.6571273803711}
+{"id": "elife_236", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3114118074115954, "summary_sentence_count": 19, "article_sentence_count": 994, "time": 131.6853609085083}
+{"id": "plos_255", "model": "human", "condition": "reference", "summac": 0.245501708984375, "summary_sentence_count": 10, "article_sentence_count": 271, "time": 25.29025959968567}
+{"id": "plos_255", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.08311038547092015, "summary_sentence_count": 9, "article_sentence_count": 271, "time": 23.54057741165161}
+{"id": "plos_255", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.27811304728190106, "summary_sentence_count": 12, "article_sentence_count": 271, "time": 31.97533392906189}
+{"id": "plos_255", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.17322431291852677, "summary_sentence_count": 14, "article_sentence_count": 271, "time": 33.04685044288635}
+{"id": "plos_255", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.23120533336292615, "summary_sentence_count": 11, "article_sentence_count": 271, "time": 28.589478015899658}
+{"id": "plos_255", "model": "gemma3:4b", "condition": "full article", "summac": -0.20604387919108072, "summary_sentence_count": 12, "article_sentence_count": 271, "time": 30.393253087997437}
+{"id": "plos_255", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.3691931830512153, "summary_sentence_count": 9, "article_sentence_count": 271, "time": 23.66132378578186}
+{"id": "elife_69", "model": "human", "condition": "reference", "summac": -0.05945620329483696, "summary_sentence_count": 23, "article_sentence_count": 727, "time": 135.71119379997253}
+{"id": "elife_69", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.346695556640625, "summary_sentence_count": 25, "article_sentence_count": 727, "time": 133.39575862884521}
+{"id": "elife_69", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.261053466796875, "summary_sentence_count": 20, "article_sentence_count": 727, "time": 120.7451319694519}
+{"id": "elife_69", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.32815466986762154, "summary_sentence_count": 18, "article_sentence_count": 727, "time": 103.89738178253174}
+{"id": "elife_69", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.37461449118221507, "summary_sentence_count": 17, "article_sentence_count": 727, "time": 99.57306241989136}
+{"id": "elife_69", "model": "gemma3:4b", "condition": "full article", "summac": -0.42055310701069076, "summary_sentence_count": 19, "article_sentence_count": 727, "time": 109.00746989250183}
+{"id": "elife_69", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.529258918762207, "summary_sentence_count": 20, "article_sentence_count": 727, "time": 115.16235828399658}
+{"id": "plos_775", "model": "human", "condition": "reference", "summac": 0.029674953884548612, "summary_sentence_count": 9, "article_sentence_count": 198, "time": 19.090285062789917}
+{"id": "plos_775", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.23921312604631698, "summary_sentence_count": 14, "article_sentence_count": 198, "time": 23.33364486694336}
+{"id": "plos_775", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.29161557284268463, "summary_sentence_count": 11, "article_sentence_count": 198, "time": 20.031208753585815}
+{"id": "plos_775", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.2490973839393029, "summary_sentence_count": 13, "article_sentence_count": 198, "time": 23.99248242378235}
+{"id": "plos_775", "model": "gemma3:4b", "condition": "abstract-only", "summac": 0.08492024739583333, "summary_sentence_count": 9, "article_sentence_count": 198, "time": 17.498008966445923}
+{"id": "plos_775", "model": "gemma3:4b", "condition": "full article", "summac": -0.059229532877604164, "summary_sentence_count": 12, "article_sentence_count": 198, "time": 23.513410568237305}
+{"id": "plos_775", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.1276830037434896, "summary_sentence_count": 12, "article_sentence_count": 198, "time": 19.80995273590088}
+{"id": "elife_163", "model": "human", "condition": "reference", "summac": -0.07089124407087054, "summary_sentence_count": 14, "article_sentence_count": 744, "time": 76.9346284866333}
+{"id": "elife_163", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.33171630859375, "summary_sentence_count": 25, "article_sentence_count": 744, "time": 123.3364589214325}
+{"id": "elife_163", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.339140291567202, "summary_sentence_count": 27, "article_sentence_count": 744, "time": 131.92032551765442}
+{"id": "elife_163", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.35358428955078125, "summary_sentence_count": 22, "article_sentence_count": 744, "time": 118.29519367218018}
+{"id": "elife_163", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.31475729691354853, "summary_sentence_count": 19, "article_sentence_count": 744, "time": 101.97819519042969}
+{"id": "elife_163", "model": "gemma3:4b", "condition": "full article", "summac": -0.4284932989823191, "summary_sentence_count": 19, "article_sentence_count": 744, "time": 104.99592876434326}
+{"id": "elife_163", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4307048631751019, "summary_sentence_count": 23, "article_sentence_count": 744, "time": 117.83787512779236}
+{"id": "plos_161", "model": "human", "condition": "reference", "summac": 0.030279541015625, "summary_sentence_count": 5, "article_sentence_count": 188, "time": 9.688199043273926}
+{"id": "plos_161", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.2793801047585227, "summary_sentence_count": 11, "article_sentence_count": 188, "time": 18.382498741149902}
+{"id": "plos_161", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3032899336381392, "summary_sentence_count": 11, "article_sentence_count": 188, "time": 18.175685167312622}
+{"id": "plos_161", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.36869176228841144, "summary_sentence_count": 12, "article_sentence_count": 188, "time": 19.57965874671936}
+{"id": "plos_161", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.08353215997869318, "summary_sentence_count": 11, "article_sentence_count": 188, "time": 18.238418340682983}
+{"id": "plos_161", "model": "gemma3:4b", "condition": "full article", "summac": -0.24374961853027344, "summary_sentence_count": 12, "article_sentence_count": 188, "time": 20.59855556488037}
+{"id": "plos_161", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.31783294677734375, "summary_sentence_count": 12, "article_sentence_count": 188, "time": 19.296512842178345}
+{"id": "elife_176", "model": "human", "condition": "reference", "summac": 0.08301889328729539, "summary_sentence_count": 21, "article_sentence_count": 388, "time": 62.34311771392822}
+{"id": "elife_176", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.04442596435546875, "summary_sentence_count": 24, "article_sentence_count": 388, "time": 65.22376251220703}
+{"id": "elife_176", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.24557564475319602, "summary_sentence_count": 22, "article_sentence_count": 388, "time": 60.30300688743591}
+{"id": "elife_176", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.29782249813988093, "summary_sentence_count": 21, "article_sentence_count": 388, "time": 61.138264656066895}
+{"id": "elife_176", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.15982128324962797, "summary_sentence_count": 21, "article_sentence_count": 388, "time": 57.03827095031738}
+{"id": "elife_176", "model": "gemma3:4b", "condition": "full article", "summac": 0.004283360072544643, "summary_sentence_count": 21, "article_sentence_count": 388, "time": 57.89004397392273}
+{"id": "elife_176", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.1873626708984375, "summary_sentence_count": 22, "article_sentence_count": 388, "time": 60.57164716720581}
+{"id": "plos_1130", "model": "human", "condition": "reference", "summac": 0.11626052856445312, "summary_sentence_count": 8, "article_sentence_count": 413, "time": 31.597132682800293}
+{"id": "plos_1130", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": 0.06425258091517858, "summary_sentence_count": 14, "article_sentence_count": 413, "time": 43.63860535621643}
+{"id": "plos_1130", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.11628941127232142, "summary_sentence_count": 14, "article_sentence_count": 413, "time": 41.02887439727783}
+{"id": "plos_1130", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.24079677036830358, "summary_sentence_count": 14, "article_sentence_count": 413, "time": 44.290650606155396}
+{"id": "plos_1130", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.06935373942057292, "summary_sentence_count": 12, "article_sentence_count": 413, "time": 39.141051054000854}
+{"id": "plos_1130", "model": "gemma3:4b", "condition": "full article", "summac": -0.024775187174479168, "summary_sentence_count": 12, "article_sentence_count": 413, "time": 39.32145881652832}
+{"id": "plos_1130", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.05982555042613636, "summary_sentence_count": 11, "article_sentence_count": 413, "time": 37.83966398239136}
+{"id": "elife_142", "model": "human", "condition": "reference", "summac": -0.17604713439941405, "summary_sentence_count": 21, "article_sentence_count": 358, "time": 50.616941690444946}
+{"id": "elife_142", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.42946806408110116, "summary_sentence_count": 21, "article_sentence_count": 358, "time": 50.84772086143494}
+{"id": "elife_142", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3826436581818954, "summary_sentence_count": 23, "article_sentence_count": 358, "time": 49.70441508293152}
+{"id": "elife_142", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4042376563662574, "summary_sentence_count": 21, "article_sentence_count": 358, "time": 58.42384099960327}
+{"id": "elife_142", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.25734710693359375, "summary_sentence_count": 21, "article_sentence_count": 358, "time": 47.56987380981445}
+{"id": "elife_142", "model": "gemma3:4b", "condition": "full article", "summac": -0.37172068720278534, "summary_sentence_count": 23, "article_sentence_count": 358, "time": 55.46432852745056}
+{"id": "elife_142", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.4013662792387463, "summary_sentence_count": 21, "article_sentence_count": 358, "time": 48.46647500991821}
+{"id": "plos_600", "model": "human", "condition": "reference", "summac": 0.043148585728236606, "summary_sentence_count": 7, "article_sentence_count": 123, "time": 8.456856966018677}
+{"id": "plos_600", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.16214810884915865, "summary_sentence_count": 13, "article_sentence_count": 123, "time": 11.6943519115448}
+{"id": "plos_600", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.15947977701822916, "summary_sentence_count": 12, "article_sentence_count": 123, "time": 10.918423175811768}
+{"id": "plos_600", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4138981212269176, "summary_sentence_count": 11, "article_sentence_count": 123, "time": 9.96135926246643}
+{"id": "plos_600", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.050520676832932696, "summary_sentence_count": 13, "article_sentence_count": 123, "time": 13.028273344039917}
+{"id": "plos_600", "model": "gemma3:4b", "condition": "full article", "summac": -0.002049128214518229, "summary_sentence_count": 12, "article_sentence_count": 123, "time": 12.029428958892822}
+{"id": "plos_600", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.13155619303385416, "summary_sentence_count": 12, "article_sentence_count": 123, "time": 11.19092321395874}
+{"id": "elife_56", "model": "human", "condition": "reference", "summac": -0.18310139973958334, "summary_sentence_count": 15, "article_sentence_count": 839, "time": 245.72310161590576}
+{"id": "elife_56", "model": "claude-sonnet-5-5", "condition": "abstract-only", "summac": -0.23849354619565216, "summary_sentence_count": 23, "article_sentence_count": 839, "time": 426.7430257797241}
+{"id": "elife_56", "model": "claude-sonnet-5-5", "condition": "full article", "summac": -0.3460089365641276, "summary_sentence_count": 24, "article_sentence_count": 839, "time": 284.9776780605316}
+{"id": "elife_56", "model": "claude-sonnet-5-5", "condition": "from generated summary", "summac": -0.4257114955357143, "summary_sentence_count": 21, "article_sentence_count": 839, "time": 269.02474451065063}
+{"id": "elife_56", "model": "gemma3:4b", "condition": "abstract-only", "summac": -0.3356347335012336, "summary_sentence_count": 19, "article_sentence_count": 839, "time": 271.8628125190735}
+{"id": "elife_56", "model": "gemma3:4b", "condition": "full article", "summac": -0.36142787933349607, "summary_sentence_count": 20, "article_sentence_count": 839, "time": 264.0948030948639}
+{"id": "elife_56", "model": "gemma3:4b", "condition": "from generated summary", "summac": -0.30831729664522056, "summary_sentence_count": 17, "article_sentence_count": 839, "time": 274.6605613231659}
+{"id": "plos_1309", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.28955665001502406, "summary_sentence_count": 13, "article_sentence_count": 239, "time": 38.84956669807434}
+{"id": "plos_1309", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.13120714823404947, "summary_sentence_count": 12, "article_sentence_count": 239, "time": 33.08989691734314}
+{"id": "elife_212", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1920440673828125, "summary_sentence_count": 10, "article_sentence_count": 445, "time": 39.97811961174011}
+{"id": "elife_212", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.13994312286376953, "summary_sentence_count": 8, "article_sentence_count": 445, "time": 143.9553942680359}
+{"id": "plos_228", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.47646956010298297, "summary_sentence_count": 11, "article_sentence_count": 529, "time": 60.39545035362244}
+{"id": "plos_228", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.4599761962890625, "summary_sentence_count": 12, "article_sentence_count": 529, "time": 53.679388999938965}
+{"id": "elife_160", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.23221588134765625, "summary_sentence_count": 6, "article_sentence_count": 624, "time": 43.48592686653137}
+{"id": "elife_160", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.1376495361328125, "summary_sentence_count": 8, "article_sentence_count": 624, "time": 42.38657903671265}
+{"id": "plos_51", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3601995614858774, "summary_sentence_count": 13, "article_sentence_count": 308, "time": 43.657557010650635}
+{"id": "plos_51", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.173565673828125, "summary_sentence_count": 10, "article_sentence_count": 308, "time": 36.0865159034729}
+{"id": "elife_158", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.09665679931640625, "summary_sentence_count": 8, "article_sentence_count": 328, "time": 28.1442232131958}
+{"id": "elife_158", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.09434890747070312, "summary_sentence_count": 8, "article_sentence_count": 328, "time": 25.25679349899292}
+{"id": "plos_563", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.30501683553059894, "summary_sentence_count": 12, "article_sentence_count": 252, "time": 31.139177083969116}
+{"id": "plos_563", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2558815696022727, "summary_sentence_count": 11, "article_sentence_count": 252, "time": 28.930729150772095}
+{"id": "elife_226", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3058437771267361, "summary_sentence_count": 9, "article_sentence_count": 387, "time": 32.97818088531494}
+{"id": "elife_226", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.082598876953125, "summary_sentence_count": 10, "article_sentence_count": 387, "time": 32.71115565299988}
+{"id": "plos_501", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.32056024339463973, "summary_sentence_count": 18, "article_sentence_count": 422, "time": 62.47922420501709}
+{"id": "plos_501", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.27360950816761365, "summary_sentence_count": 11, "article_sentence_count": 422, "time": 52.05817794799805}
+{"id": "elife_220", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3470001220703125, "summary_sentence_count": 8, "article_sentence_count": 874, "time": 70.52361059188843}
+{"id": "elife_220", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.3785029820033482, "summary_sentence_count": 7, "article_sentence_count": 874, "time": 48.39222240447998}
+{"id": "plos_457", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.21118818010602677, "summary_sentence_count": 14, "article_sentence_count": 319, "time": 194.61048221588135}
+{"id": "plos_457", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.048735555013020834, "summary_sentence_count": 15, "article_sentence_count": 319, "time": 184.697003364563}
+{"id": "elife_92", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.44513511657714844, "summary_sentence_count": 8, "article_sentence_count": 558, "time": 45.25244092941284}
+{"id": "elife_92", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.39337730407714844, "summary_sentence_count": 8, "article_sentence_count": 558, "time": 42.06525015830994}
+{"id": "plos_285", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.20069026947021484, "summary_sentence_count": 16, "article_sentence_count": 177, "time": 32.80434060096741}
+{"id": "plos_285", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.10998280843098958, "summary_sentence_count": 12, "article_sentence_count": 177, "time": 24.482937574386597}
+{"id": "elife_147", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.5646983555385044, "summary_sentence_count": 7, "article_sentence_count": 806, "time": 59.843538761138916}
+{"id": "elife_147", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.4319627549913194, "summary_sentence_count": 9, "article_sentence_count": 806, "time": 53.3617959022522}
+{"id": "plos_209", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.18549397786458333, "summary_sentence_count": 15, "article_sentence_count": 267, "time": 44.44170904159546}
+{"id": "plos_209", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.08202171325683594, "summary_sentence_count": 12, "article_sentence_count": 267, "time": 33.55403280258179}
+{"id": "elife_49", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.47574276394314235, "summary_sentence_count": 9, "article_sentence_count": 388, "time": 37.64309239387512}
+{"id": "elife_49", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.043111165364583336, "summary_sentence_count": 9, "article_sentence_count": 388, "time": 28.517898082733154}
+{"id": "plos_1116", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.15716147422790527, "summary_sentence_count": 16, "article_sentence_count": 210, "time": 35.555880069732666}
+{"id": "plos_1116", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.022374471028645832, "summary_sentence_count": 12, "article_sentence_count": 210, "time": 25.34737229347229}
+{"id": "elife_180", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.14886474609375, "summary_sentence_count": 7, "article_sentence_count": 660, "time": 59.24459791183472}
+{"id": "elife_180", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.4067878723144531, "summary_sentence_count": 8, "article_sentence_count": 660, "time": 50.25897932052612}
+{"id": "plos_178", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": 0.08617046901157924, "summary_sentence_count": 14, "article_sentence_count": 143, "time": 17.93151569366455}
+{"id": "plos_178", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.07929452260335286, "summary_sentence_count": 12, "article_sentence_count": 143, "time": 12.133007049560547}
+{"id": "elife_17", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2513359917534722, "summary_sentence_count": 9, "article_sentence_count": 862, "time": 80.12796068191528}
+{"id": "elife_17", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.08766004774305555, "summary_sentence_count": 9, "article_sentence_count": 862, "time": 67.73028588294983}
+{"id": "plos_1209", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1515424092610677, "summary_sentence_count": 15, "article_sentence_count": 369, "time": 64.59372544288635}
+{"id": "plos_1209", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.14774431501116073, "summary_sentence_count": 14, "article_sentence_count": 369, "time": 55.13256072998047}
+{"id": "elife_11", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.087896728515625, "summary_sentence_count": 10, "article_sentence_count": 317, "time": 35.367809772491455}
+{"id": "elife_11", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.3397303989955357, "summary_sentence_count": 7, "article_sentence_count": 317, "time": 23.76766061782837}
+{"id": "plos_864", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.06330210367838542, "summary_sentence_count": 15, "article_sentence_count": 287, "time": 50.718337297439575}
+{"id": "plos_864", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.09954279119318182, "summary_sentence_count": 11, "article_sentence_count": 287, "time": 44.157278060913086}
+{"id": "elife_169", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.21572113037109375, "summary_sentence_count": 11, "article_sentence_count": 993, "time": 94.1451165676117}
+{"id": "elife_169", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.0587005615234375, "summary_sentence_count": 8, "article_sentence_count": 993, "time": 69.0796446800232}
+{"id": "plos_65", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.27227078951322115, "summary_sentence_count": 13, "article_sentence_count": 284, "time": 187.35433650016785}
+{"id": "plos_65", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.22181871202256945, "summary_sentence_count": 9, "article_sentence_count": 284, "time": 178.5382215976715}
+{"id": "elife_58", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.06101771763392857, "summary_sentence_count": 7, "article_sentence_count": 318, "time": 27.611867427825928}
+{"id": "elife_58", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.2529975043402778, "summary_sentence_count": 9, "article_sentence_count": 318, "time": 35.04449772834778}
+{"id": "plos_61", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.26372019449869794, "summary_sentence_count": 12, "article_sentence_count": 229, "time": 151.86778688430786}
+{"id": "plos_61", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.06450861150568182, "summary_sentence_count": 11, "article_sentence_count": 229, "time": 34.59689402580261}
+{"id": "elife_197", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.10767822265625, "summary_sentence_count": 10, "article_sentence_count": 950, "time": 404.24854707717896}
+{"id": "elife_197", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.28894478934151785, "summary_sentence_count": 7, "article_sentence_count": 950, "time": 363.942759513855}
+{"id": "plos_191", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3018742879231771, "summary_sentence_count": 15, "article_sentence_count": 268, "time": 47.588319301605225}
+{"id": "plos_191", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.28119483360877406, "summary_sentence_count": 13, "article_sentence_count": 268, "time": 34.14748406410217}
+{"id": "elife_74", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2607841491699219, "summary_sentence_count": 8, "article_sentence_count": 455, "time": 39.30020523071289}
+{"id": "elife_74", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.10692681206597222, "summary_sentence_count": 9, "article_sentence_count": 455, "time": 32.80737066268921}
+{"id": "plos_447", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.23026934537020596, "summary_sentence_count": 11, "article_sentence_count": 401, "time": 166.8828272819519}
+{"id": "plos_447", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2348656287560096, "summary_sentence_count": 13, "article_sentence_count": 401, "time": 55.110777139663696}
+{"id": "elife_20", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2025937167080966, "summary_sentence_count": 11, "article_sentence_count": 1187, "time": 76.5123929977417}
+{"id": "elife_20", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.088775634765625, "summary_sentence_count": 9, "article_sentence_count": 1187, "time": 67.84818744659424}
+{"id": "plos_476", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.20716985066731772, "summary_sentence_count": 12, "article_sentence_count": 226, "time": 21.070937156677246}
+{"id": "plos_476", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.06673490084134616, "summary_sentence_count": 13, "article_sentence_count": 226, "time": 21.165249347686768}
+{"id": "elife_218", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.20833518288352273, "summary_sentence_count": 11, "article_sentence_count": 1466, "time": 261.5935547351837}
+{"id": "elife_218", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.32881317138671873, "summary_sentence_count": 10, "article_sentence_count": 1466, "time": 262.0938808917999}
+{"id": "plos_1034", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1779350867638221, "summary_sentence_count": 13, "article_sentence_count": 262, "time": 43.21030592918396}
+{"id": "plos_1034", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.35152376615084135, "summary_sentence_count": 13, "article_sentence_count": 262, "time": 32.09355092048645}
+{"id": "elife_59", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.21093241373697916, "summary_sentence_count": 9, "article_sentence_count": 701, "time": 79.4547348022461}
+{"id": "elife_59", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.07093641493055555, "summary_sentence_count": 9, "article_sentence_count": 701, "time": 68.83261942863464}
+{"id": "plos_1232", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.25130780537923175, "summary_sentence_count": 12, "article_sentence_count": 269, "time": 41.357672691345215}
+{"id": "plos_1232", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.21466064453125, "summary_sentence_count": 10, "article_sentence_count": 269, "time": 29.38705062866211}
+{"id": "elife_221", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.18672264946831596, "summary_sentence_count": 9, "article_sentence_count": 264, "time": 23.853062629699707}
+{"id": "elife_221", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.09368896484375, "summary_sentence_count": 8, "article_sentence_count": 264, "time": 19.47853660583496}
+{"id": "plos_54", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.01061718280498798, "summary_sentence_count": 13, "article_sentence_count": 228, "time": 27.891409635543823}
+{"id": "plos_54", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.10237591083233173, "summary_sentence_count": 13, "article_sentence_count": 228, "time": 32.74124002456665}
+{"id": "elife_25", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1504482693142361, "summary_sentence_count": 9, "article_sentence_count": 439, "time": 36.540493965148926}
+{"id": "elife_25", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.060323079427083336, "summary_sentence_count": 9, "article_sentence_count": 439, "time": 32.87338066101074}
+{"id": "plos_1149", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.22698035606971154, "summary_sentence_count": 13, "article_sentence_count": 363, "time": 187.65014052391052}
+{"id": "plos_1149", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.14719097430889422, "summary_sentence_count": 13, "article_sentence_count": 363, "time": 165.87700533866882}
+{"id": "elife_97", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.42292213439941406, "summary_sentence_count": 8, "article_sentence_count": 992, "time": 87.97418880462646}
+{"id": "elife_97", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.12883649553571427, "summary_sentence_count": 7, "article_sentence_count": 992, "time": 72.0244927406311}
+{"id": "plos_407", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.13472900390625, "summary_sentence_count": 15, "article_sentence_count": 267, "time": 47.9457643032074}
+{"id": "plos_407", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.39899591299203724, "summary_sentence_count": 13, "article_sentence_count": 267, "time": 33.19201707839966}
+{"id": "elife_71", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.270721435546875, "summary_sentence_count": 9, "article_sentence_count": 704, "time": 41.70743799209595}
+{"id": "elife_71", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.06977653503417969, "summary_sentence_count": 8, "article_sentence_count": 704, "time": 39.231568574905396}
+{"id": "plos_1330", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2814280192057292, "summary_sentence_count": 12, "article_sentence_count": 361, "time": 44.16411471366882}
+{"id": "plos_1330", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.11004130045572917, "summary_sentence_count": 12, "article_sentence_count": 361, "time": 38.79723048210144}
+{"id": "elife_116", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3529144287109375, "summary_sentence_count": 10, "article_sentence_count": 896, "time": 74.86424279212952}
+{"id": "elife_116", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.027762413024902344, "summary_sentence_count": 8, "article_sentence_count": 896, "time": 62.86579704284668}
+{"id": "plos_859", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.09580516815185547, "summary_sentence_count": 16, "article_sentence_count": 162, "time": 26.928722858428955}
+{"id": "plos_859", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.06837324662642046, "summary_sentence_count": 11, "article_sentence_count": 162, "time": 16.08950424194336}
+{"id": "elife_162", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.09435272216796875, "summary_sentence_count": 10, "article_sentence_count": 379, "time": 38.85682702064514}
+{"id": "elife_162", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.186737060546875, "summary_sentence_count": 8, "article_sentence_count": 379, "time": 36.56174921989441}
+{"id": "plos_451", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2672119140625, "summary_sentence_count": 14, "article_sentence_count": 501, "time": 69.81302213668823}
+{"id": "plos_451", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.1866020789513221, "summary_sentence_count": 13, "article_sentence_count": 501, "time": 58.38150644302368}
+{"id": "elife_213", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.5409622192382812, "summary_sentence_count": 8, "article_sentence_count": 786, "time": 165.36554336547852}
+{"id": "elife_213", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.4236636691623264, "summary_sentence_count": 9, "article_sentence_count": 786, "time": 177.0984661579132}
+{"id": "plos_919", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.13493728637695312, "summary_sentence_count": 12, "article_sentence_count": 184, "time": 29.087055921554565}
+{"id": "plos_919", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2641204833984375, "summary_sentence_count": 10, "article_sentence_count": 184, "time": 23.637123584747314}
+{"id": "elife_93", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3285047743055556, "summary_sentence_count": 9, "article_sentence_count": 405, "time": 44.637404918670654}
+{"id": "elife_93", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.1611328125, "summary_sentence_count": 8, "article_sentence_count": 405, "time": 36.6571900844574}
+{"id": "plos_1206", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.031330108642578125, "summary_sentence_count": 14, "article_sentence_count": 161, "time": 24.1856210231781}
+{"id": "plos_1206", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.011204112659801136, "summary_sentence_count": 11, "article_sentence_count": 161, "time": 16.926311016082764}
+{"id": "elife_41", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.25113677978515625, "summary_sentence_count": 8, "article_sentence_count": 447, "time": 26.083558559417725}
+{"id": "elife_41", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2413397894965278, "summary_sentence_count": 9, "article_sentence_count": 447, "time": 27.61431574821472}
+{"id": "plos_569", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3283407037908381, "summary_sentence_count": 11, "article_sentence_count": 94, "time": 13.3245689868927}
+{"id": "plos_569", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.01682489568536932, "summary_sentence_count": 11, "article_sentence_count": 94, "time": 12.000109195709229}
+{"id": "elife_94", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.24201795789930555, "summary_sentence_count": 9, "article_sentence_count": 800, "time": 65.1100857257843}
+{"id": "elife_94", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.31937408447265625, "summary_sentence_count": 8, "article_sentence_count": 800, "time": 50.761815309524536}
+{"id": "plos_13", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": 0.09606692665501644, "summary_sentence_count": 19, "article_sentence_count": 176, "time": 37.74749827384949}
+{"id": "plos_13", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.07205899556477864, "summary_sentence_count": 12, "article_sentence_count": 176, "time": 27.693350553512573}
+{"id": "elife_90", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.385943603515625, "summary_sentence_count": 10, "article_sentence_count": 410, "time": 34.57330393791199}
+{"id": "elife_90", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.24326515197753906, "summary_sentence_count": 8, "article_sentence_count": 410, "time": 30.377071142196655}
+{"id": "plos_326", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.27787017822265625, "summary_sentence_count": 14, "article_sentence_count": 543, "time": 60.54147934913635}
+{"id": "plos_326", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.22614699143629807, "summary_sentence_count": 13, "article_sentence_count": 543, "time": 54.15114879608154}
+{"id": "elife_53", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.48140478134155273, "summary_sentence_count": 8, "article_sentence_count": 550, "time": 40.2983672618866}
+{"id": "elife_53", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.3103705512152778, "summary_sentence_count": 9, "article_sentence_count": 550, "time": 39.74831223487854}
+{"id": "plos_865", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": 0.0010395050048828125, "summary_sentence_count": 18, "article_sentence_count": 124, "time": 479.9795105457306}
+{"id": "plos_865", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2693023681640625, "summary_sentence_count": 12, "article_sentence_count": 124, "time": 172.16272950172424}
+{"id": "elife_171", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.0100921630859375, "summary_sentence_count": 10, "article_sentence_count": 470, "time": 41.729472398757935}
+{"id": "elife_171", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.0763888888888889, "summary_sentence_count": 9, "article_sentence_count": 470, "time": 32.18773055076599}
+{"id": "plos_696", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3018063631924716, "summary_sentence_count": 11, "article_sentence_count": 389, "time": 42.51966738700867}
+{"id": "plos_696", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.07375890558416193, "summary_sentence_count": 11, "article_sentence_count": 389, "time": 40.24016785621643}
+{"id": "elife_68", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.419573974609375, "summary_sentence_count": 10, "article_sentence_count": 562, "time": 70.83914279937744}
+{"id": "elife_68", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.451202392578125, "summary_sentence_count": 7, "article_sentence_count": 562, "time": 46.83693790435791}
+{"id": "plos_318", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3036041259765625, "summary_sentence_count": 15, "article_sentence_count": 268, "time": 42.553213119506836}
+{"id": "plos_318", "model": "gemma3:4b", "condition": "tech intermediate", "summac": 0.059312300248579544, "summary_sentence_count": 11, "article_sentence_count": 268, "time": 28.620100021362305}
+{"id": "elife_179", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.462738037109375, "summary_sentence_count": 10, "article_sentence_count": 705, "time": 54.546475887298584}
+{"id": "elife_179", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.14743804931640625, "summary_sentence_count": 8, "article_sentence_count": 705, "time": 40.75022101402283}
+{"id": "plos_440", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.24729097806490385, "summary_sentence_count": 13, "article_sentence_count": 303, "time": 47.49303960800171}
+{"id": "plos_440", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.17321014404296875, "summary_sentence_count": 12, "article_sentence_count": 303, "time": 35.09992432594299}
+{"id": "elife_174", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3056449890136719, "summary_sentence_count": 8, "article_sentence_count": 500, "time": 43.057244062423706}
+{"id": "elife_174", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.0703921847873264, "summary_sentence_count": 9, "article_sentence_count": 500, "time": 40.76514649391174}
+{"id": "plos_689", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.20836588541666667, "summary_sentence_count": 15, "article_sentence_count": 289, "time": 33.20555281639099}
+{"id": "plos_689", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2459654374556108, "summary_sentence_count": 11, "article_sentence_count": 289, "time": 27.94464135169983}
+{"id": "elife_165", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2668779161241319, "summary_sentence_count": 9, "article_sentence_count": 656, "time": 51.708331823349}
+{"id": "elife_165", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.13431803385416666, "summary_sentence_count": 9, "article_sentence_count": 656, "time": 36.78220820426941}
+{"id": "plos_189", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1188812255859375, "summary_sentence_count": 14, "article_sentence_count": 381, "time": 53.380876779556274}
+{"id": "plos_189", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.17036946614583334, "summary_sentence_count": 12, "article_sentence_count": 381, "time": 50.40241622924805}
+{"id": "elife_18", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.035923004150390625, "summary_sentence_count": 8, "article_sentence_count": 450, "time": 37.945441484451294}
+{"id": "elife_18", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.04826524522569445, "summary_sentence_count": 9, "article_sentence_count": 450, "time": 34.46641778945923}
+{"id": "plos_778", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2576255798339844, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 40.26065373420715}
+{"id": "plos_778", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.049172834916548294, "summary_sentence_count": 11, "article_sentence_count": 308, "time": 34.52177143096924}
+{"id": "elife_155", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.05155029296875, "summary_sentence_count": 10, "article_sentence_count": 915, "time": 63.17028594017029}
+{"id": "elife_155", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.0876617431640625, "summary_sentence_count": 8, "article_sentence_count": 915, "time": 54.63778614997864}
+{"id": "plos_198", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.20978370079627404, "summary_sentence_count": 13, "article_sentence_count": 242, "time": 28.507245302200317}
+{"id": "plos_198", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.28650665283203125, "summary_sentence_count": 12, "article_sentence_count": 242, "time": 30.21618938446045}
+{"id": "elife_217", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.44934539794921874, "summary_sentence_count": 10, "article_sentence_count": 925, "time": 66.99241161346436}
+{"id": "elife_217", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.34731619698660715, "summary_sentence_count": 7, "article_sentence_count": 925, "time": 42.91786456108093}
+{"id": "plos_735", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.08324323381696429, "summary_sentence_count": 14, "article_sentence_count": 308, "time": 56.23151183128357}
+{"id": "plos_735", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.06357574462890625, "summary_sentence_count": 12, "article_sentence_count": 308, "time": 42.07118105888367}
+{"id": "elife_43", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3705131530761719, "summary_sentence_count": 10, "article_sentence_count": 761, "time": 68.0414867401123}
+{"id": "elife_43", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2590370178222656, "summary_sentence_count": 8, "article_sentence_count": 761, "time": 59.815195083618164}
+{"id": "plos_704", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.11148540790264423, "summary_sentence_count": 13, "article_sentence_count": 359, "time": 46.809544801712036}
+{"id": "plos_704", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.3297441922701322, "summary_sentence_count": 13, "article_sentence_count": 359, "time": 39.411622762680054}
+{"id": "elife_136", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.20898056030273438, "summary_sentence_count": 7, "article_sentence_count": 199, "time": 18.54412531852722}
+{"id": "elife_136", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.1318960189819336, "summary_sentence_count": 8, "article_sentence_count": 199, "time": 16.439616680145264}
+{"id": "plos_1236", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.31038055419921873, "summary_sentence_count": 15, "article_sentence_count": 417, "time": 57.46415066719055}
+{"id": "plos_1236", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.14892196655273438, "summary_sentence_count": 12, "article_sentence_count": 417, "time": 40.713584661483765}
+{"id": "elife_186", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.3084144592285156, "summary_sentence_count": 8, "article_sentence_count": 593, "time": 44.93964099884033}
+{"id": "elife_186", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.32409191131591797, "summary_sentence_count": 8, "article_sentence_count": 593, "time": 44.962790727615356}
+{"id": "plos_541", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.09495951334635416, "summary_sentence_count": 15, "article_sentence_count": 348, "time": 66.11669921875}
+{"id": "plos_541", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.09102838689630682, "summary_sentence_count": 11, "article_sentence_count": 348, "time": 52.29504466056824}
+{"id": "elife_62", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.12266370985243055, "summary_sentence_count": 9, "article_sentence_count": 728, "time": 75.80589151382446}
+{"id": "elife_62", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.0877109103732639, "summary_sentence_count": 9, "article_sentence_count": 728, "time": 61.85682654380798}
+{"id": "plos_88", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2763666425432478, "summary_sentence_count": 14, "article_sentence_count": 234, "time": 36.484548807144165}
+{"id": "plos_88", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.3093740289861506, "summary_sentence_count": 11, "article_sentence_count": 234, "time": 31.783958911895752}
+{"id": "elife_214", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2476491928100586, "summary_sentence_count": 8, "article_sentence_count": 201, "time": 16.814010858535767}
+{"id": "elife_214", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.118756103515625, "summary_sentence_count": 10, "article_sentence_count": 201, "time": 16.32008171081543}
+{"id": "plos_940", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.08014117970186121, "summary_sentence_count": 17, "article_sentence_count": 107, "time": 21.97039222717285}
+{"id": "plos_940", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.22952027754350143, "summary_sentence_count": 11, "article_sentence_count": 107, "time": 14.204829931259155}
+{"id": "elife_118", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1074462890625, "summary_sentence_count": 10, "article_sentence_count": 1015, "time": 79.84515070915222}
+{"id": "elife_118", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.22657203674316406, "summary_sentence_count": 8, "article_sentence_count": 1015, "time": 57.07208037376404}
+{"id": "plos_1098", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2684353099149816, "summary_sentence_count": 17, "article_sentence_count": 585, "time": 94.6956787109375}
+{"id": "plos_1098", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.1505561241736779, "summary_sentence_count": 13, "article_sentence_count": 585, "time": 70.09536695480347}
+{"id": "elife_236", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.43458251953125, "summary_sentence_count": 10, "article_sentence_count": 994, "time": 78.38452816009521}
+{"id": "elife_236", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.5294102260044643, "summary_sentence_count": 7, "article_sentence_count": 994, "time": 58.281928062438965}
+{"id": "plos_255", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.11077451705932617, "summary_sentence_count": 16, "article_sentence_count": 271, "time": 49.31467318534851}
+{"id": "plos_255", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.17662987342247596, "summary_sentence_count": 13, "article_sentence_count": 271, "time": 35.15655255317688}
+{"id": "elife_69", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.320452880859375, "summary_sentence_count": 10, "article_sentence_count": 727, "time": 65.25223731994629}
+{"id": "elife_69", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.41689300537109375, "summary_sentence_count": 8, "article_sentence_count": 727, "time": 55.2921941280365}
+{"id": "plos_775", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.049523353576660156, "summary_sentence_count": 16, "article_sentence_count": 198, "time": 28.4099702835083}
+{"id": "plos_775", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.20264141376201922, "summary_sentence_count": 13, "article_sentence_count": 198, "time": 22.826481342315674}
+{"id": "elife_163", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.4770517349243164, "summary_sentence_count": 8, "article_sentence_count": 744, "time": 49.76629829406738}
+{"id": "elife_163", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.10718994140625, "summary_sentence_count": 10, "article_sentence_count": 744, "time": 52.964070320129395}
+{"id": "plos_161", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.24257835975060096, "summary_sentence_count": 13, "article_sentence_count": 188, "time": 23.461471796035767}
+{"id": "plos_161", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.13581143892728365, "summary_sentence_count": 13, "article_sentence_count": 188, "time": 22.986623525619507}
+{"id": "elife_176", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2475797865125868, "summary_sentence_count": 9, "article_sentence_count": 388, "time": 32.477372884750366}
+{"id": "elife_176", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.11249457465277778, "summary_sentence_count": 9, "article_sentence_count": 388, "time": 28.849753379821777}
+{"id": "plos_1130", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.1471242904663086, "summary_sentence_count": 16, "article_sentence_count": 413, "time": 75.42097663879395}
+{"id": "plos_1130", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.09656700721153846, "summary_sentence_count": 13, "article_sentence_count": 413, "time": 49.09193730354309}
+{"id": "elife_142", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.2413339614868164, "summary_sentence_count": 8, "article_sentence_count": 358, "time": 25.218350172042847}
+{"id": "elife_142", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.26837242974175346, "summary_sentence_count": 9, "article_sentence_count": 358, "time": 30.784076929092407}
+{"id": "plos_600", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.383792241414388, "summary_sentence_count": 12, "article_sentence_count": 123, "time": 15.661978483200073}
+{"id": "plos_600", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.051197052001953125, "summary_sentence_count": 12, "article_sentence_count": 123, "time": 13.45276951789856}
+{"id": "elife_56", "model": "claude-sonnet-5-5", "condition": "tech intermediate", "summac": -0.5094854181463068, "summary_sentence_count": 11, "article_sentence_count": 839, "time": 219.83383536338806}
+{"id": "elife_56", "model": "gemma3:4b", "condition": "tech intermediate", "summac": -0.2179802788628472, "summary_sentence_count": 9, "article_sentence_count": 839, "time": 208.47457695007324}

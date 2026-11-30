@@ -1,3 +1,6 @@
+from pathlib import Path
+
+
 # constants
 GEMMA_MODEL = "gemma3:4b"
 CLAUDE_MODEL = "claude-sonnet-5-5"
@@ -21,6 +24,7 @@ CLAUDE_OUTPUT = "outputs/sample_claude.jsonl"
 GEMMA_OUTPUT = "outputs/sample_gemma.jsonl"
 SCORES = "outputs/scored_sample_run.jsonl"
 BASELINE = "outputs/scored_baseline.jsonl"
+FACT_PATH = Path("outputs/factuality.jsonl")
 
 
 TARGET_WORDS = {

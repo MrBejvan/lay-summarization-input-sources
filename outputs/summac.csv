@@ -1,0 +1,31 @@
+model,condition,source,mean,std,,,,,,
+claude-sonnet-5-5,abstract-only,elife,-0.19248616,0.101324415,,,,,,
+claude-sonnet-5-5,abstract-only,plos,-0.12227173,0.14174502,,,eLife,,,
+claude-sonnet-5-5,from generated summary,elife,-0.295615718,0.092514158,,,Condition,Claude,Gemma3:4B,Human Reference
+claude-sonnet-5-5,from generated summary,plos,-0.289928777,0.130159262,,,abstract-only,-0.19248616,-0.198443326,-0.073198466
+claude-sonnet-5-5,full article,elife,-0.281230926,0.103111665,,,full article,-0.281230926,-0.248635965,-0.073198466
+claude-sonnet-5-5,full article,plos,-0.199655986,0.140401423,,,from generated summary,-0.295615718,-0.298039755,-0.073198466
+gemma3:4b,abstract-only,elife,-0.198443326,0.109407893,,,,,,
+gemma3:4b,abstract-only,plos,-0.105419254,0.137035892,,,,,,
+gemma3:4b,from generated summary,elife,-0.298039755,0.114912399,,,,,,
+gemma3:4b,from generated summary,plos,-0.228699618,0.117570138,,,,,,
+gemma3:4b,full article,elife,-0.248635965,0.113500591,,,,,,
+gemma3:4b,full article,plos,-0.181194483,0.147498239,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+claude-sonnet-5-5,tech intermediate,elife,-0.274408962,0.143805222,,,,,,
+claude-sonnet-5-5,tech intermediate,plos,-0.196757282,0.117985992,,,PLOS,,,
+gemma3:4b,tech intermediate,elife,-0.175301114,0.169761404,,,Condition,Claude,Gemma3:4B,Human Reference
+gemma3:4b,tech intermediate,plos,-0.143969275,0.132189904,,,abstract-only,-0.12227173,-0.105419254,0.039628948
+human,reference,elife,-0.073198466,0.090999639,,,full article,-0.199655986,-0.181194483,0.039628948
+human,reference,plos,0.039628948,0.150282884,,,from generated summary,-0.289928777,-0.228699618,0.039628948
