@@ -1,21 +1,32 @@
 paper,summary,verdict,error_types,error_source,example
-plos_563,A,,,,
-plos_563,B,,,,
-plos_191,A,,,,
-plos_191,B,,,,
-plos_1149,A,,,,
-plos_1149,B,,,,
-plos_940,A,,,,
-plos_940,B,,,,
-plos_600,A,,,,
-plos_600,B,,,,
-elife_158,A,,,,
-elife_158,B,,,,
-elife_220,A,,,,
-elife_220,B,,,,
-elife_59,A,,,,
-elife_59,B,,,,
-elife_97,A,,,,
-elife_97,B,,,,
-elife_93,A,,,,
-elife_93,B,,,,
+x,x,clean/minor/major,"overstated, understated, wrong, key finding missing",propagated/introduced,short quote
+plos_563,A,minor error,overstated ,introduced,"""The results showed that ClfB was essential for creating the abscesses and for the bacteria to thrive within them.""; crucial, but not essential"
+plos_563,B,clean,na,na,na
+plos_191,A,clean,na,na,na
+plos_191,B,clean,na,na,na
+plos_1149,A,minor error,wrong,introduced,"""They found 33 sites where CTCF binds�""; 33 were confirmed, not 33 sites"
+plos_1149,B,major error,key finding missing,propagated ,vertebrate comparision missing
+plos_940,A,skip (time constraint),x,x,x
+plos_940,B,skip (time constraint),x,x,x
+plos_600,A,skip (time constraint),x,x,x
+plos_600,B,skip (time constraint),x,x,x
+elife_158,A,clean,na,na,na
+elife_158,B,clean,na,na,na
+elife_220,A,major error ; minor error,wrong; overstated,introduced; introduced,"""nucleosomes, which are like building blocks that make up DNA"";  ""connections between Mot1 and another protein called NC2HF"" (part of a protein)"
+elife_220,B,clean,na,na,na
+elife_59,A,skip (time constraint),x,x,x
+elife_59,B,skip (time constraint),x,x,x
+elife_97,A,skip (time constraint),x,x,x
+elife_97,B,skip (time constraint),x,x,x
+elife_93,A,skip (time constraint),x,x,x
+elife_93,B,skip (time constraint),x,x,x
+,,,,,
+,error results,,,,
+,verdict,clean,major,minor,
+,,6,2,2,
+,,,,,
+,error source,introduced,progagated,,
+,,4,1,,
+,,,,,
+,error type,overstated,wrong,key finding missing,
+,,2,2,1,
