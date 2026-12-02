@@ -2,7 +2,6 @@ import random
 from pathlib import Path
 from config import SAMPLE_PATH, SCORES, FACT_PATH, CLAUDE_MODEL, GEMMA_MODEL
 from utils import read_jsonl
-import pandas as pd
 
 records = read_jsonl(SAMPLE_PATH)
 scores = read_jsonl(SCORES)

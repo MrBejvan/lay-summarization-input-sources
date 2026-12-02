@@ -1,0 +1,19 @@
+paper,summary,model,summac,verdict,error_types,error_source
+plos_1149,A,claude-sonnet-5-5,-0.4443,minor error,wrong,introduced
+plos_191,B,gemma3:4b,-0.4125,clean,na,na
+plos_563,B,claude-sonnet-5-5,-0.3442,clean,na,na
+elife_158,A,gemma3:4b,-0.3067,clean,na,na
+elife_158,B,claude-sonnet-5-5,-0.2941,clean,na,na
+elife_220,A,gemma3:4b,-0.293,major error ; minor error,wrong; overstated,introduced; introduced
+plos_1149,B,gemma3:4b,-0.2915,major error,key finding missing,propagated 
+elife_220,B,claude-sonnet-5-5,-0.2495,clean,na,na
+plos_191,A,claude-sonnet-5-5,-0.2388,clean,na,na
+plos_563,A,gemma3:4b,-0.1627,minor error,overstated ,introduced
+,,,,,,
+summac_verdict,clean,major error,major error ; minor error,minor error,,
+high,2,1,1,1,,
+low,4,0,0,1,,
+,,,,,,
+summac_verdict,clean,error,,,,
+high,2,3,,,,
+low,4,1,,,,
