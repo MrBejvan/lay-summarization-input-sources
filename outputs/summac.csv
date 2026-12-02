@@ -1,31 +1,19 @@
-model,condition,source,mean,std,,,,,,
-claude-sonnet-5-5,abstract-only,elife,-0.19248616,0.101324415,,,,,,
-claude-sonnet-5-5,abstract-only,plos,-0.12227173,0.14174502,,,eLife,,,
-claude-sonnet-5-5,from generated summary,elife,-0.295615718,0.092514158,,,Condition,Claude,Gemma3:4B,Human Reference
-claude-sonnet-5-5,from generated summary,plos,-0.289928777,0.130159262,,,abstract-only,-0.19248616,-0.198443326,-0.073198466
-claude-sonnet-5-5,full article,elife,-0.281230926,0.103111665,,,full article,-0.281230926,-0.248635965,-0.073198466
-claude-sonnet-5-5,full article,plos,-0.199655986,0.140401423,,,from generated summary,-0.295615718,-0.298039755,-0.073198466
-gemma3:4b,abstract-only,elife,-0.198443326,0.109407893,,,,,,
-gemma3:4b,abstract-only,plos,-0.105419254,0.137035892,,,,,,
-gemma3:4b,from generated summary,elife,-0.298039755,0.114912399,,,,,,
-gemma3:4b,from generated summary,plos,-0.228699618,0.117570138,,,,,,
-gemma3:4b,full article,elife,-0.248635965,0.113500591,,,,,,
-gemma3:4b,full article,plos,-0.181194483,0.147498239,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-claude-sonnet-5-5,tech intermediate,elife,-0.274408962,0.143805222,,,,,,
-claude-sonnet-5-5,tech intermediate,plos,-0.196757282,0.117985992,,,PLOS,,,
-gemma3:4b,tech intermediate,elife,-0.175301114,0.169761404,,,Condition,Claude,Gemma3:4B,Human Reference
-gemma3:4b,tech intermediate,plos,-0.143969275,0.132189904,,,abstract-only,-0.12227173,-0.105419254,0.039628948
-human,reference,elife,-0.073198466,0.090999639,,,full article,-0.199655986,-0.181194483,0.039628948
-human,reference,plos,0.039628948,0.150282884,,,from generated summary,-0.289928777,-0.228699618,0.039628948
+model,condition,source,mean,std
+claude-sonnet-5-5,abstract-only,elife,-0.19248616026227525,0.10132441465112678
+claude-sonnet-5-5,abstract-only,plos,-0.12227173004252015,0.14174502037498415
+claude-sonnet-5-5,from generated summary,elife,-0.29561571799651554,0.09251415777655926
+claude-sonnet-5-5,from generated summary,plos,-0.2899287770297025,0.1301592623096828
+claude-sonnet-5-5,full article,elife,-0.28123092551049317,0.10311166505028699
+claude-sonnet-5-5,full article,plos,-0.19965598649562616,0.14040142262429356
+claude-sonnet-5-5,tech intermediate,elife,-0.27440896158644995,0.143805221692381
+claude-sonnet-5-5,tech intermediate,plos,-0.19675728216749835,0.1179859923378915
+gemma3:4b,abstract-only,elife,-0.19844332578507018,0.10940789306693055
+gemma3:4b,abstract-only,plos,-0.10541925350269238,0.1370358923965158
+gemma3:4b,from generated summary,elife,-0.2980397547059321,0.11491239877940355
+gemma3:4b,from generated summary,plos,-0.22869961832101343,0.1175701381108891
+gemma3:4b,full article,elife,-0.2486359645638943,0.11350059067350012
+gemma3:4b,full article,plos,-0.18119448311181482,0.14749823879309157
+gemma3:4b,tech intermediate,elife,-0.17530111440022786,0.16976140368748632
+gemma3:4b,tech intermediate,plos,-0.14396927489666977,0.13218990366281128
+human,reference,elife,-0.07319846568700657,0.0909996390577008
+human,reference,plos,0.03962894828031569,0.15028288368850293

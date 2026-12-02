@@ -23,7 +23,7 @@ df = pd.DataFrame(records)
 table2 = df.groupby("source")[["FKGL", "CLI", "DCRS"]].agg(["mean", "std"])
 print("baseline: ", table2)
 
-with open("combined_tables.csv", "w", newline='') as file:
+with open("outputs/ROUGE_and_readability_tables.csv", "w", newline='') as file:
     table1.to_csv(file)
     file.write('\n')
     table2.to_csv(file)
