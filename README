@@ -1,0 +1,44 @@
+# Lay Summarization: Input Sources and Model Scale
+
+CSPB 3832 - Natural Language Processing - final project (Ben Bejvan)
+
+Compares Claude Sonnet 5.5  and Gemma3:4B on lay summarization of biomedical articles from three input sources: the abstract, the full article, and a model-generated technical abstract.
+Outputs were scored with ROUGE, three readability metrics (FKGL, CLI, DCRS), SummaC factuality, and a manual fact check.
+
+## Requirements
+
+Two environments are needed; SummaC uses an older version of torch and transformers which conflict with the main env.
+**Main environment ('.venv', Python 3.14)** - data, generation, ROUGE, readability
+    pip install datasets, rouge_score, textstat, pandas, anthropic, ollama, and python-dotenv
+**Evaluation environment ('.venv-eval', Python 3.10)** - SummaC only
+    pip install summaC and torch
+
+### Also required:
+- Ollama with 'gemma3:4b' pulled ('ollama pull gemma3:4b')
+- An anthropic API key in a '.env' file at the repo root: 'ANTHROPIC_API_KEY=...'
+  - ('.env' is gitignored and is not included in this submission)
+- GPU for SummaC; the full run took about 18 hours on an RTX 5070
+
+## How To Run
+
+Run from the repo root, in order. Steps 1-5 and 7 use '.env'; step 6 uses '.venv-eval'.rs
+
+1. 'python src/load_data.py' -> downloads both datasets, prints corpus stats, writes the seeded 100-paper sample set and the 10-paper pilot set
+2. 'python src/generate.py' -> generates all summaries for both models across all conditions
+3. 'python src/evaluate.py' -> strips preambles, computes ROUGE and readability, scores the human-written baseline
+4. 'python src/results.py' -> aggregates results into tables 
+5. 'python src/manual_check_setup' -> builds the blinded manual-check set
+6. 'python src/factuality.py' -> SummaC scoring; capable of resuming in case of crash/interuption
+7. 'python src/manual_check_results' -> Unblinds the manual check and builds comparison table
+
+Note: step 2 uses paid API calls; step 6 takes many hours
+
+## Other Files
+src/
+config.py -> constants, paths, model names, seeds, target lengths
+utils.py -> JSONL reading, corpus stats helper
+prompts/ -> lay and technical prompt templates
+data/ -> frozen evaluation sample and pilot sets
+outputs/ -> generated summaries and all scores
+manual_check/ -> blinded papers, score card, unblinding key
+results/ -> final tables used in the paper
